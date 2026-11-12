@@ -1,4 +1,7 @@
-import { cultureExperiences } from './data by category/culture';
+
+import { cyclingExperiences } from './data by category/nature';
+import { rugExperiences } from './data by category/culture';
+// import { saharaExperiences } from './data by category/sahara';
 
 export type Experience = {
   id: string;
@@ -6,7 +9,7 @@ export type Experience = {
   title: { en: string; fr: string; es: string };
   shortDesc: { en: string; fr: string; es: string };
   longDesc: { en: string; fr: string; es: string };
-  category: 'half-day' | 'full-day' | 'cultural' | 'nature'| 'Sahara-Desert';
+  category: ('half-day' | 'full-day' | 'cultural' | 'nature'| 'Sahara-Desert')[];
   duration: string;
   price: number;
   originalPrice?: number;
@@ -56,16 +59,19 @@ export const experiences: Experience[] = [
   groupSize: '2-8 guests',
 
   // IMAGES
-  image: '/images/cookingClass.png',
+  image: '/images/cookingclasstable.jpg',
 
   gallery: [
+    '/images/cookingclasstable.jpg',
     '/images/cookingClass.png',
     '/images/spices.jpg',
     '/images/bread.jpg',
     '/images/cooking.jpg',
-    '/images/ourika_valley_mountains.png',
+    
     '/images/casa_berber.jpg',
-    '/images/ourika_valley_nature.webp',
+   
+    
+    '/images/coookingclass.jpg'
   ],
 
   // HIGHLIGHTS
@@ -181,6 +187,178 @@ export const experiences: Experience[] = [
   featured: true,
 },
 
+{
+  // BASIC INFORMATION
+  id: 'hiking',
+  slug: 'atlas-mountains-guided-hiking',
+
+  title: {
+    en: 'Guided Hiking in the Atlas Mountains',
+    fr: 'Randonnée Guidée dans les Montagnes de l’Atlas',
+    es: 'Senderismo Guiado en las Montañas del Atlas',
+  },
+
+  shortDesc: {
+    en: 'Explore mountain trails, Berber villages and spectacular landscapes with a local Atlas Mountains guide',
+    fr: 'Explorez les sentiers de montagne, les villages berbères et les paysages spectaculaires avec un guide local',
+    es: 'Explora senderos de montaña, pueblos bereberes y paisajes espectaculares con un guía local',
+  },
+
+  longDesc: {
+    en: 'Discover the beauty of the High Atlas Mountains on a guided hiking adventure through the Ourika Valley. Accompanied by an experienced local mountain guide, explore traditional Berber villages, walnut groves, mountain streams and scenic trails surrounded by spectacular peaks. Choose a gentle walk through the valley or a more challenging hike towards panoramic mountain viewpoints, depending on your fitness level and interests. Along the way, discover local traditions, mountain wildlife and the natural landscapes that make the Atlas Mountains one of Morocco’s most beautiful hiking destinations. Enjoy a relaxing tea break and breathtaking views before returning through the mountain trails.',
+
+    fr: 'Découvrez la beauté du Haut Atlas lors d’une randonnée guidée dans la vallée de l’Ourika. Accompagné d’un guide local expérimenté, explorez les villages berbères, les noyers, les ruisseaux et les sentiers de montagne entourés de sommets spectaculaires. Choisissez une promenade tranquille dans la vallée ou une randonnée plus sportive vers de magnifiques panoramas, selon votre niveau. Découvrez les traditions locales et les paysages naturels du Haut Atlas.',
+
+    es: 'Descubre la belleza del Alto Atlas con una excursión guiada por el valle de Ourika. Acompañado por un guía local experimentado, explora pueblos bereberes, bosques de nogales, arroyos y senderos rodeados de impresionantes montañas. Elige un paseo tranquilo por el valle o una ruta más exigente hacia miradores panorámicos, según tu condición física. Descubre las tradiciones locales y los paisajes naturales que hacen del Atlas uno de los mejores destinos de senderismo de Marruecos.',
+  },
+
+  // EXPERIENCE DETAILS
+  category: 'nature',
+  duration: '5-6 hours',
+  price: 58,
+  difficulty: 'Moderate',
+  groupSize: '2-12 guests',
+
+  // IMAGES
+  image: '/images/yagour.jpg',
+
+  gallery: [
+    '/images/yagour.jpg',
+    '/images/hiking.jpg',
+    '/images/hero-atlas.jpg',
+    '/images/ourika-river.jpg',
+  ],
+
+  // HIGHLIGHTS
+  highlights: {
+    en: [
+      'Guided hiking through the beautiful High Atlas Mountains',
+      'Discover traditional Berber villages and mountain landscapes',
+      'Explore walnut groves, rivers and scenic mountain trails',
+      'Choose hiking routes adapted to your fitness level',
+      'Enjoy panoramic viewpoints and a traditional mountain tea break',
+    ],
+
+    fr: [
+      'Randonnée guidée dans les magnifiques montagnes du Haut Atlas',
+      'Découverte des villages berbères et des paysages montagnards',
+      'Exploration des noyers, des rivières et des sentiers panoramiques',
+      'Itinéraires adaptés à votre condition physique',
+      'Panoramas exceptionnels et pause thé traditionnelle en montagne',
+    ],
+
+    es: [
+      'Senderismo guiado por las montañas del Alto Atlas',
+      'Descubre pueblos bereberes y paisajes de montaña',
+      'Explora bosques de nogales, ríos y senderos panorámicos',
+      'Rutas adaptadas a tu condición física',
+      'Disfruta de vistas espectaculares y una pausa de té tradicional',
+    ],
+  },
+
+  // ITINERARY
+  itinerary: [
+    {
+      time: '08:30',
+
+      title: {
+        en: 'Meeting Point & Hiking Introduction',
+        fr: 'Point de rencontre et introduction à la randonnée',
+        es: 'Punto de encuentro e introducción al senderismo',
+      },
+
+      desc: {
+        en: 'Meet your local mountain guide and begin with a short introduction to the route, safety instructions and the surrounding Atlas Mountains. Choose a hiking trail according to your experience and fitness level before starting the adventure.',
+        fr: 'Rencontrez votre guide de montagne et découvrez l’itinéraire, les consignes de sécurité et les paysages environnants. Choisissez un sentier adapté à votre expérience et à votre condition physique.',
+        es: 'Conoce a tu guía de montaña y descubre la ruta, las instrucciones de seguridad y los paisajes del Atlas. Elige un sendero adaptado a tu experiencia y condición física.',
+      },
+    },
+
+    {
+      time: '09:00',
+
+      title: {
+        en: 'Mountain Trails & Berber Villages',
+        fr: 'Sentiers de montagne et villages berbères',
+        es: 'Senderos de montaña y pueblos bereberes',
+      },
+
+      desc: {
+        en: 'Walk through traditional mountain paths, walnut groves and small Berber villages. Discover local architecture, agricultural terraces and everyday life in the Atlas Mountains while enjoying beautiful views of the surrounding valley.',
+        fr: 'Parcourez les sentiers traditionnels, les noyers et les petits villages berbères. Découvrez l’architecture locale, les terrasses agricoles et la vie quotidienne dans les montagnes de l’Atlas.',
+        es: 'Camina por senderos tradicionales, bosques de nogales y pequeños pueblos bereberes. Descubre la arquitectura local, los campos en terrazas y la vida cotidiana en las montañas del Atlas.',
+      },
+    },
+
+    {
+      time: '11:00',
+
+      title: {
+        en: 'Mountain Viewpoints & Tea Break',
+        fr: 'Points de vue panoramiques et pause thé',
+        es: 'Miradores de montaña y pausa para el té',
+      },
+
+      desc: {
+        en: 'Reach beautiful mountain viewpoints overlooking the Ourika Valley and surrounding peaks. Take a relaxing break, enjoy Moroccan mint tea and discover the local flora, mountain wildlife and traditions with your guide.',
+        fr: 'Rejoignez de magnifiques points de vue sur la vallée de l’Ourika et les sommets environnants. Profitez d’une pause avec un thé à la menthe et découvrez la flore, la faune et les traditions locales.',
+        es: 'Llega a hermosos miradores con vistas al valle de Ourika y las montañas cercanas. Disfruta de una pausa con té marroquí y descubre la flora, la fauna y las tradiciones locales.',
+      },
+    },
+
+    {
+      time: '13:30',
+
+      title: {
+        en: 'Mountain Descent & Local Lunch',
+        fr: 'Descente de la montagne et déjeuner local',
+        es: 'Descenso de montaña y almuerzo local',
+      },
+
+      desc: {
+        en: 'Follow the mountain trails back towards the valley, enjoying the final landscapes and village views. Finish your hiking experience with an optional traditional Moroccan lunch at a local riverside restaurant.',
+        fr: 'Reprenez les sentiers en direction de la vallée en profitant des derniers panoramas. Terminez votre randonnée par un déjeuner marocain traditionnel en option dans un restaurant au bord de la rivière.',
+        es: 'Regresa por los senderos hacia el valle disfrutando de los últimos paisajes. Termina la experiencia con un almuerzo marroquí tradicional opcional en un restaurante junto al río.',
+      },
+    },
+  ],
+
+  // WHAT'S INCLUDED
+  included: {
+    en: [
+      'Experienced local mountain guide',
+      'Hiking poles',
+      'Traditional tea break',
+      'Basic safety equipment',
+    ],
+
+    fr: [
+      'Guide de montagne local expérimenté',
+      'Bâtons de randonnée',
+      'Pause thé traditionnelle',
+      'Équipement de sécurité de base',
+    ],
+
+    es: [
+      'Guía de montaña local experimentado',
+      'Bastones de senderismo',
+      'Pausa de té tradicional',
+      'Equipo básico de seguridad',
+    ],
+  },
+
+  // WHAT'S NOT INCLUDED
+  notIncluded: {
+    en: ['Transport', 'Lunch', 'Personal expenses and gratuities'],
+    fr: ['Transport', 'Déjeuner', 'Dépenses personnelles et pourboires'],
+    es: ['Transporte', 'Almuerzo', 'Gastos personales y propinas'],
+  },
+
+  // RATINGS & VISIBILITY
+  rating: 4.96,
+  reviewsCount: 267,
+  featured: true,
+},
  
 {
   // BASIC INFORMATION
@@ -355,178 +533,7 @@ export const experiences: Experience[] = [
 },
 
  
-{
-  // BASIC INFORMATION
-  id: 'hiking',
-  slug: 'atlas-mountains-guided-hiking',
 
-  title: {
-    en: 'Guided Hiking in the Atlas Mountains',
-    fr: 'Randonnée Guidée dans les Montagnes de l’Atlas',
-    es: 'Senderismo Guiado en las Montañas del Atlas',
-  },
-
-  shortDesc: {
-    en: 'Explore mountain trails, Berber villages and spectacular landscapes with a local Atlas Mountains guide',
-    fr: 'Explorez les sentiers de montagne, les villages berbères et les paysages spectaculaires avec un guide local',
-    es: 'Explora senderos de montaña, pueblos bereberes y paisajes espectaculares con un guía local',
-  },
-
-  longDesc: {
-    en: 'Discover the beauty of the High Atlas Mountains on a guided hiking adventure through the Ourika Valley. Accompanied by an experienced local mountain guide, explore traditional Berber villages, walnut groves, mountain streams and scenic trails surrounded by spectacular peaks. Choose a gentle walk through the valley or a more challenging hike towards panoramic mountain viewpoints, depending on your fitness level and interests. Along the way, discover local traditions, mountain wildlife and the natural landscapes that make the Atlas Mountains one of Morocco’s most beautiful hiking destinations. Enjoy a relaxing tea break and breathtaking views before returning through the mountain trails.',
-
-    fr: 'Découvrez la beauté du Haut Atlas lors d’une randonnée guidée dans la vallée de l’Ourika. Accompagné d’un guide local expérimenté, explorez les villages berbères, les noyers, les ruisseaux et les sentiers de montagne entourés de sommets spectaculaires. Choisissez une promenade tranquille dans la vallée ou une randonnée plus sportive vers de magnifiques panoramas, selon votre niveau. Découvrez les traditions locales et les paysages naturels du Haut Atlas.',
-
-    es: 'Descubre la belleza del Alto Atlas con una excursión guiada por el valle de Ourika. Acompañado por un guía local experimentado, explora pueblos bereberes, bosques de nogales, arroyos y senderos rodeados de impresionantes montañas. Elige un paseo tranquilo por el valle o una ruta más exigente hacia miradores panorámicos, según tu condición física. Descubre las tradiciones locales y los paisajes naturales que hacen del Atlas uno de los mejores destinos de senderismo de Marruecos.',
-  },
-
-  // EXPERIENCE DETAILS
-  category: 'nature',
-  duration: '5-6 hours',
-  price: 58,
-  difficulty: 'Moderate',
-  groupSize: '2-12 guests',
-
-  // IMAGES
-  image: '/images/yagour.jpg',
-
-  gallery: [
-    '/images/yagour.jpg',
-    '/images/hiking.jpg',
-    '/images/hero-atlas.jpg',
-    '/images/ourika-river.jpg',
-  ],
-
-  // HIGHLIGHTS
-  highlights: {
-    en: [
-      'Guided hiking through the beautiful High Atlas Mountains',
-      'Discover traditional Berber villages and mountain landscapes',
-      'Explore walnut groves, rivers and scenic mountain trails',
-      'Choose hiking routes adapted to your fitness level',
-      'Enjoy panoramic viewpoints and a traditional mountain tea break',
-    ],
-
-    fr: [
-      'Randonnée guidée dans les magnifiques montagnes du Haut Atlas',
-      'Découverte des villages berbères et des paysages montagnards',
-      'Exploration des noyers, des rivières et des sentiers panoramiques',
-      'Itinéraires adaptés à votre condition physique',
-      'Panoramas exceptionnels et pause thé traditionnelle en montagne',
-    ],
-
-    es: [
-      'Senderismo guiado por las montañas del Alto Atlas',
-      'Descubre pueblos bereberes y paisajes de montaña',
-      'Explora bosques de nogales, ríos y senderos panorámicos',
-      'Rutas adaptadas a tu condición física',
-      'Disfruta de vistas espectaculares y una pausa de té tradicional',
-    ],
-  },
-
-  // ITINERARY
-  itinerary: [
-    {
-      time: '08:30',
-
-      title: {
-        en: 'Meeting Point & Hiking Introduction',
-        fr: 'Point de rencontre et introduction à la randonnée',
-        es: 'Punto de encuentro e introducción al senderismo',
-      },
-
-      desc: {
-        en: 'Meet your local mountain guide and begin with a short introduction to the route, safety instructions and the surrounding Atlas Mountains. Choose a hiking trail according to your experience and fitness level before starting the adventure.',
-        fr: 'Rencontrez votre guide de montagne et découvrez l’itinéraire, les consignes de sécurité et les paysages environnants. Choisissez un sentier adapté à votre expérience et à votre condition physique.',
-        es: 'Conoce a tu guía de montaña y descubre la ruta, las instrucciones de seguridad y los paisajes del Atlas. Elige un sendero adaptado a tu experiencia y condición física.',
-      },
-    },
-
-    {
-      time: '09:00',
-
-      title: {
-        en: 'Mountain Trails & Berber Villages',
-        fr: 'Sentiers de montagne et villages berbères',
-        es: 'Senderos de montaña y pueblos bereberes',
-      },
-
-      desc: {
-        en: 'Walk through traditional mountain paths, walnut groves and small Berber villages. Discover local architecture, agricultural terraces and everyday life in the Atlas Mountains while enjoying beautiful views of the surrounding valley.',
-        fr: 'Parcourez les sentiers traditionnels, les noyers et les petits villages berbères. Découvrez l’architecture locale, les terrasses agricoles et la vie quotidienne dans les montagnes de l’Atlas.',
-        es: 'Camina por senderos tradicionales, bosques de nogales y pequeños pueblos bereberes. Descubre la arquitectura local, los campos en terrazas y la vida cotidiana en las montañas del Atlas.',
-      },
-    },
-
-    {
-      time: '11:00',
-
-      title: {
-        en: 'Mountain Viewpoints & Tea Break',
-        fr: 'Points de vue panoramiques et pause thé',
-        es: 'Miradores de montaña y pausa para el té',
-      },
-
-      desc: {
-        en: 'Reach beautiful mountain viewpoints overlooking the Ourika Valley and surrounding peaks. Take a relaxing break, enjoy Moroccan mint tea and discover the local flora, mountain wildlife and traditions with your guide.',
-        fr: 'Rejoignez de magnifiques points de vue sur la vallée de l’Ourika et les sommets environnants. Profitez d’une pause avec un thé à la menthe et découvrez la flore, la faune et les traditions locales.',
-        es: 'Llega a hermosos miradores con vistas al valle de Ourika y las montañas cercanas. Disfruta de una pausa con té marroquí y descubre la flora, la fauna y las tradiciones locales.',
-      },
-    },
-
-    {
-      time: '13:30',
-
-      title: {
-        en: 'Mountain Descent & Local Lunch',
-        fr: 'Descente de la montagne et déjeuner local',
-        es: 'Descenso de montaña y almuerzo local',
-      },
-
-      desc: {
-        en: 'Follow the mountain trails back towards the valley, enjoying the final landscapes and village views. Finish your hiking experience with an optional traditional Moroccan lunch at a local riverside restaurant.',
-        fr: 'Reprenez les sentiers en direction de la vallée en profitant des derniers panoramas. Terminez votre randonnée par un déjeuner marocain traditionnel en option dans un restaurant au bord de la rivière.',
-        es: 'Regresa por los senderos hacia el valle disfrutando de los últimos paisajes. Termina la experiencia con un almuerzo marroquí tradicional opcional en un restaurante junto al río.',
-      },
-    },
-  ],
-
-  // WHAT'S INCLUDED
-  included: {
-    en: [
-      'Experienced local mountain guide',
-      'Hiking poles',
-      'Traditional tea break',
-      'Basic safety equipment',
-    ],
-
-    fr: [
-      'Guide de montagne local expérimenté',
-      'Bâtons de randonnée',
-      'Pause thé traditionnelle',
-      'Équipement de sécurité de base',
-    ],
-
-    es: [
-      'Guía de montaña local experimentado',
-      'Bastones de senderismo',
-      'Pausa de té tradicional',
-      'Equipo básico de seguridad',
-    ],
-  },
-
-  // WHAT'S NOT INCLUDED
-  notIncluded: {
-    en: ['Transport', 'Lunch', 'Personal expenses and gratuities'],
-    fr: ['Transport', 'Déjeuner', 'Dépenses personnelles et pourboires'],
-    es: ['Transporte', 'Almuerzo', 'Gastos personales y propinas'],
-  },
-
-  // RATINGS & VISIBILITY
-  rating: 4.96,
-  reviewsCount: 267,
-  featured: true,
-},
  
 {
   // BASIC INFORMATION
@@ -871,33 +878,9 @@ export const experiences: Experience[] = [
 },
 
   
- 
-  {
-    id: 'bread',
-    slug: 'traditional-bread-making-tafarnout',
-    title: { en: 'Traditional Bread Making — Tafarnout', fr: 'Fabrication Pain Traditionnel — Tafarnout', es: 'Pan Tradicional — Tafarnout' },
-    shortDesc: { en: 'Knead, shape and bake in a wood-fired clay tabouna with Khadija', fr: 'Pétrissez et cuisez au four en argile avec Khadija', es: 'Amasa y hornea en horno de barro con Khadija' },
-    longDesc: { en: 'Flour from the valley mill, water from the spring, fire from olive wood. Learn the slow fermentation, the slap onto tabouna walls, the smell that brings the village kids running.', fr: 'Farine du moulin, eau de source, feu au bois d’olivier. Fermentation lente, claque sur paroi du tabouna.', es: 'Harina del molino, agua del manantial, fuego de olivo. Fermentación lenta, golpe en paredes del tabouna.' },
-    category: 'cultural',
-    duration: '2 hours',
-    price: 26,
-    difficulty: 'Easy',
-    groupSize: '2-8 guests',
-    image: '/images/bread.jpg',
-    gallery: ['/images/bread.jpg', '/images/cooking.jpg', '/images/farm.jpg'],
-    highlights: { en: ['Clay oven firing', 'Hand kneading', '3 bread types', 'Butter & honey tasting'], fr: ['Allumage four argile', 'Pétrissage main', '3 pains', 'Beurre & miel'], es: ['Encendido horno barro', 'Amasado a mano', '3 panes', 'Mantequilla y miel'] },
-    itinerary: [
-      { time: '09:00', title: { en: 'Dough & Fire', fr: 'Pâte & Feu', es: 'Masa y Fuego' }, desc: { en: 'Mix, knead, fire tabouna', fr: 'Mélanger, pétrir, allumer', es: 'Mezclar, amasar, encender' } },
-      { time: '10:00', title: { en: 'Bake & Taste', fr: 'Cuisson & Dégustation', es: 'Horno y Degustación' }, desc: { en: 'Shape, bake, eat warm with tea', fr: 'Façonner, cuire, manger chaud', es: 'Formar, hornear, comer caliente' } },
-    ],
-    included: { en: ['All ingredients', 'Oven use', 'Tasting', 'Take loaf'], fr: ['Ingrédients', 'Four', 'Dégustation', 'Miche à emporter'], es: ['Ingredientes', 'Horno', 'Degustación', 'Lleva tu pan'] },
-    notIncluded: { en: [], fr: [], es: [] },
-    rating: 4.94,
-    reviewsCount: 156,
-    featured: false,
-  },
 
-  {
+
+{
     id: 'tea',
     slug: 'mint-tea-ceremony-hospitality',
     title: { en: 'Mint Tea Ceremony & Hospitality', fr: 'Cérémonie Thé à la Menthe & Hospitalité', es: 'Ceremonia Té Menta y Hospitalidad' },
@@ -919,7 +902,7 @@ export const experiences: Experience[] = [
     rating: 4.98,
     reviewsCount: 189,
     featured: false,
-  },
+},
 
   
 {
@@ -946,7 +929,7 @@ export const experiences: Experience[] = [
     es: 'Descubre la belleza única del desierto de Agafay en una escapada de medio día desde Marrakech. Aunque no es un desierto de arena como el Sáhara, Agafay ofrece espectaculares colinas rocosas, valles secos y amplios horizontes con vistas al Alto Atlas en días despejados. Explora los alrededores, visita un campamento de estilo bereber y disfruta de la hospitalidad marroquí con un té de menta. Contempla el paisaje, haz fotografías inolvidables y descubre otra cara de Marruecos a poca distancia de la ciudad. Se pueden organizar actividades opcionales como paseos en camello, quad y comidas tradicionales con un coste adicional, según disponibilidad.'
   },
 
-  category: 'Sahara-Desert',
+  category: ['half-day','Sahara-Desert'],
   duration: '5 hours',
   price: 15,
   difficulty: 'Easy',
@@ -1340,7 +1323,7 @@ export const experiences: Experience[] = [
 },
 
 
-  {
+{
   id: 'merzouga-desert',
   slug: 'three-days-sahara-highlights',
   title: {
@@ -1556,9 +1539,16 @@ export const experiences: Experience[] = [
     featured: false,
   },
 
+  // ouzoud waterfull
+  // tour marrakesh
+  //marrakesh to warzazat
+  //marrakesh to essouira
+  // agafay activities
   
   
-  
+ ...cyclingExperiences, 
+ ...rugExperiences,
+//  ...saharaExperiences,
 
 ];
 
@@ -1569,3 +1559,5 @@ export const reviews = [
   { name: 'David K.',gender:'male', country: 'Germany', rating: 5, text: { en: 'Full-day tour worth every dirham. Supports locals directly, you feel it.', fr: 'Journée complète vaut chaque dirham. Soutien direct aux locaux, on le sent.', es: 'Tour de día completo vale cada dirham. Apoya a locales directamente.' }, avatar: '/images/woman.jpg' },
   { name: 'Mouna bK.',gender:'female', country: 'Morocco', rating: 5, text: { en: 'Full-day tour worth every dirham. Supports locals directly, you feel it.', fr: 'Journée complète vaut chaque dirham. Soutien direct aux locaux, on le sent.', es: 'Tour de día completo vale cada dirham. Apoya a locales directamente.' }, avatar: '/images/woman.jpg' },
 ];
+
+

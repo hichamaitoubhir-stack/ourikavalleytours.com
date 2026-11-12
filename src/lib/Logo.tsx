@@ -15,11 +15,13 @@ export default function Logo() {
       className="w-full h-full"
     >
       <g
-        stroke="#eae6e1"
-        strokeWidth="3.5"
-        strokeLinecap="round"
-        strokeLinejoin="round"
-      >
+       
+  stroke="#1A3A2F"
+  strokeWidth="3.5"
+  strokeLinecap="round"
+  strokeLinejoin="round"
+>
+      
         <path d="M13 68 L37 30 L49 49 L59 35 L87 68" />
         <path d="M29 43 L37 30 L45 43" />
         <path d="M53 43 L59 35 L66 46" />
@@ -36,7 +38,7 @@ export default function Logo() {
         <div className="font-display font-[660] text-[18px] tracking-[-0.02em] text-[#D9773A]">
           Atlas <span className="text-[#D9773A] text-[1.2em] font-serif  mx-0.7">&</span>  Desierto
         </div> 
-        <div className="text-center text-[10px] tracking-[0.28em] uppercase font-[700] text-[black] mt-1">
+        <div className="text-center text-[10px] tracking-[0.28em] uppercase font-[700] text-[#1A3A2] mt-1">
          EST. 2014
         </div>
       </div>
