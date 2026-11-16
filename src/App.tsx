@@ -271,15 +271,15 @@ function Footer() {
 
           <span className="flex gap-4">
             <Link to="/privacy" className="hover:text-white/70">
-              {t.footer.privacy}
+              privacy
             </Link>
 
             <Link to="/terms" className="hover:text-white/70">
-              {t.footer.terms}
+              terms
             </Link>
 
             <Link to="/Imprint" className="hover:text-white/70">
-              {t.footer.imprint}
+              imprint
             </Link>
           </span>
         </div>
@@ -762,22 +762,22 @@ function HomePage() {
   );
 }
 
+
 function ExperiencesPage() {
   const { lang } = useContext(LangContext);
   const l = lang as 'en' | 'fr' | 'es';
 
   const [filter, setFilter] = useState<
-    'all' | 'half-day' | 'full-day' | 'cultural' | 'nature' | 'Sahara-Desert'
-  >('all');
+    'all' | 'half-day' | 'full-day' | 'cultural' | 'nature' | 'Sahara-Desert'>('all');
 
-  const filtered = useMemo(
-    () =>
-      filter === 'all'
-        ? experiences
-        : experiences.filter(e => e.category === filter),
-    [filter]
-  );
-
+  // const filtered = useMemo(
+  //   () =>
+  //     filter === 'all'
+  //       ? experiences
+  //       : experiences.filter(e => e.category.includes(filter)),[filter]
+    
+  //);
+   const filtered = useMemo(()=> filter==='all'? experiences : experiences.filter(e=>e.category===filter), [filter]);
   const t = dict[l].experiencesPage;
 
   return (
@@ -841,53 +841,139 @@ function ExperiencesPage() {
     </main>
   );
 }
+
+
+// HALF-DAY PAGE
 function HalfDayPage() {
-  const list = experiences.filter(e=>e.category==='half-day');
-    const { t } = useContext(LangContext);
+  const list = experiences.filter(e =>
+    e.category.includes('half-day')
+  );
+
+  const { t } = useContext(LangContext);
+
   return (
     <main className="max-w-[1280px] mx-auto px-6 lg:px-8 py-10">
       <div className="rounded-[28px] overflow-hidden bg-[#1A3A2F] relative min-h-[320px] flex items-end p-10">
-        <img src="/images/ourika_valley_mountains.png" alt="medio día" className="absolute inset-0 w-full h-full object-cover opacity-50" loading="lazy"/>
-        <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-black/20 to-transparent"/>
-        <div className="relative text-white max-w-[60ch]"><Badge>{t.halfDaypage.badge}</Badge><h1 className="font-display text-[44px] font-[640] leading-[0.9] tracking-tight mt-4">{t.halfDaypage.title}</h1><p className="text-white/70 text-[15px] leading-[1.5] mt-4">{t.halfDaypage.description}</p></div>
+        <img
+          src="/images/ourika_valley_mountains.png"
+          alt="medio día"
+          className="absolute inset-0 w-full h-full object-cover opacity-50"
+          loading="lazy"
+        />
+
+        <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-black/20 to-transparent" />
+
+        <div className="relative text-white max-w-[60ch]">
+          <Badge>{t.halfDaypage.badge}</Badge>
+
+          <h1 className="font-display text-[44px] font-[640] leading-[0.9] tracking-tight mt-4">
+            {t.halfDaypage.title}
+          </h1>
+
+          <p className="text-white/70 text-[15px] leading-[1.5] mt-4">
+            {t.halfDaypage.description}
+          </p>
+        </div>
       </div>
-      <div className="mt-8 grid md:grid-cols-2 lg:grid-cols-3 gap-5">{list.map(e=><ExperienceCard key={e.id} exp={e}/>)}</div>
+
+      <div className="mt-8 grid md:grid-cols-2 lg:grid-cols-3 gap-5">
+        {list.map(e => (
+          <ExperienceCard key={e.id} exp={e} />
+        ))}
+      </div>
     </main>
   );
 }
 
+
+// FULL-DAY PAGE
 function FullDayPage() {
-  const list = experiences.filter(e=>e.category==='full-day');
+  // const list = experiences.filter(e =>
+  //   e.category.includes('full-day')
+  // );
+   const list = experiences.filter(e=>e.category==='full-day')
+
   const { t } = useContext(LangContext);
+
   return (
     <main className="max-w-[1280px] mx-auto px-6 lg:px-8 py-10">
       <div className="rounded-[28px] overflow-hidden bg-[#1A3A2F] relative min-h-[320px] flex items-end p-10">
-        <img src="/images/fullhero.jpg" alt="día completo" className="absolute inset-0 w-full h-full object-cover opacity-60" loading="lazy"/>
-        <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-black/10 to-transparent"/>
-        <div className="relative text-white max-w-[60ch]"><Badge>{t.fullDayPage.badge}</Badge><h1 className="font-display text-[44px] font-[640] leading-[0.9] tracking-tight mt-4">{t.fullDayPage.title}</h1><p className="text-white/80 text-[15px] leading-[1.5] mt-4">{t.fullDayPage.description}</p></div>
+        <img
+          src="/images/fullhero.jpg"
+          alt="día completo"
+          className="absolute inset-0 w-full h-full object-cover opacity-60"
+          loading="lazy"
+        />
+
+        <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-black/10 to-transparent" />
+
+        <div className="relative text-white max-w-[60ch]">
+          <Badge>{t.fullDayPage.badge}</Badge>
+
+          <h1 className="font-display text-[44px] font-[640] leading-[0.9] tracking-tight mt-4">
+            {t.fullDayPage.title}
+          </h1>
+
+          <p className="text-white/80 text-[15px] leading-[1.5] mt-4">
+            {t.fullDayPage.description}
+          </p>
+        </div>
       </div>
-      <div className="mt-8 grid md:grid-cols-2 lg:grid-cols-3 gap-5">{list.map(e=><ExperienceCard key={e.id} exp={e}/>)}</div>
+
+      <div className="mt-8 grid md:grid-cols-2 lg:grid-cols-3 gap-5">
+        {list.map(e => (
+          <ExperienceCard key={e.id} exp={e} />
+        ))}
+      </div>
     </main>
   );
 }
-// sahara desert card
+
+
+// SAHARA DESERT PAGE
 function SaharaDesertPage() {
-    const { t } = useContext(LangContext);
+  const { t } = useContext(LangContext);
+
+  // const list = experiences.filter(e =>
+  //   e.category.includes('Sahara-Desert')
+  // );
   const list = experiences.filter(
     e => e.category === 'Sahara-Desert'
   );
-
   return (
-   <main className="max-w-[1280px] mx-auto px-6 lg:px-8 py-10">
+    <main className="max-w-[1280px] mx-auto px-6 lg:px-8 py-10">
       <div className="rounded-[28px] overflow-hidden bg-[#D9773A] relative min-h-[320px] flex items-end p-10">
-        <img src="/images/sahara/fulldaytours.jpg" alt="desierto del Sáhara" className="absolute inset-0 w-full h-full object-cover opacity-60" loading="lazy"/>
-        <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-black/10 to-transparent"/>
-        <div className="relative text-white max-w-[60ch]"><Badge>{t.saharaPage.badge}</Badge><h1 className="font-display text-[44px] font-[640] leading-[0.9] tracking-tight mt-4">{t.saharaPage.title}</h1><p className="text-white/80 text-[15px] leading-[1.5] mt-4">{t.saharaPage.description}</p></div>
+        <img
+          src="/images/sahara/fulldaytours.jpg"
+          alt="desierto del Sáhara"
+          className="absolute inset-0 w-full h-full object-cover opacity-60"
+          loading="lazy"
+        />
+
+        <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-black/10 to-transparent" />
+
+        <div className="relative text-white max-w-[60ch]">
+          <Badge>{t.saharaPage.badge}</Badge>
+
+          <h1 className="font-display text-[44px] font-[640] leading-[0.9] tracking-tight mt-4">
+            {t.saharaPage.title}
+          </h1>
+
+          <p className="text-white/80 text-[15px] leading-[1.5] mt-4">
+            {t.saharaPage.description}
+          </p>
+        </div>
       </div>
-      <div className="mt-8 grid md:grid-cols-2 lg:grid-cols-3 gap-5">{list.map(e=><ExperienceCard key={e.id} exp={e}/>)}</div>
+
+      <div className="mt-8 grid md:grid-cols-2 lg:grid-cols-3 gap-5">
+        {list.map(e => (
+          <ExperienceCard key={e.id} exp={e} />
+        ))}
+      </div>
     </main>
   );
 }
+
 //sahara desert card
 
 function ExperienceDetailPage() {
@@ -1017,10 +1103,11 @@ const blogPosts = [
   image: '/images/ourika-river.jpg',
   image2:'/images/experiencia_agrícola.webp',
   keywords: 'Ourika Valley tours, Ourika Valley day trip, Atlas Mountains Morocco, things to do in Ourika Valley, Marrakech excursions, Setti Fatma waterfalls, Berber villages Morocco',
-
+  
   content: [
     {
       heading: 'Where is Ourika Valley?',
+      caption: 'The beautiful Ourika Valley, surrounded by the Atlas Mountains.',
       paragraphs: [
         'Ourika Valley is located in the foothills of the High Atlas Mountains, approximately 40 minutes to one hour from Marrakech, depending on your starting point and destination within the valley. Following the Ourika River south through the mountains, the road takes you away from the busy streets of Marrakech and into a completely different landscape of green terraces, traditional villages, orchards, and dramatic mountain scenery.',
         
@@ -1373,21 +1460,9 @@ function BlogDetailPage() {
       <header className="border-b border-white/10">
         <div className="max-w-[1400px] mx-auto px-5 sm:px-8 py-5 flex justify-between items-center">
 
-          <Link to="/blog" className="group">
-            <span className="font-display text-xl sm:text-2xl font-bold">
-              ATLAS <span className="text-[#D9773A]">&</span> DESERT
-            </span>
-            <span className="block text-[9px] uppercase tracking-[0.25em] text-white/40 mt-1">
-              Journal · Stories from Morocco
-            </span>
-          </Link>
+         
 
-          <Link
-            to="/blog"
-            className="text-[10px] uppercase tracking-[0.15em] text-white/60 hover:text-[#D9773A] flex items-center gap-2"
-          >
-            ← Back to journal
-          </Link>
+        
         </div>
       </header>
 
@@ -1403,14 +1478,12 @@ function BlogDetailPage() {
             Journal
           </Link>
           <span className="text-white/20">/</span>
-          <span className="text-[#D9773A]">{post.keywords}</span>
+         
         </div>
 
         <div className="max-w-4xl">
 
-          <span className="inline-block px-3 py-1.5 bg-[#D9773A]/15 text-[#E49A65] text-[9px] uppercase tracking-[0.18em] font-bold">
-            {post.keywords}
-          </span>
+          
 
           <h1 className="font-display text-[36px] sm:text-[50px] lg:text-[64px] font-semibold leading-[1.08] tracking-[-0.035em] mt-6">
             {post.title}
@@ -1420,22 +1493,7 @@ function BlogDetailPage() {
             {post.excerpt}
           </p>
 
-          <div className="flex flex-wrap items-center gap-4 mt-8 pt-6 border-t border-white/10">
-            <div className="w-10 h-10 rounded-full bg-[#D9773A] flex items-center justify-center font-display font-bold text-white">
-              A
-            </div>
-
-            <div>
-              <p className="text-xs font-semibold">Atlas & Desert</p>
-              <p className="text-[10px] text-white/40 mt-1">
-                Local stories from Morocco
-              </p>
-            </div>
-
-            <span className="ml-auto text-[10px] text-white/40 uppercase tracking-wider">
-              Travel · Culture · Nature
-            </span>
-          </div>
+         
 
         </div>
       </section>
@@ -1471,10 +1529,6 @@ function BlogDetailPage() {
           {/* MAIN CONTENT */}
           <article className="min-w-0 max-w-[760px]">
 
-            <p className="text-[17px] sm:text-[19px] leading-[1.95] text-white/75 mb-10">
-              {post.excerpt}
-            </p>
-
             {sections.length > 0 ? (
               <div className="space-y-10">
                 {sections.map((section, index) => (
@@ -1504,7 +1558,7 @@ function BlogDetailPage() {
                         />
                         {section.caption && (
                           <figcaption className="text-xs text-white/40 mt-3">
-                            {section.caption}
+                            {/* {section.caption} */}
                           </figcaption>
                         )}
                       </figure>
@@ -1835,12 +1889,9 @@ export default function App() {
             <Route path="/half-day-tours" element={<HalfDayPage/>}/>
             <Route path="/full-day-tours" element={<FullDayPage/>}/>
             
-            <Route path="/sahara-desert"element={<SaharaDesertPage />}
- 
-  
+            <Route path="/sahara-desert"element={<SaharaDesertPage />} 
 />
-            <Route path="/about" element={<AboutPage/>}/>
-            
+            <Route path="/about" element={<AboutPage/>}/>            
             <Route path="/gallery" element={<GalleryPage/>}/>
             <Route path="/blog" element={<BlogPage/>}/>
            

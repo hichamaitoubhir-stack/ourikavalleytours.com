@@ -1,7 +1,7 @@
 
-import { cyclingExperiences } from './data by category/nature';
-import { rugExperiences } from './data by category/culture';
-// import { saharaExperiences } from './data by category/sahara';
+import { cyclingExperiences, motoExperiences } from './data by category/nature';
+import { rugExperiences, } from './data by category/culture';
+ import { warzazatExperiences } from './data by category/sahara';
 
 export type Experience = {
   id: string;
@@ -9,7 +9,7 @@ export type Experience = {
   title: { en: string; fr: string; es: string };
   shortDesc: { en: string; fr: string; es: string };
   longDesc: { en: string; fr: string; es: string };
-  category: ('half-day' | 'full-day' | 'cultural' | 'nature'| 'Sahara-Desert')[];
+  category: 'half-day' | 'full-day' | 'cultural' | 'nature'| 'Sahara-Desert';
   duration: string;
   price: number;
   originalPrice?: number;
@@ -24,6 +24,7 @@ export type Experience = {
   rating: number;
   reviewsCount: number;
   featured?: boolean;
+
 };
 
 export const experiences: Experience[] = [
@@ -220,10 +221,10 @@ export const experiences: Experience[] = [
   groupSize: '2-12 guests',
 
   // IMAGES
-  image: '/images/yagour.jpg',
+  image: '/images/yagoura.png',
 
   gallery: [
-    '/images/yagour.jpg',
+    '/images/yagoura.png',
     '/images/hiking.jpg',
     '/images/hero-atlas.jpg',
     '/images/ourika-river.jpg',
@@ -532,9 +533,6 @@ export const experiences: Experience[] = [
   featured: true,
 },
 
- 
-
- 
 {
   // BASIC INFORMATION
   id: 'farming',
@@ -929,7 +927,7 @@ export const experiences: Experience[] = [
     es: 'Descubre la belleza única del desierto de Agafay en una escapada de medio día desde Marrakech. Aunque no es un desierto de arena como el Sáhara, Agafay ofrece espectaculares colinas rocosas, valles secos y amplios horizontes con vistas al Alto Atlas en días despejados. Explora los alrededores, visita un campamento de estilo bereber y disfruta de la hospitalidad marroquí con un té de menta. Contempla el paisaje, haz fotografías inolvidables y descubre otra cara de Marruecos a poca distancia de la ciudad. Se pueden organizar actividades opcionales como paseos en camello, quad y comidas tradicionales con un coste adicional, según disponibilidad.'
   },
 
-  category: ['half-day','Sahara-Desert'],
+  category: 'Sahara-Desert',
   duration: '5 hours',
   price: 15,
   difficulty: 'Easy',
@@ -1541,14 +1539,17 @@ export const experiences: Experience[] = [
 
   // ouzoud waterfull
   // tour marrakesh
-  //marrakesh to warzazat
+  // tou essouira
+  // Meknes tours from Marrakesh -  from Fes -  From Casablanca
+ 
   //marrakesh to essouira
-  // agafay activities
+  // agafay activities - quad , camel ride - dine uner starts in agafay  - moto experience - 
   
   
  ...cyclingExperiences, 
  ...rugExperiences,
-//  ...saharaExperiences,
+...warzazatExperiences,
+...motoExperiences,
 
 ];
 

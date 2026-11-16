@@ -1,12 +1,12 @@
 
 import { Link } from 'react-router-dom';
-import { MountainSnow } from 'lucide-react';
+
 
 export default function Logo() {
   return (
     <Link to="/" className="flex items-center gap-3">
       <div className="w-14 h-9 rounded-xl bg-[#D9773A] grid place-items-center">
-        {/* <MountainSnow className="w-5 h-5 text-[#F5EBDC]" /> */}
+        
   
           <svg
       viewBox="0 0 100 100"
@@ -35,8 +35,8 @@ export default function Logo() {
       </div>
 
       <div className="leading-none">
-        <div className="font-display font-[660] text-[18px] tracking-[-0.02em] text-[#D9773A]">
-          Atlas <span className="text-[#D9773A] text-[1.2em] font-serif  mx-0.7">&</span>  Desierto
+        <div className="font-display font-[660] text-[18px] tracking-[-0.02em] text-[#1A3A2]">
+          Atlas <span className="text-[#1A3A2] text-[1.2em]  font-serif  mx-0.7">&</span>  Desierto
         </div> 
         <div className="text-center text-[10px] tracking-[0.28em] uppercase font-[700] text-[#1A3A2] mt-1">
          EST. 2014
