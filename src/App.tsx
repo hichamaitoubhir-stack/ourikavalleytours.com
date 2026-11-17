@@ -1,9 +1,10 @@
-import { useState, useContext, useEffect, useMemo } from 'react';
+import React, { useState, useContext, useEffect, useMemo } from 'react';
+
 import { BrowserRouter, Routes, Route, Link, useParams, useNavigate, useLocation } from 'react-router-dom';
 import { motion, AnimatePresence } from 'framer-motion';
 import { 
   Clock, Users, MapPin, ArrowUpRight, Menu, X, 
-  Mountain,MountainSnow, UtensilsCrossed, Droplets, Home as HomeIcon,
+  Mountain, UtensilsCrossed, Droplets, Home as HomeIcon,
   Leaf, Heart, Quote, Check, Shield, Calendar,
   Mail, Phone, Instagram, Facebook, Youtube,
   ChevronRight, Play, Sparkles
@@ -11,15 +12,16 @@ import {
 import { experiences, reviews as reviewsData } from './lib/data';
 import { LangContext, dict, type Lang } from './lib/i18n';
 import WinterPromotionBar from "./lib/WinterPromotionBar";
-import FAQSection from "./lib/FAQSection";
+
 import Logo from "./lib/Logo";
-import { UserRound } from 'lucide-react';
+import { UserRound,  Star} from 'lucide-react';
 import LegalLinks from "./lib/LegalLinks";
 import Privacy from "./lib/pages/Privacy";
 import Terms from "./lib/pages/Terms";
 import Imprint from "./lib/pages/Imprint";
-import React from 'react';
-import { Star, ShieldCheck, MessageCircle, CheckCircle2, Lock } from 'lucide-react';
+import  Footer  from './lib/footer';
+
+
 
 
 
@@ -51,9 +53,7 @@ function Header() {
     { to: '/experiences', label: t.nav.experiences },
     { to: '/half-day-tours', label: t.nav.half },
     { to: '/full-day-tours', label: t.nav.full },
-    { to: '/sahara-desert', label: 'Sahara-Desert',},
-    // { to: '/about', label: t.nav.about },
-    // { to: '/gallery', label: t.nav.gallery },
+    { to: '/sahara-desert', label: 'Sahara-Desert',},   
      { to: '/blog', label: t.nav.blog },
     { to: '/contact', label: t.nav.contact },
   ];
@@ -149,145 +149,9 @@ function Header() {
     </>
   );
 }
+//this is footer
+<footer/>
 
-function Footer() {
-  const { t } = useContext(LangContext);
-  return (
-    <footer className="bg-[#1A3A2F] text-[#F5EBDC]">
-      <div className="max-w-[1280px] mx-auto px-6 lg:px-8 pt-16 pb-8">
-        <div className="grid md:grid-cols-[1.5fr_1fr_1fr_1.2fr] gap-10 pb-12 border-b border-white/10">
-
-          {/* Brand */}
-          <div>
-            <Logo />
-            <br />
-            <p className="text-[14px] leading-[1.6] text-white/60 max-w-[32ch]">
-              {t.footer.tagline}
-            </p>
-
-            <div className="flex gap-2 mt-6">
-              {[Instagram, Facebook, Youtube].map((I, i) => (
-                <a
-                  key={i}
-                  href="#"
-                  className="w-9 h-9 rounded-full bg-white/10 grid place-items-center hover:bg-[#D9773A] transition"
-                >
-                  <I className="w-4 h-4" />
-                </a>
-              ))}
-            </div>
-          </div>
-
-          {/* Explore */}
-          <div>
-            <h4 className="text-[12px] uppercase tracking-[0.15em] font-[700] mb-4 text-white/40">
-              {t.footer.links}
-            </h4>
-
-            <div className="grid gap-2 text-[14px] text-white/70">
-              <Link to="/experiences" className="hover:text-white">
-                {t.footer.experiences}
-              </Link>
-
-              <Link to="/half-day-tours" className="hover:text-white">
-                {t.footer.halfDayTours}
-              </Link>
-
-              <Link to="/full-day-tours" className="hover:text-white">
-                {t.footer.fullDayTours}
-              </Link>
-
-              <Link to="/blog" className="hover:text-white">
-                {t.footer.blog}
-              </Link>
-
-              <Link to="/gallery" className="hover:text-white">
-                {t.footer.gallery}
-              </Link>
-            </div>
-          </div>
-
-          {/* Contact */}
-          <div>
-            <h4 className="text-[12px] uppercase tracking-[0.15em] font-[700] mb-4 text-white/40">
-              {t.footer.contact}
-            </h4>
-
-            <div className="grid gap-3 text-[14px] text-white/70">
-              <div className="flex gap-2">
-                <MapPin className="w-4 h-4 mt-0.5 text-[#D9773A] shrink-0" />
-                <span>
-                  {t.footer.destination}
-                  <br />
-                  {t.footer.location}
-                </span>
-              </div>
-
-              <div className="flex gap-2">
-                <Phone className="w-4 h-4 mt-0.5 text-[#D9773A] shrink-0" />
-                <a href={`tel:${t.footer.phone.replace(/\s/g, '')}`} className="hover:text-white">
-                  {t.footer.phone}
-                </a>
-              </div>
-
-              <div className="flex gap-2">
-                <Mail className="w-4 h-4 mt-0.5 text-[#D9773A] shrink-0" />
-                <a href={`mailto:${t.footer.email}`} className="hover:text-white">
-                  {t.footer.email}
-                </a>
-              </div>
-            </div>
-          </div>
-
-          {/* Secure & Direct */}
-          <div className="bg-white/[0.06] rounded-[20px] p-5 border border-white/10">
-            <div className="flex items-center gap-2 text-[12px] font-[700] tracking-[0.12em] uppercase text-[#8FBDA3]">
-              <Shield className="w-4 h-4" />
-              {t.footer.secureDirect}
-            </div>
-
-            <p className="text-[13px] leading-[1.5] text-white/60 mt-3">
-              {t.footer.paymentInfo}
-            </p>
-
-            <div className="flex flex-wrap gap-2 mt-4 text-[10px] font-[700] tracking-wide">
-              <span className="px-2.5 py-1 rounded-full bg-white text-[#1A3A2F]">
-                STRIPE
-              </span>
-              <span className="px-2.5 py-1 rounded-full bg-white text-[#1A3A2F]">
-                PAYPAL
-              </span>
-              <span className="px-2.5 py-1 rounded-full border border-white/20 text-white/60">
-                CASH
-              </span>
-            </div>
-          </div>
-
-        </div>
-
-        {/* Legal */}
-        <div className="flex flex-wrap items-center justify-between gap-4 pt-6 text-[12px] text-white/40">
-          <span>{t.footer.legal}</span>
-
-          <span className="flex gap-4">
-            <Link to="/privacy" className="hover:text-white/70">
-              privacy
-            </Link>
-
-            <Link to="/terms" className="hover:text-white/70">
-              terms
-            </Link>
-
-            <Link to="/Imprint" className="hover:text-white/70">
-              imprint
-            </Link>
-          </span>
-        </div>
-
-      </div>
-    </footer>
-  );
-}
 
 function Badge({ children }: { children: React.ReactNode }) {
   return <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-white border border-black/10 text-[11px] font-[700] tracking-[0.08em] uppercase text-[#1A3A2F]">{children}</span>;
@@ -352,7 +216,7 @@ function BookingWidget({ exp }: { exp: typeof experiences[0] }) {
       <div className="bg-white rounded-[24px] border border-black/5 p-6 text-center">
         <div className="w-14 h-14 rounded-full bg-[#8FBDA3]/20 text-[#1A3A2F] grid place-items-center mx-auto mb-4"><Check className="w-7 h-7"/></div>
         <h4 className="font-display text-[20px] font-[650]">Booking received — shukran!</h4>
-        <p className="text-[13px] text-[#8A7D6B] mt-2">We’ll confirm on WhatsApp & email within 2 hours. Free cancellation 24h before.</p>
+        <p className="text-[13px] text-[#8A7D6B] mt-2">We’ll confirm on WhatsApp & email within 2 minutes. Free cancellation 24h before.</p>
         <a href={WA_LINK(`Hi! I just booked ${exp.title[lang as 'en'|'fr'|'es']} for ${guests} guests on ${date}`)} target="_blank" className="mt-4 inline-flex h-11 px-6 items-center justify-center rounded-full bg-[#1A3A2F] text-white text-[13px] font-[650] w-full">Open WhatsApp confirmation</a>
       </div>
     );
@@ -417,8 +281,13 @@ function BookingWidget({ exp }: { exp: typeof experiences[0] }) {
           <option value={2}>2 guests</option>
           <option value={3}>3 guests</option>
           <option value={4}>4 guests</option>
-          <option value={6}>5-6 guests</option>
-          <option value={8}>7-10 guests</option>
+          <option value={5}>5 guests</option>
+          <option value={6}>6 guests</option>
+          <option value={7}>7 guests</option>
+          <option value={8}>8 guests</option>
+          <option value={9}>9 guests</option>
+          <option value={10}>10 guests</option>
+          <option value={11}>+11 guests</option>
           
         </select>
       </label>
@@ -1044,669 +913,19 @@ function ExperienceDetailPage() {
   );
 }
 
-function AboutPage() {
-  return (
-    <main className="max-w-[1280px] mx-auto px-6 lg:px-8 py-10">
-      <div className="grid lg:grid-cols-2 gap-12 items-start">
-        <div>
-          <Badge>About Us • Community-led since 2014</Badge>
-          <h1 className="font-display text-[42px] lg:text-[56px] font-[650] leading-[0.9] tracking-tight mt-4">We are not a tour company.<br/>We are a valley.</h1>
-          <p className="text-[15px] leading-[1.7] text-[#5A5348] mt-6">Ourika valle Authentic started when Fatima asked tourists filming her tabouna: “If you like bread, why don’t you make it with me tomorrow?” Word spread. Brahim’s house, Hassan’s trails, Khadija’s cooperative. No agency, no commission — just neighbors inviting you in. Today 27 families host, guide, cook, farm with you. Every euro stays.</p>
-          <div className="mt-8 grid grid-cols-3 gap-4">
-            {[{k:'2,400+',v:'Travelers hosted'},{k:'27',v:'Families part of network'},{k:'€182k',v:'Direct to locals since 2022'}].map((s,i)=>(
-              <div key={i} className="rounded-[18px] bg-white border border-black/5 p-4"><div className="font-display text-[28px] font-[700] leading-none">{s.k}</div><div className="text-[12px] text-[#8A7D6B] mt-2">{s.v}</div></div>
-            ))}
-          </div>
+// function GalleryPage() {
+//   const imgs = [,"/images/cooking.jpg","/images/waterfall.jpg","/images/mint-tea.jpg","/images/bread.jpg","/images/cooperative.jpg","/images/hiking.jpg","/images/ourika-river.jpg","/images/farm.jpg","/images/spices.jpg","/images/village2.jpg",];
+//   return (
+//     <main className="max-w-[1280px] mx-auto px-6 lg:px-8 py-10">
+//       <h1 className="font-display text-[42px] font-[650] leading-[0.9] tracking-tight">Gallery — Atlas light, Berber life.</h1>
+//       <p className="text-[14px] text-[#8A7D6B] mt-3 max-w-[50ch]">All photos by travelers & families (no stock staging). Optimized WebP, lazy-loaded, shot on iPhone & Fuji.</p>
+//       <div className="mt-8 masonry">
+//         {imgs.map((src,i)=><img key={i} src={src} alt={`Ourika gallery ${i}`} loading="lazy" className="w-full rounded-[18px] border border-black/5"/>)}
+//       </div>
+//     </main>
+//   );
+// }
 
-          <h3 className="font-display text-[22px] font-[650] mt-10">Our promises</h3>
-          <div className="mt-4 grid gap-3">
-            {[
-              '100% of your payment goes to hosting families (we show breakdown)',
-              'No fake folklorique staging — real homes, real work',
-              'Women-led cooperative gets priority & fair price',
-              'Free cancellation 24h before, instant confirmation',
-              'We speak Tashelhit, Darija, Arabic, French, English, Spanish.German',
-            ].map((t,i)=><div key={i} className="flex gap-3 text-[14px] leading-[1.5]"><span className="w-6 h-6 rounded-full bg-[#F5EBDC] grid place-items-center shrink-0 mt-0.5"><Check className="w-3.5 h-3.5"/></span>{t}</div>)}
-          </div>
-        </div>
-        <div className="grid gap-4">
-          <img src="/images/cooperative.jpg" alt="cooperative" className="rounded-[24px] aspect-[4/3] object-cover w-full" loading="lazy"/>
-          <div className="grid grid-cols-2 gap-4">
-            <img src="/images/bread.jpg" alt="bread" className="rounded-[20px] aspect-square object-cover" loading="lazy"/>
-            <img src="/images/farm.jpg" alt="farm" className="rounded-[20px] aspect-square object-cover" loading="lazy"/>
-          </div>
-        </div>
-      </div>
-    </main>
-  );
-}
-
-function GalleryPage() {
-  const imgs = [,"/images/cooking.jpg","/images/waterfall.jpg","/images/mint-tea.jpg","/images/bread.jpg","/images/cooperative.jpg","/images/hiking.jpg","/images/ourika-river.jpg","/images/farm.jpg","/images/spices.jpg","/images/village2.jpg",];
-  return (
-    <main className="max-w-[1280px] mx-auto px-6 lg:px-8 py-10">
-      <h1 className="font-display text-[42px] font-[650] leading-[0.9] tracking-tight">Gallery — Atlas light, Berber life.</h1>
-      <p className="text-[14px] text-[#8A7D6B] mt-3 max-w-[50ch]">All photos by travelers & families (no stock staging). Optimized WebP, lazy-loaded, shot on iPhone & Fuji.</p>
-      <div className="mt-8 masonry">
-        {imgs.map((src,i)=><img key={i} src={src} alt={`Ourika gallery ${i}`} loading="lazy" className="w-full rounded-[18px] border border-black/5"/>)}
-      </div>
-    </main>
-  );
-}
-
-const blogPosts = [
-  
-{
-  slug: 'ourika-valley-tours-guide',
-  title: 'Ourika Valley Tours: The Complete 2026 Guide (40 min from Marrakech)',
-  excerpt: 'Discover the best things to do in Ourika Valley, from traditional Amazigh villages and mountain walks to local food, waterfalls, and authentic experiences. Find out when to visit, what to expect, and how to plan your perfect day trip from Marrakech.',
-  image: '/images/ourika-river.jpg',
-  image2:'/images/experiencia_agrícola.webp',
-  keywords: 'Ourika Valley tours, Ourika Valley day trip, Atlas Mountains Morocco, things to do in Ourika Valley, Marrakech excursions, Setti Fatma waterfalls, Berber villages Morocco',
-  
-  content: [
-    {
-      heading: 'Where is Ourika Valley?',
-      caption: 'The beautiful Ourika Valley, surrounded by the Atlas Mountains.',
-      paragraphs: [
-        'Ourika Valley is located in the foothills of the High Atlas Mountains, approximately 40 minutes to one hour from Marrakech, depending on your starting point and destination within the valley. Following the Ourika River south through the mountains, the road takes you away from the busy streets of Marrakech and into a completely different landscape of green terraces, traditional villages, orchards, and dramatic mountain scenery.',
-        
-        'The valley stretches through several small Amazigh (Berber) communities, where traditional architecture and rural lifestyles remain an important part of everyday life. Along the route, visitors can discover terraced agricultural fields, fruit trees, small local markets, mountain streams, and houses built with traditional earth and stone techniques.',
-        
-        'Unlike some of Morocco’s more developed tourist destinations, Ourika Valley offers a chance to experience a quieter side of the country. It is an excellent destination for travellers who want to combine nature, culture, local food, and outdoor activities without spending an entire day travelling from Marrakech.',
-        
-        'The journey itself is part of the experience. As you leave the city behind, the scenery gradually changes from dry plains to greener mountain landscapes. The closer you get to the upper valley, the more impressive the Atlas Mountains become.'
-      ]
-    },
-
-    {
-      heading: 'What can you discover in Ourika Valley?',
-      paragraphs: [
-        'Ourika Valley offers much more than beautiful mountain views. It is a destination where nature, local traditions, and everyday village life come together. Depending on your interests and the time available, you can spend the day walking through traditional villages, discovering local agriculture, enjoying Moroccan food, or exploring the river and surrounding mountains.',
-        
-        'One of the most interesting aspects of visiting the valley is discovering traditional Amazigh villages. Many communities are built on mountain slopes, surrounded by agricultural terraces and fruit trees. Walking through these villages gives visitors an opportunity to understand how local families live, work, build their homes, and maintain traditions passed down through generations.',
-        
-        'Nature lovers can enjoy walks along the Ourika River, explore mountain trails, discover small waterfalls, and admire the changing landscapes. The river is especially beautiful during spring and summer, when its surroundings become greener and provide a refreshing escape from the heat of Marrakech.',
-        
-        'Food is another important part of the experience. Traditional Moroccan tagines, freshly prepared salads, homemade bread, mint tea, and seasonal local products are commonly enjoyed in the valley. Some restaurants offer terraces overlooking the river, allowing visitors to enjoy their meals surrounded by mountain scenery.',
-        
-        'For travellers looking for something more personal, local experiences can include visiting a traditional family home, learning about Amazigh culture, discovering traditional crafts, or observing everyday activities such as farming and bread preparation. These encounters offer a more meaningful connection with the destination than simply visiting its most popular tourist stops.'
-      ],
-      image: '/images/berber-village.jpg',
-      imageAlt: 'Traditional Amazigh village surrounded by the Atlas Mountains in Ourika Valley'
-    },
-
-    {
-      heading: 'Explore Setti Fatma and its famous waterfalls',
-      paragraphs: [
-        'Setti Fatma is one of the best-known destinations in Ourika Valley. Located further up the valley, this traditional mountain village attracts visitors with its riverside atmosphere, mountain scenery, and famous waterfalls.',
-        
-        'The waterfalls are reached through a mountain walking route that involves uneven paths, rocks, and some steep sections. The first waterfall is generally the most accessible, while reaching the higher waterfalls requires more time, physical effort, and suitable footwear.',
-        
-        'Along the route, visitors can enjoy impressive views of the surrounding mountains, traditional houses, and the river flowing through the valley. Local cafés and small restaurants provide places to rest and enjoy refreshments during the visit.',
-        
-        'If you plan to explore the waterfalls, comfortable walking shoes are strongly recommended. A local mountain guide can also make the experience more enjoyable by helping you navigate the route and explaining the local environment and traditions.'
-      ],
-      image: '/images/waterfall.jpg',
-      imageAlt: 'Waterfall surrounded by rocks and green mountain landscapes in Setti Fatma'
-    },
-
-    {
-      heading: 'Discover traditional Amazigh culture and village life',
-      paragraphs: [
-        'Ourika Valley is home to Amazigh communities with a rich cultural heritage. Often referred to as Berber culture, Amazigh traditions are reflected in the local language, architecture, food, music, clothing, agriculture, and traditional crafts.',
-        
-        'Many families continue to maintain traditional ways of life, combining agriculture, livestock, and small local businesses. Depending on the village, visitors may see terraced fields, walnut trees, apple orchards, traditional irrigation systems, and animals being raised around family homes.',
-        
-        'A visit to a local family can offer a different perspective on Morocco. Instead of only observing the landscape from a vehicle, visitors have the opportunity to meet local people, enjoy homemade mint tea, learn about traditional cooking, and discover how daily life changes with the seasons.',
-        
-        'Handmade carpets are another important part of the region’s cultural heritage. Traditional weaving techniques are passed between generations, with local women creating carpets using different patterns, materials, and natural colours. Learning about this craft provides insight into the creativity and cultural identity of Amazigh communities.',
-        
-        'For responsible travellers, choosing experiences organised directly with local families and guides can help support the communities that make Ourika Valley such a special destination.'
-      ]
-    },
-
-    {
-      heading: 'When is the best time to visit Ourika Valley?',
-      paragraphs: [
-        'Ourika Valley can be visited throughout the year, but each season offers a different experience. Your ideal time to visit depends on whether you prefer green landscapes, warmer weather, mountain walks, or a quieter atmosphere away from the busiest tourist periods.',
-        
-        'Spring, particularly from March to May, is one of the most beautiful periods to explore the valley. The surrounding landscapes become greener, fruit trees begin to blossom, and the river flows through the valley. Temperatures are generally pleasant for walking and outdoor activities.',
-        
-        'Summer, from June to August, is especially popular with visitors escaping the intense heat of Marrakech. The mountain air and riverside locations offer a refreshing environment. However, weekends and public holidays can be busy, especially around Setti Fatma and the riverside restaurants.',
-        
-        'Autumn, from September to November, is another excellent season. Temperatures become milder, the landscapes take on different colours, and the valley is often more peaceful than during the busiest summer months. It is a great time for photography, village visits, and mountain walks.',
-        
-        'Winter, from December to February, brings colder temperatures, particularly in the higher parts of the Atlas Mountains. Some mountain peaks may be covered with snow, creating beautiful scenery. Visitors should bring warm clothing and check local weather and road conditions before travelling.'
-      ]
-    },
-
-    {
-      heading: 'Half-day or full-day Ourika Valley tour: Which should you choose?',
-      paragraphs: [
-        'A half-day Ourika Valley tour is a good option for travellers with limited time in Marrakech. It usually focuses on the main scenic route, a few photo stops, and a visit to a selected village or riverside location. Depending on your itinerary, you may also have time to explore part of the Setti Fatma area.',
-        
-        'However, a half-day visit can feel rushed if you want to explore the waterfalls, meet local families, enjoy a traditional lunch, and discover the surrounding villages. Travel time and road conditions should also be considered when planning your schedule.',
-        
-        'A full-day tour offers more flexibility and allows you to experience the valley at a slower pace. You can combine mountain scenery, village visits, a traditional Moroccan meal, local cultural experiences, and outdoor activities without constantly watching the clock.',
-        
-        'If this is your first visit to the Atlas Mountains, a full-day experience is generally the better choice. It gives you more opportunities to discover the region beyond the main tourist stops and enjoy a more authentic connection with local life.'
-      ]
-    },
-
-    {
-      heading: 'What should you eat in Ourika Valley?',
-      paragraphs: [
-        'Food is an essential part of discovering Moroccan culture, and Ourika Valley offers several opportunities to enjoy traditional homemade dishes. Many restaurants and local establishments are located along the river, where visitors can enjoy lunch with views of the surrounding mountains.',
-        
-        'Moroccan tagine is one of the most popular dishes. Prepared slowly in a traditional clay cooking pot, it can include chicken, lamb, beef, vegetables, olives, and seasonal ingredients. Vegetable tagines are also a delicious option for visitors who prefer meat-free meals.',
-        
-        'Freshly baked Moroccan bread is often served with salads, olives, and traditional dishes. Mint tea is another important part of local hospitality and is commonly offered when visiting Moroccan homes.',
-        
-        'For a more personal experience, some local families offer homemade meals prepared using traditional recipes. Sharing food in a family setting can be a wonderful way to discover local hospitality and learn more about everyday life in the valley.'
-      ]
-    },
-
-    {
-      heading: 'How to get to Ourika Valley from Marrakech',
-      paragraphs: [
-        'Ourika Valley is accessible from Marrakech by car, taxi, organised excursion, or private transport. The journey usually takes around 40 minutes to one hour to reach the lower and central parts of the valley, while destinations further up the mountain road require additional travel time.',
-        
-        'A private tour is a convenient option for travellers who want flexibility and the possibility of stopping at different locations along the way. You can take photographs, visit villages, explore local experiences, and spend more time in places that interest you.',
-        
-        'Shared excursions can be a more affordable alternative, although they generally follow a fixed itinerary and may include several scheduled stops. Public transport and local taxis are also possible, but visitors should check return arrangements and availability, especially if travelling to more remote villages.',
-        
-        'If you want to discover places away from the main tourist route, travelling with a local guide can make the experience easier. A guide familiar with the valley can help you understand the region, communicate with local communities, and find experiences that are not always included in standard excursions.'
-      ]
-    },
-
-    {
-      heading: 'How to avoid tourist traps and enjoy an authentic experience',
-      paragraphs: [
-        'Ourika Valley is a popular destination, and like many tourist areas, some stops are designed primarily for visitors. This does not mean that every tourist restaurant or organised excursion should be avoided, but it is worth understanding what is included in your tour before booking.',
-        
-        'Ask for a clear itinerary and check whether transportation, meals, entrance fees, and guiding services are included in the advertised price. Some inexpensive excursions may include additional stops at shops or businesses where visitors are encouraged to make purchases.',
-        
-        'If visiting the waterfalls, make sure you understand the walking route and whether a guide is included. You should never feel pressured to purchase a service or product that you do not want.',
-        
-        'Consider supporting local families, independent guides, artisans, and small businesses. Buying handmade products directly from the people who create them and choosing locally organised experiences can help ensure that more of your travel spending benefits the community.',
-        
-        'Most importantly, take your time. Ourika Valley is not simply a destination to photograph and leave. Its landscapes, traditions, and hospitality are best appreciated when you slow down and connect with the people and places around you.'
-      ]
-    },
-
-    {
-      heading: 'Why visit Ourika Valley with a local guide?',
-      paragraphs: [
-        'Exploring Ourika Valley with someone who knows the region can transform an ordinary day trip into a more meaningful experience. Local guides understand the villages, mountain routes, seasonal changes, and cultural traditions that make this part of the Atlas Mountains unique.',
-        
-        'Instead of following only the most popular tourist route, a local guide can help you discover smaller villages, meet local families, learn about traditional agriculture, and understand the history and lifestyle of the Amazigh communities.',
-        
-        'A locally organised experience can also provide more direct economic support to the people who live in the valley. From guides and drivers to family-run restaurants and local artisans, responsible tourism creates opportunities for different members of the community.',
-        
-        'Whether you are interested in hiking, cultural discoveries, traditional food, photography, or simply enjoying nature, a local guide can help you organise a day that matches your interests and travel pace.'
-      ]
-    },
-
-    {
-      heading: 'Plan your Ourika Valley experience',
-      paragraphs: [
-        'Ourika Valley is an excellent destination for travellers looking to discover another side of Morocco beyond the busy streets and historic monuments of Marrakech. Within a relatively short journey, you can experience mountain landscapes, traditional villages, local cuisine, beautiful riverside locations, and the hospitality of Amazigh communities.',
-        
-        'Whether you choose a half-day excursion or a full-day adventure, the valley offers something for different types of travellers. Couples can enjoy peaceful mountain scenery, families can discover rural life, and outdoor enthusiasts can explore walking routes and waterfalls.',
-        
-        'At Atlas & Desert, we believe that discovering Morocco should be about more than visiting famous landmarks. Our experiences focus on nature, local culture, and meaningful connections with the families and communities of the Atlas Mountains.',
-        
-        'Join us to discover Ourika Valley through the eyes of local people, explore the beauty of the Atlas Mountains, and experience the traditions and hospitality that make this region unforgettable.'
-      ]
-    }
-  ]
-},
-
-
-]
-
-function BlogPage() {
-  const featured = blogPosts[0];
-  const secondaryPosts = blogPosts.slice(1, 3);
-  const remainingPosts = blogPosts.slice(3);
-
-  return (
-    <main className="min-h-screen  text-white">
-
-      {/* TOP HEADER */}
-      
-
-      {/* NEWS GRID */}
-      <div className="max-w-[1600px] mx-auto px-3 sm:px-5 py-5">
-
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3">
-
-          {/* FEATURED ARTICLE */}
-          {featured && (
-            <Link
-              to={`/blog/${featured.slug}`}
-              className="relative lg:col-span-2 lg:row-span-2 min-h-[360px] lg:min-h-[560px] rounded-xl overflow-hidden group bg-[#333]"
-            >
-              <img
-                src={featured.image}
-                alt={featured.title}
-                className="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
-              />
-
-              <div className="absolute inset-0 bg-gradient-to-t from-black/90 via-black/20 to-transparent" />
-
-              <div className="absolute bottom-0 left-0 right-0 p-5 sm:p-8">
-                <span className="inline-block bg-[#D9773A] px-3 py-1 text-[9px] uppercase tracking-widest font-bold mb-4">
-                  Featured story
-                </span>
-
-                <h2 className="font-display text-3xl sm:text-4xl lg:text-5xl font-semibold leading-tight max-w-2xl">
-                  {featured.title}
-                </h2>
-
-                <p className="text-sm text-white/70 mt-3 max-w-xl line-clamp-2">
-                  {featured.excerpt}
-                </p>
-
-                <span className="inline-flex items-center gap-2 mt-5 text-[10px] uppercase tracking-widest font-bold">
-                  Read full story
-                  <ArrowUpRight className="w-4 h-4" />
-                </span>
-              </div>
-            </Link>
-          )}
-
-          {/* SECONDARY ARTICLES */}
-          {secondaryPosts.map((post) => (
-            <Link
-              key={post.slug}
-              to={`/blog/${post.slug}`}
-              className="bg-[#303030] rounded-xl overflow-hidden group hover:bg-[#383838] transition-colors"
-            >
-              <div className="aspect-[16/9] overflow-hidden">
-                <img
-                  src={post.image}
-                  alt={post.title}
-                  loading="lazy"
-                  className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
-                />
-              </div>
-
-              <div className="p-4">
-                <span className="text-[9px] text-[#D9773A] uppercase tracking-widest font-bold">
-                  {post.keywords}
-                </span>
-
-                <h3 className="font-display text-xl font-semibold leading-snug mt-2 line-clamp-3">
-                  {post.title}
-                </h3>
-
-                <p className="text-xs text-white/50 leading-relaxed mt-2 line-clamp-2">
-                  {post.excerpt}
-                </p>
-
-                <div className="flex items-center justify-between mt-4 text-white/60">
-                  <span className="text-[9px] uppercase tracking-widest">
-                    Discover story
-                  </span>
-                  <ArrowUpRight className="w-4 h-4 group-hover:text-[#D9773A]" />
-                </div>
-              </div>
-            </Link>
-          ))}
-
-          {/* REMAINING ARTICLES */}
-          {remainingPosts.map((post) => (
-            <Link
-              key={post.slug}
-              to={`/blog/${post.slug}`}
-              className="bg-[#303030] rounded-xl overflow-hidden group hover:bg-[#383838] transition-colors"
-            >
-              <div className="aspect-[16/9] overflow-hidden">
-                <img
-                  src={post.image}
-                  alt={post.title}
-                  loading="lazy"
-                  className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
-                />
-              </div>
-
-              <div className="p-4">
-                <span className="text-[9px] text-[#D9773A] uppercase tracking-widest font-bold">
-                  {post.keywords}
-                </span>
-
-                <h3 className="font-display text-lg font-semibold leading-snug mt-2 line-clamp-2">
-                  {post.title}
-                </h3>
-
-                <p className="text-xs text-white/50 leading-relaxed mt-2 line-clamp-2">
-                  {post.excerpt}
-                </p>
-
-                <div className="flex justify-between items-center mt-4 text-[9px] uppercase tracking-widest text-white/60">
-                  <span>Read story</span>
-                  <ArrowUpRight className="w-4 h-4 group-hover:text-[#D9773A]" />
-                </div>
-              </div>
-            </Link>
-          ))}
-
-        </div>
-
-        {/* BOTTOM BANNER */}
-        <section className="mt-8 rounded-xl bg-[#303030] border border-white/10 p-7 sm:p-10 flex flex-col md:flex-row justify-between items-start md:items-center gap-6">
-          <div>
-            <span className="text-[10px] uppercase tracking-[0.2em] text-[#D9773A] font-bold">
-              Beyond the stories
-            </span>
-            <h2 className="font-display text-2xl sm:text-3xl mt-3">
-              Experience the real Morocco.
-            </h2>
-            <p className="text-sm text-white/50 mt-2">
-              Discover local culture, mountain villages and authentic experiences.
-            </p>
-          </div>
-
-          <Link
-            to="/experiences"
-            className="px-6 py-4 bg-[#D9773A] hover:bg-[#E58A4F] text-white text-[10px] uppercase tracking-widest font-bold inline-flex items-center gap-3"
-          >
-            Explore experiences
-            <ArrowUpRight className="w-4 h-4" />
-          </Link>
-        </section>
-
-      </div>
-    </main>
-  );
-}
-
-
-function BlogDetailPage() {
-  const { slug } = useParams();
-
-  const post = blogPosts.find((p) => p.slug === slug);
-
-  if (!post) {
-    return (
-      <main className="min-h-screen bg-[#202020] text-white flex flex-col items-center justify-center px-5">
-        <h1 className="font-display text-4xl">Story not found</h1>
-        <p className="text-white/50 mt-3">
-          This article may have been moved or no longer exists.
-        </p>
-        <Link
-          to="/blog"
-          className="mt-7 px-6 py-3 bg-[#D9773A] text-white text-xs uppercase tracking-widest"
-        >
-          Back to journal
-        </Link>
-      </main>
-    );
-  }
-
-  const relatedPosts = blogPosts
-    .filter((p) => p.slug !== post.slug)
-    .slice(0, 3);
-
-  // Article content should be added to each blogPosts item.
-  const sections = post.content || [];
-
-  return (
-    <main className="min-h-screen bg-[#202020] text-white">
-
-      {/* HEADER */}
-      <header className="border-b border-white/10">
-        <div className="max-w-[1400px] mx-auto px-5 sm:px-8 py-5 flex justify-between items-center">
-
-         
-
-        
-        </div>
-      </header>
-
-      {/* ARTICLE INTRO */}
-      <section className="max-w-[1100px] mx-auto px-5 sm:px-8 pt-12 sm:pt-16 pb-9">
-
-        <div className="flex flex-wrap items-center gap-3 text-[10px] uppercase tracking-[0.15em] mb-7">
-          <Link to="/" className="text-white/40 hover:text-[#D9773A]">
-            Home
-          </Link>
-          <span className="text-white/20">/</span>
-          <Link to="/blog" className="text-white/40 hover:text-[#D9773A]">
-            Journal
-          </Link>
-          <span className="text-white/20">/</span>
-         
-        </div>
-
-        <div className="max-w-4xl">
-
-          
-
-          <h1 className="font-display text-[36px] sm:text-[50px] lg:text-[64px] font-semibold leading-[1.08] tracking-[-0.035em] mt-6">
-            {post.title}
-          </h1>
-
-          <p className="text-[15px] sm:text-[17px] leading-[1.9] text-white/55 mt-6 max-w-3xl">
-            {post.excerpt}
-          </p>
-
-         
-
-        </div>
-      </section>
-
-      {/* FEATURED IMAGE */}
-      <section className="max-w-[1400px] mx-auto px-3 sm:px-8">
-  <div className="grid grid-cols-2 gap-3 overflow-hidden rounded-xl">
-
-    <div className="h-[220px] sm:h-[400px] overflow-hidden rounded-xl">
-      <img
-        src={post.image}
-        alt={post.title}
-        className="w-full h-full object-cover"
-      />
-    </div>
-
-    <div className="h-[220px] sm:h-[400px] overflow-hidden rounded-xl">
-      <img
-        src={post.image2}
-        alt={`${post.title} - second image`}
-        className="w-full h-full object-cover"
-      />
-    </div>
-
-  </div>
-</section>
-
-      {/* ARTICLE BODY */}
-      <section className="max-w-[1200px] mx-auto px-5 sm:px-8 py-14 lg:py-20">
-
-        <div className="grid lg:grid-cols-[1fr_280px] gap-12 lg:gap-20">
-
-          {/* MAIN CONTENT */}
-          <article className="min-w-0 max-w-[760px]">
-
-            {sections.length > 0 ? (
-              <div className="space-y-10">
-                {sections.map((section, index) => (
-                  <section key={index} id={`section-${index}`}>
-                    {section.heading && (
-                      <h2 className="font-display text-2xl sm:text-3xl font-semibold leading-tight mb-5">
-                        {section.heading}
-                      </h2>
-                    )}
-
-                    {section.paragraphs?.map((paragraph, i) => (
-                      <p
-                        key={i}
-                        className="text-[15px] leading-[2] text-white/65 mb-5"
-                      >
-                        {paragraph}
-                      </p>
-                    ))}
-
-                    {section.image && (
-                      <figure className="my-8">
-                        <img
-                          src={section.image}
-                          alt={section.imageAlt || section.heading || post.title}
-                          loading="lazy"
-                          className="w-full rounded-xl object-cover"
-                        />
-                        {section.caption && (
-                          <figcaption className="text-xs text-white/40 mt-3">
-                            {/* {section.caption} */}
-                          </figcaption>
-                        )}
-                      </figure>
-                    )}
-                  </section>
-                ))}
-              </div>
-            ) : (
-              <div className="border-l-2 border-[#D9773A] pl-6 py-2">
-                <p className="text-white/50 text-sm leading-relaxed">
-                  Article introduction: {post.excerpt}
-                </p>
-                <p className="text-white/40 text-xs mt-3">
-                  Add the full article sections to this post in blogPosts.
-                </p>
-              </div>
-            )}
-
-            {/* ARTICLE FOOTER */}
-            <div className="mt-14 pt-8 border-t border-white/10">
-              <p className="text-[10px] uppercase tracking-[0.2em] text-[#D9773A] font-bold mb-4">
-                Explore more of Morocco
-              </p>
-              <p className="text-sm text-white/50 leading-relaxed">
-                Discover more stories, local traditions and experiences
-                from the Atlas Mountains and beyond.
-              </p>
-            </div>
-
-          </article>
-
-          {/* SIDEBAR */}
-          <aside className="space-y-8">
-
-            {/* TABLE OF CONTENTS */}
-            {sections.length > 0 && (
-              <div className="bg-[#303030] rounded-xl p-6 sticky top-8">
-                <h3 className="text-[10px] uppercase tracking-[0.18em] font-bold text-[#D9773A] mb-5">
-                  In this article
-                </h3>
-
-                <div className="space-y-4">
-                  {sections.map((section, index) => (
-                    section.heading && (
-                      <a
-                        key={index}
-                        href={`#section-${index}`}
-                        className="block text-sm text-white/60 hover:text-[#D9773A] transition-colors"
-                      >
-                        {section.heading}
-                      </a>
-                    )
-                  ))}
-                </div>
-              </div>
-            )}
-
-            {/* EXPERIENCE CTA */}
-            <div className="bg-[#303030] rounded-xl p-6">
-              <span className="text-[9px] uppercase tracking-[0.2em] text-[#D9773A] font-bold">
-                Discover Morocco
-              </span>
-
-              <h3 className="font-display text-2xl leading-tight mt-4">
-                Experience the real Atlas.
-              </h3>
-
-              <p className="text-xs text-white/50 leading-[1.8] mt-4">
-                Explore mountain villages, local food and authentic
-                experiences with people who call this place home.
-              </p>
-
-              <Link
-                to="/experiences"
-                className="mt-6 flex justify-between items-center px-4 py-3 bg-[#D9773A] text-white text-[10px] uppercase tracking-wider font-bold hover:bg-[#E58A4F] transition-colors"
-              >
-                Explore experiences
-                <ArrowUpRight className="w-4 h-4" />
-              </Link>
-            </div>
-
-          </aside>
-
-        </div>
-      </section>
-
-      {/* RELATED STORIES */}
-      <section className="bg-[#292929] border-t border-white/5">
-        <div className="max-w-[1400px] mx-auto px-5 sm:px-8 py-16">
-
-          <div className="flex justify-between items-end mb-9">
-            <div>
-              <span className="text-[10px] uppercase tracking-[0.2em] text-[#D9773A] font-bold">
-                Keep exploring
-              </span>
-              <h2 className="font-display text-3xl sm:text-4xl mt-3">
-                Related stories
-              </h2>
-            </div>
-
-            <Link
-              to="/blog"
-              className="text-[10px] uppercase tracking-widest text-white/50 hover:text-[#D9773A]"
-            >
-              View all stories →
-            </Link>
-          </div>
-
-          <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
-
-            {relatedPosts.map((related) => (
-              <Link
-                key={related.slug}
-                to={`/blog/${related.slug}`}
-                className="bg-[#353535] rounded-xl overflow-hidden group"
-              >
-                <div className="aspect-[16/9] overflow-hidden">
-                  <img
-                    src={related.image}
-                    alt={related.title}
-                    loading="lazy"
-                    className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
-                  />
-                </div>
-
-                <div className="p-5">
-                  <span className="text-[9px] text-[#D9773A] uppercase tracking-widest font-bold">
-                    {related.keywords}
-                  </span>
-
-                  <h3 className="font-display text-xl leading-snug font-semibold mt-3 group-hover:text-[#E49A65] transition-colors">
-                    {related.title}
-                  </h3>
-
-                  <p className="text-xs text-white/45 mt-3 leading-relaxed line-clamp-2">
-                    {related.excerpt}
-                  </p>
-                </div>
-              </Link>
-            ))}
-
-          </div>
-        </div>
-      </section>
-
-    </main>
-  );
-}
 
 
 
@@ -1876,39 +1095,40 @@ function ScrollTop() {
 }
 
 export default function App() {
-  return (
-    <LangProvider>
-      <BrowserRouter>
-        <ScrollTop/>
-        <div className="min-h-screen bg-[#FFFBF2] text-[#1A3A2F] selection:bg-[#D9773A]/20">
-          <Header/>
-          <Routes>
-            <Route path="/" element={<HomePage/>}/>
-            <Route path="/experiences" element={<ExperiencesPage/>}/>
-            <Route path="/experiences/:slug" element={<ExperienceDetailPage/>}/>
-            <Route path="/half-day-tours" element={<HalfDayPage/>}/>
-            <Route path="/full-day-tours" element={<FullDayPage/>}/>
-            
-            <Route path="/sahara-desert"element={<SaharaDesertPage />} 
-/>
-            <Route path="/about" element={<AboutPage/>}/>            
-            <Route path="/gallery" element={<GalleryPage/>}/>
-            <Route path="/blog" element={<BlogPage/>}/>
-           
-<Route path="/blog/:slug" element={<BlogDetailPage />} />
-            <Route path="/contact" element={<ContactPage/>}/>
-            <Route path="/privacy" element={<Privacy />} />
-            <Route path="/terms" element={<Terms />} />
-            <Route path="/imprint" element={<Imprint />} />
-          </Routes>
-          <Footer/>
+                return (
+                  <LangProvider>
+                    <BrowserRouter>
+                      <ScrollTop />
 
-          {/* WhatsApp float */}
-          <a href={WA_LINK('Salam! I found you on Ourika Authentic website')} target="_blank" aria-label="WhatsApp" className="fixed bottom-5 right-5 z-[60] w-[56px] h-[56px] rounded-full bg-[#25D366] text-white shadow-[0_12px_30px_rgba(0,0,0,0.25)] grid place-items-center hover:scale-[1.05] transition">
-            <span className="text-[24px]">💬</span>
-          </a>
-        </div>
-      </BrowserRouter>
-    </LangProvider>
-  );
-}
+                      <div className="min-h-screen bg-[#FFFBF2] text-[#1A3A2F] selection:bg-[#D9773A]/20">
+
+                        <Header />
+
+                        {/* Main pages */}
+                        <Routes>
+                          <Route path="/" element={<HomePage />} />
+                          <Route path="/experiences" element={<ExperiencesPage />} />
+                          <Route path="/experiences/:slug" element={<ExperienceDetailPage />} />
+                          <Route path="/half-day-tours" element={<HalfDayPage />} />
+                          <Route path="/full-day-tours" element={<FullDayPage />} />
+                          <Route path="/sahara-desert" element={<SaharaDesertPage />} />
+                        </Routes>
+
+                        <Footer />
+
+                        {/* WhatsApp floating button */}
+                        <a
+                          href={WA_LINK("Salam! I found you on Atlas & Desierto website")}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          aria-label="WhatsApp"
+                          className="fixed bottom-5 right-5 z-[60] w-[56px] h-[56px] rounded-full bg-[#25D366] text-white shadow-[0_12px_30px_rgba(0,0,0,0.25)] grid place-items-center hover:scale-[1.05] transition"
+                        >
+                          <span className="text-[24px]">💬</span>
+                        </a>
+
+                      </div>
+                    </BrowserRouter>
+                  </LangProvider>
+                );
+              }
