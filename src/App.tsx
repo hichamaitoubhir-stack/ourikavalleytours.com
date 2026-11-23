@@ -7,7 +7,13 @@ import {
   Mountain, UtensilsCrossed, Droplets, Home as HomeIcon,
   Leaf, Heart, Quote, Check, Shield, Calendar,
   Mail, Phone, Instagram, Facebook, Youtube,
-  ChevronRight, Play, Sparkles
+  ChevronRight, Play, Sparkles,
+Home,
+  Compass,
+  Sun,
+  CalendarDays,
+  BookOpen,
+ 
 } from 'lucide-react';
 import { experiences, reviews as reviewsData } from './lib/data';
 import { LangContext, dict, type Lang } from './lib/i18n';
@@ -20,6 +26,8 @@ import Privacy from "./lib/pages/Privacy";
 import Terms from "./lib/pages/Terms";
 import Imprint from "./lib/pages/Imprint";
 import  Footer  from './lib/footer';
+import BookingWidget from "./lib/BookingWidget";
+import  ContactPage from './lib/contactpage';
 
 
 
@@ -40,64 +48,38 @@ function LangProvider({ children }: { children: React.ReactNode }) {
 
 // --- Header
 
+
 function Header() {
   const { lang, setLang, t } = useContext(LangContext);
   const [open, setOpen] = useState(false);
+  const [langOpen, setLangOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
   const loc = useLocation();
-  useEffect(()=>{ const h=()=>setScrolled(window.scrollY>20); window.addEventListener('scroll',h); return()=>window.removeEventListener('scroll',h); },[]);
-  useEffect(()=>{ setOpen(false); },[loc.pathname]);
+
+  useEffect(() => {
+    const handleScroll = () => setScrolled(window.scrollY > 20);
+    window.addEventListener('scroll', handleScroll);
+    handleScroll();
+
+    return () => window.removeEventListener('scroll', handleScroll);
+  }, []);
+
+  useEffect(() => {
+    setOpen(false);
+    setLangOpen(false);
+  }, [loc.pathname]);
 
   const links = [
-    { to: '/', label: t.nav.home },
-    { to: '/experiences', label: t.nav.experiences },
-    { to: '/half-day-tours', label: t.nav.half },
-    { to: '/full-day-tours', label: t.nav.full },
-    { to: '/sahara-desert', label: 'Sahara-Desert',},   
-     { to: '/blog', label: t.nav.blog },
-    { to: '/contact', label: t.nav.contact },
+    { to: '/', label: t.nav.home, icon: Home },
+    { to: '/experiences', label: t.nav.experiences, icon: Compass },
+    { to: '/half-day-tours', label: t.nav.half, icon: Sun },
+    { to: '/full-day-tours', label: t.nav.full, icon: CalendarDays },
+    { to: '/sahara-desert', label: 'Sahara Desert', icon: Mountain },
+    { to: '/blog', label: t.nav.blog, icon: BookOpen },
+    { to: '/contact', label: t.nav.contact, icon: Mail },
   ];
 
-  return (
-    
-    <>
-      <header className={`fixed top-0 inset-x-0 z-50 transition-all ${scrolled||open?'bg-[#FFFBF2]/90 backdrop-blur-xl shadow-[0_2px_30px_rgba(0,0,0,0.06)]':'bg-transparent'}`}>
-        <div className="mx-auto max-w-[1280px] px-6 lg:px-8 h-[72px] flex items-center justify-between ">
-          <Logo/>
-
-          <nav className="hidden lg:flex items-center gap-1  backdrop-blur  rounded-full p-3 " >
-            {links.map(l=>(
-              <Link key={l.to} to={l.to} className={`px-4 py-2 rounded-full text-[13.5px] font-[550] tracking-[-0.01em] transition ${loc.pathname===l.to?'bg-[#1A3A2F] text-white':'text-[#1A3A2F]/70 hover:text-[#1A3A2F] hover:bg-[#F5EBDC]'}`}>{l.label}</Link>
-            ))}
-          </nav>
-
-          <div className="flex items-center gap-2">
-            <div className="hidden md:flex items-center gap-1 rounded-full bg-white border border-black/5 p-1">
-              {(['en','fr','es'] as Lang[]).map(l=>(
-                <button key={l} onClick={()=>setLang(l)} className={`w-8 h-8 rounded-full text-[11px] font-[700] uppercase tracking-wide transition ${lang===l?'bg-[#1A3A2F] text-white':'text-[#1A3A2F]/60 hover:bg-[#F5EBDC]'}`}>{l}</button>
-              ))}
-            </div>
-           
-            <a href={WA_LINK('Salam! I want to know about Ourika experiences')} target="_blank" className="hidden md:inline-flex h-10 px-4 items-center gap-2 rounded-full bg-[#D9773A] text-white text-[13px] font-[600] hover:bg-[#B85C24] transition">
-              <span className="w-5 h-5 rounded-full bg-white/20 grid place-items-center">↗</span> {t.common.whatsapp}
-            </a>
-            <button onClick={()=>setOpen(!open)} className="lg:hidden w-10 h-10 grid place-items-center rounded-full bg-[#1A3A2F] text-white">
-              {open?<X className="w-5 h-5"/>:<Menu className="w-5 h-5"/>}
-            </button>
-          </div>
-        </div>
-
-        <AnimatePresence>
-          {open && (
-            <motion.div initial={{ opacity:0, y:-10 }} animate={{ opacity:1, y:0 }} exit={{ opacity:0, y:-10 }} className="lg:hidden border-t border-black/5 bg-[#FFFBF2]">
-              <div className="px-6 py-6 grid gap-1">
-                {links.map(l=>(
-                  <Link key={l.to} to={l.to} className={`py-3 text-[18px] font-display font-[550] tracking-tight flex items-center justify-between border-b border-black/5 last:border-0 ${loc.pathname===l.to?'text-[#D9773A]':'text-[#1A3A2F]'}`}>{l.label}<ChevronRight className="w-4 h-4 opacity-40"/></Link>
-                ))}
-               
-                            
-<div className="flex items-center justify-center gap-4 pt-4">
-  {([
+  const languages = [
     {
       code: 'en',
       label: 'English',
@@ -113,42 +95,252 @@ function Header() {
       label: 'Español',
       flag: 'https://flagcdn.com/w80/es.png',
     },
-  ] as const).map((item) => (
-    <button
-      key={item.code}
-      type="button"
-      onClick={() => setLang(item.code)}
-      aria-label={item.label}
-      title={item.label}
-      aria-pressed={lang === item.code}
-      className={`flex h-12 w-12 items-center justify-center rounded-full border-2 transition-all duration-200 hover:scale-110 ${
-        lang === item.code
-          ? 'border-[#D9773A] bg-[#1A3A2F] shadow-md'
-          : 'border-black/10 bg-white'
-      }`}
-    >
-      <img
-        src={item.flag}
-        alt={item.label}
-        className="h-6 w-6 rounded-full object-cover"
-        loading="lazy"
-      />
-    </button>
-  ))}
-</div>
+  ] as const;
 
+  const currentLanguage = languages.find((l) => l.code === lang) || languages[0];
+  const otherLanguages = languages.filter((l) => l.code !== lang);
 
-              {/* labguage */}
+  const isActive = (path: string) =>
+    path === '/'
+      ? loc.pathname === '/'
+      : loc.pathname === path || loc.pathname.startsWith(path + '/');
+
+  return (
+    <>
+      <header
+        className={`fixed top-0 inset-x-0 z-50 transition-all duration-300 ${
+          scrolled || open
+            ? 'bg-[#FFFBF2]/95 backdrop-blur-2xl shadow-[0_8px_35px_rgba(26,58,47,0.07)]'
+            : 'bg-[#FFFBF2]/70 backdrop-blur-md'
+        }`}
+      >
+        <div className="mx-auto max-w-[1440px] px-4 sm:px-6 lg:px-10">
+
+          {/* Main navbar */}
+          <div className="flex h-[76px] items-center justify-between">
+
+            {/* Logo */}
+            <div className="shrink-0">
+              <Logo />
+            </div>
+
+            {/* Desktop navigation */}
+            <nav className="hidden lg:flex items-center gap-1 rounded-full border border-[#1A3A2F]/[0.06] bg-white/65 p-1.5 shadow-sm">
+              {links.map((l) => {
+                const active = isActive(l.to);
+
+                return (
+                  <Link
+                    key={l.to}
+                    to={l.to}
+                    className={`relative px-3.5 py-2 rounded-full text-[12px] font-semibold tracking-wide transition-all duration-200 ${
+                      active
+                        ? 'bg-[#1A3A2F] text-white shadow-sm'
+                        : 'text-[#1A3A2F]/65 hover:text-[#1A3A2F] hover:bg-[#F5EBDC]'
+                    }`}
+                  >
+                    {l.label}
+                  </Link>
+                );
+              })}
+            </nav>
+
+            {/* Right actions */}
+            <div className="flex items-center gap-2.5">
+
+              {/* Language selector */}
+              <div className="relative hidden lg:block">
+                <button
+                  type="button"
+                  onClick={() => setLangOpen(!langOpen)}
+                  className="flex items-center gap-2 rounded-full border border-[#1A3A2F]/10 bg-white/70 p-1.5 pr-3 hover:bg-white transition"
+                  aria-label="Change language"
+                >
+                  <img
+                    src={currentLanguage.flag}
+                    alt={currentLanguage.label}
+                    className="h-7 w-7 rounded-full object-cover"
+                  />
+                  <span className="text-[11px] font-bold uppercase text-[#1A3A2F]">
+                    {lang}
+                  </span>
+                  <ChevronRight
+                    className={`h-3 w-3 text-[#1A3A2F]/50 transition-transform ${
+                      langOpen ? 'rotate-90' : ''
+                    }`}
+                  />
+                </button>
+
+                <AnimatePresence>
+                  {langOpen && (
+                    <motion.div
+                      initial={{ opacity: 0, y: 8, scale: 0.96 }}
+                      animate={{ opacity: 1, y: 0, scale: 1 }}
+                      exit={{ opacity: 0, y: 8, scale: 0.96 }}
+                      className="absolute right-0 top-full mt-3 w-44 rounded-2xl border border-[#1A3A2F]/10 bg-[#FFFBF2] p-2 shadow-xl"
+                    >
+                      {otherLanguages.map((item) => (
+                        <button
+                          key={item.code}
+                          type="button"
+                          onClick={() => {
+                            setLang(item.code);
+                            setLangOpen(false);
+                          }}
+                          className="flex w-full items-center gap-3 rounded-xl px-3 py-2.5 text-sm font-medium text-[#1A3A2F] hover:bg-[#F5EBDC] transition"
+                        >
+                          <img
+                            src={item.flag}
+                            alt={item.label}
+                            className="h-7 w-7 rounded-full object-cover"
+                          />
+                          {item.label}
+                        </button>
+                      ))}
+                    </motion.div>
+                  )}
+                </AnimatePresence>
               </div>
-            </motion.div>
-          )}
-        </AnimatePresence>
+
+              {/* WhatsApp CTA */}
+              <a
+                href={WA_LINK('Salam! I want to know about Ourika experiences.')}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="hidden md:inline-flex h-11 items-center gap-2 rounded-full bg-[#D9773A] px-5 text-[12px] font-bold text-white shadow-[0_4px_14px_rgba(217,119,58,0.18)] hover:bg-[#B85C24] hover:-translate-y-0.5 transition-all duration-200"
+              >
+                <span className="grid h-6 w-6 place-items-center rounded-full bg-white/20">
+                  <ArrowUpRight className="h-3.5 w-3.5" />
+                </span>
+                {t.common.whatsapp}
+              </a>
+
+              {/* Mobile menu button */}
+              <button
+                type="button"
+                onClick={() => setOpen(!open)}
+                aria-label={open ? 'Close menu' : 'Open menu'}
+                className={`lg:hidden grid h-11 w-11 place-items-center rounded-full transition-all ${
+                  open
+                    ? 'bg-[#D9773A] text-white'
+                    : 'bg-[#1A3A2F] text-white hover:bg-[#254B3D]'
+                }`}
+              >
+                {open ? (
+                  <X className="h-5 w-5" />
+                ) : (
+                  <Menu className="h-5 w-5" />
+                )}
+              </button>
+            </div>
+          </div>
+
+          {/* Mobile navigation */}
+          <AnimatePresence>
+            {open && (
+              <motion.div
+                initial={{ height: 0, opacity: 0 }}
+                animate={{ height: 'auto', opacity: 1 }}
+                exit={{ height: 0, opacity: 0 }}
+                transition={{ duration: 0.25, ease: 'easeInOut' }}
+                className="xl:hidden overflow-hidden"
+              >
+                <div className="pb-5 pt-2">
+
+                  {/* Menu links */}
+                  <div className="lg:hidden rounded-[24px] border border-[#1A3A2F]/[0.06] bg-white/65 p-2">
+                    {links.map((l, index) => {
+                      const Icon = l.icon;
+                      const active = isActive(l.to);
+
+                      return (
+                        <motion.div
+                          key={l.to}
+                          initial={{ opacity: 0, x: -8 }}
+                          animate={{ opacity: 1, x: 0 }}
+                          transition={{ delay: index * 0.025 }}
+                        >
+                          <Link
+                            to={l.to}
+                            className={`flex items-center justify-between rounded-xl px-3 py-3 transition ${
+                              active
+                                ? 'bg-[#1A3A2F] text-white'
+                                : 'text-[#1A3A2F] hover:bg-[#F5EBDC]'
+                            }`}
+                          >
+                            <span className="flex items-center gap-3">
+                              <Icon className={`h-[17px] w-[17px] ${
+                                active ? 'text-[#E9A46F]' : 'text-[#1A3A2F]/50'
+                              }`} />
+                              <span className="text-[14px] font-semibold">
+                                {l.label}
+                              </span>
+                            </span>
+
+                            <ChevronRight className={`h-4 w-4 ${
+                              active ? 'text-white/50' : 'text-[#1A3A2F]/25'
+                            }`} />
+                          </Link>
+                        </motion.div>
+                      );
+                    })}
+                  </div>
+
+                  {/* Mobile languages */}
+                  <div className="mt-4 flex items-center justify-between rounded-2xl border border-[#1A3A2F]/[0.06] bg-white/65 p-3">
+                    <span className="text-[11px] font-bold uppercase tracking-[0.12em] text-[#1A3A2F]/45">
+                      ATLAS & DESIERTO - {new Date().getFullYear()}
+                    </span>
+
+                    <div className="flex items-center gap-2">
+                      {languages.map((item) => (
+                        <button
+                          key={item.code}
+                          type="button"
+                          onClick={() => setLang(item.code)}
+                          title={item.label}
+                          aria-label={item.label}
+                          aria-pressed={lang === item.code}
+                          className={`flex h-10 w-10 items-center justify-center rounded-full transition-all ${
+                            lang === item.code
+                              ? 'bg-[#1A3A2F] ring-2 ring-[#D9773A] ring-offset-2 ring-offset-[#FFFBF2]'
+                              : 'bg-white hover:scale-105'
+                          }`}
+                        >
+                          <img
+                            src={item.flag}
+                            alt={item.label}
+                            className="h-6 w-6 rounded-full object-cover"
+                          />
+                        </button>
+                      ))}
+                    </div>
+                  </div>
+
+                  {/* Mobile WhatsApp button */}
+                  <a
+                    href={WA_LINK('Salam! I want to know about Ourika experiences.')}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="mt-3 flex h-12 items-center justify-center gap-2 rounded-full bg-[#D9773A] text-sm font-bold text-white shadow-md hover:bg-[#B85C24] transition"
+                  >
+                    <ArrowUpRight className="h-4 w-4" />
+                    {t.common.whatsapp}
+                  </a>
+                </div>
+              </motion.div>
+            )}
+          </AnimatePresence>
+        </div>
       </header>
-      <div className="h-[72px]" />
-       
+
+      {/* Header spacing */}
+      <div className="h-[76px]" />
     </>
   );
 }
+
+
 //this is footer
 <footer/>
 
@@ -188,183 +380,11 @@ function ExperienceCard({ exp }: { exp: typeof experiences[0] }) {
       </div>
     </Link>
   );
+  // Booking Widget
+  <BookingWidget exp={exp} />
 }
 
-// Booking Widget
-function BookingWidget({ exp }: { exp: typeof experiences[0] }) {
-  const { t, lang } = useContext(LangContext);
-  const [guests, setGuests] = useState(2);
-  const [date, setDate] = useState('');
-  const [name, setName] = useState('');
-  const [email, setEmail] = useState('');
-  const [msg, setMsg] = useState('');
-  const [food, setFood] = useState(false);
-  const [transport, setTransport] = useState(false);
-  const [payMode, setPayMode] = useState<'now'|'later'>('now');
-  const [success, setSuccess] = useState(false);
-  const total = guests * exp.price +(food ? guests * 15 : 0) + (transport ? 80 : 0);
 
-  
-
-  const submit = (e: React.FormEvent) => {
-    e.preventDefault();
-    setSuccess(true);
-  };
-
-  if (success) {
-    return (
-      <div className="bg-white rounded-[24px] border border-black/5 p-6 text-center">
-        <div className="w-14 h-14 rounded-full bg-[#8FBDA3]/20 text-[#1A3A2F] grid place-items-center mx-auto mb-4"><Check className="w-7 h-7"/></div>
-        <h4 className="font-display text-[20px] font-[650]">Booking received — shukran!</h4>
-        <p className="text-[13px] text-[#8A7D6B] mt-2">We’ll confirm on WhatsApp & email within 2 minutes. Free cancellation 24h before.</p>
-        <a href={WA_LINK(`Hi! I just booked ${exp.title[lang as 'en'|'fr'|'es']} for ${guests} guests on ${date}`)} target="_blank" className="mt-4 inline-flex h-11 px-6 items-center justify-center rounded-full bg-[#1A3A2F] text-white text-[13px] font-[650] w-full">Open WhatsApp confirmation</a>
-      </div>
-    );
-  }
-
-  return (
-    
-<form onSubmit={submit} className="bg-white rounded-[28px] border border-[#E8DED0] shadow-[0_20px_60px_rgba(26,58,47,0.12)] overflow-hidden sticky top-[90px]">
-
-  {/* Booking header */}
-  <div className="bg-[#1A3A2F] px-6 py-5 text-white">
-    <div className="flex items-center justify-between gap-3">
-      <div>
-        <p className="text-[11px] uppercase tracking-[0.18em] text-white/60 font-bold">
-          {t.formehead.span}
-        </p>
-        <h3 className="text-[22px] font-bold mt-1">
-         {t.formehead.title}
-        </h3>
-      </div>
-      <div className="w-11 h-11 rounded-full bg-white/10 flex items-center justify-center">
-        <Shield className="w-5 h-5 text-[#D9773A]" />
-      </div>
-    </div>
-
-    <div className="flex items-end justify-between mt-5">
-      <div>
-        <span className="text-[12px] text-white/65">{t.common.from} </span>
-        <div className="flex items-baseline gap-1.5">
-          <span className="text-[34px] font-extrabold tracking-tight">€{exp.price}</span>
-          <span className="text-[12px] text-white/65">{t.common.perPerson}</span>
-        </div>
-      </div>
-
-      <div className="flex items-center gap-1.5 bg-white/10 border border-white/10 px-3 py-2 rounded-full">
-        <Star className="w-4 h-4 fill-[#E8B65A] text-[#E8B65A]" />
-        <span className="text-sm font-bold">{exp.rating}</span>
-        <span className="text-xs text-white/65">({exp.reviewsCount})</span>
-      </div>
-    </div>
-  </div>
-
-  {/* Form fields */}
-  <div className="p-5 lg:p-6">
-
-    <div className="grid grid-cols-2 gap-3">
-      <label className="grid gap-2">
-        <span className="text-[11px] font-bold tracking-[0.1em] uppercase text-[#66594B]">
-          {t.booking.date}
-        </span>
-        <input required type="date" value={date} onChange={e=>setDate(e.target.value)}
-          className="h-12 min-w-0 rounded-xl border border-[#E8DED0] px-3 text-[13px] bg-[#FFFBF2] focus:outline-none focus:ring-2 focus:ring-[#D9773A]/20 focus:border-[#D9773A] transition"/>
-      </label>
-
-      <label className="grid gap-2">
-        <span className="text-[11px] font-bold tracking-[0.1em] uppercase text-[#66594B]">
-          {t.booking.guests}
-        </span>
-        <select value={guests} onChange={e=>setGuests(Number(e.target.value))}
-          className="h-12 min-w-0 rounded-xl border border-[#E8DED0] px-3 text-[13px] bg-[#FFFBF2] focus:outline-none focus:ring-2 focus:ring-[#D9773A]/20 focus:border-[#D9773A] transition">
-          <option value={1}>1 guest</option>
-          <option value={2}>2 guests</option>
-          <option value={3}>3 guests</option>
-          <option value={4}>4 guests</option>
-          <option value={5}>5 guests</option>
-          <option value={6}>6 guests</option>
-          <option value={7}>7 guests</option>
-          <option value={8}>8 guests</option>
-          <option value={9}>9 guests</option>
-          <option value={10}>10 guests</option>
-          <option value={11}>+11 guests</option>
-          
-        </select>
-      </label>
-    </div>
-
-    <div className="grid gap-3 mt-5">
-      <input required placeholder={t.booking.name} value={name} onChange={e=>setName(e.target.value)}
-        className="h-12 rounded-xl border border-[#E8DED0] px-4 text-[14px] bg-[#FFFBF2] placeholder:text-[#A99D8E] focus:outline-none focus:ring-2 focus:ring-[#D9773A]/20 focus:border-[#D9773A] transition"/>
-
-      <input required type="email" placeholder={t.booking.email} value={email} onChange={e=>setEmail(e.target.value)}
-        className="h-12 rounded-xl border border-[#E8DED0] px-4 text-[14px] bg-[#FFFBF2] placeholder:text-[#A99D8E] focus:outline-none focus:ring-2 focus:ring-[#D9773A]/20 focus:border-[#D9773A] transition"/>
-
-      <textarea placeholder={t.booking.message} value={msg} onChange={e=>setMsg(e.target.value)} rows={3}
-        className="rounded-xl border border-[#E8DED0] p-4 text-[14px] bg-[#FFFBF2] placeholder:text-[#A99D8E] focus:outline-none focus:ring-2 focus:ring-[#D9773A]/20 focus:border-[#D9773A] resize-none transition"/>
-    </div>
-
-    {/* Payment choice */}
-    <div className="mt-5">
-      <p className="text-[11px] font-bold uppercase tracking-[0.1em] text-[#66594B] mb-2">
-        Payment preference
-      </p>
-      <div className="flex gap-2 p-1.5 rounded-xl bg-[#F5EBDC] border border-[#E8DED0]">
-        <button type="button" onClick={()=>setPayMode('now')}
-          className={`flex-1 min-h-[44px] rounded-lg text-[12px] font-bold transition-all ${payMode==='now'?'bg-[#1A3A2F] text-white shadow-md':'text-[#1A3A2F]/70 hover:bg-white/60'}`}>
-          {t.booking.pay}
-        </button>
-        <button type="button" onClick={()=>setPayMode('later')}
-          className={`flex-1 min-h-[44px] rounded-lg text-[12px] font-bold transition-all ${payMode==='later'?'bg-[#1A3A2F] text-white shadow-md':'text-[#1A3A2F]/70 hover:bg-white/60'}`}>
-          {t.booking.payLater}
-        </button>
-      </div>
-    </div>
-
-    {/* Price summary */}
-    <div className="mt-5 p-4 rounded-2xl bg-[#FFFBF2] border border-[#E8DED0]">
-      <div className="flex items-center justify-between text-[13px]">
-        <span className="text-[#8A7D6B]">{guests} x € {exp.price}</span>
-        <span className="font-semibold text-[#1A3A2F]">€{total}</span>
-      </div>
-      <div className="h-px bg-[#E8DED0] my-3"/>
-      <div className="flex items-center justify-between">
-        <span className="text-sm font-bold text-[#1A3A2F]">Total price</span>
-        <span className="text-[25px] font-extrabold text-[#1A3A2F]">€{total}</span>
-      </div>
-    </div>
-
-    {/* Main CTA */}
-    <button type="submit"
-      className="mt-5 w-full min-h-[54px] cursor-pointer rounded-full bg-[#D9773A] text-black font-extrabold text-[15px] tracking-wide hover:bg-[] hover:shadow-lg hover:-translate-y-0.5 active:translate-y-0 transition-all duration-200 flex items-center justify-center gap-2 shadow-[0_8px_20px_rgba(217,119,58,0.25)]">
-      <Shield className="w-4 h-4"/>
-      {payMode==='now'?`Pay €${total} - confirm`:`Reserve for €${total}`}
-    </button>
-
-    {/* Alternative contact and cancellation */}
-    <div className="grid grid-cols-2 gap-2 mt-3">
-      <a href={WA_LINK(`Salam! Question about ${exp.title[lang as 'en'|'fr'|'es']} - ${guests} guests`)}
-        target="_blank" rel="noopener noreferrer"
-        className="min-h-[44px] rounded-full border border-[#D9E5DD] bg-[#F1F7F2] grid place-items-center text-[12px] font-bold text-[#1A3A2F] hover:bg-[#E2EFE5] transition">
-        💬 WhatsApp 
-      </a>
-      <span className="min-h-[44px] rounded-full bg-[#F5EBDC] grid place-items-center text-[11px] font-semibold text-[#75634D]">
-        ✓ Free cancel 24h
-      </span>
-    </div>
-
-    <p className="text-[11px] leading-relaxed text-[#8A7D6B] mt-5 text-center">
-      {t.formehead.span}
-    </p>
-  </div>
-</form>
-
-  );
-    // <div className="mt-12">
-    //         <h3 className="font-display text-[20px] font-[600]">You may also like</h3>
-    //         <div className="mt-4 grid md:grid-cols-2 gap-4">{experiences.filter(e=>e.id!==exp.id).slice(0,2).map(e=><ExperienceCard key={e.id} exp={e}/>)}</div>
-    //       </div> 
-}
 
 // Pages
 function HomePage() {
@@ -632,36 +652,43 @@ function HomePage() {
 }
 
 
+
 function ExperiencesPage() {
   const { lang } = useContext(LangContext);
   const l = lang as 'en' | 'fr' | 'es';
 
   const [filter, setFilter] = useState<
-    'all' | 'half-day' | 'full-day' | 'cultural' | 'nature' | 'Sahara-Desert'>('all');
+    'all' | 'half-day' | 'full-day' | 'cultural' | 'nature' | 'Sahara-Desert'
+  >('all');
 
-  // const filtered = useMemo(
-  //   () =>
-  //     filter === 'all'
-  //       ? experiences
-  //       : experiences.filter(e => e.category.includes(filter)),[filter]
-    
-  //);
-   const filtered = useMemo(()=> filter==='all'? experiences : experiences.filter(e=>e.category===filter), [filter]);
+  const filtered = useMemo(
+    () =>
+      filter === 'all'
+        ? experiences
+        : experiences.filter(e => e.category === filter),
+    [filter]
+  );
+
   const t = dict[l].experiencesPage;
 
   return (
-    <main className="max-w-[1280px] mx-auto px-6 lg:px-8 py-10">
-      <div className="flex flex-wrap items-end justify-between gap-6">
+    <main className="max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-12 bg-[#FFFBF2]">
+
+      {/* Heading and filters */}
+      <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-6">
+
         <div>
           <Badge>{t.badge}</Badge>
 
-          <h1 className="font-display text-[40px] lg:text-[56px] font-[650] leading-[0.9] tracking-[-0.04em] mt-4">
-            {t.title.split(',')[0]},<br />
+          <h1 className="font-display text-[36px] sm:text-[46px] lg:text-[56px] font-[650] leading-[1] tracking-[-0.04em] mt-4 text-[#1A3A2F]">
+            {t.title.split(',')[0]},
+            <br />
             {t.title.split(',')[1]?.trim()}
           </h1>
         </div>
 
-        <div className="flex gap-2 flex-wrap p-1 rounded-full bg-white border border-black/5">
+        {/* Responsive filters */}
+        <div className="flex flex-wrap gap-2">
           {(
             [
               'all',
@@ -675,10 +702,10 @@ function ExperiencesPage() {
             <button
               key={f}
               onClick={() => setFilter(f)}
-              className={`px-4 h-9 rounded-full text-[12px] font-[700] uppercase tracking-[0.06em] transition ${
+              className={` px-4 h-9 rounded-full text-[11px] sm:text-[12px] font-bold uppercase tracking-wide transition ${
                 filter === f
                   ? 'bg-[#1A3A2F] text-white'
-                  : 'text-[#8A7D6B] hover:bg-[#F5EBDC] hover:text-[#1A3A2F]'
+                  : 'bg-[#F1EADF] text-[#756B5D] hover:bg-[#E9DCCB] hover:text-[#1A3A2F]'
               }`}
             >
               {t.filters[f]}
@@ -687,29 +714,36 @@ function ExperiencesPage() {
         </div>
       </div>
 
-      <div className="mt-10 grid md:grid-cols-2 lg:grid-cols-3 gap-5">
+      {/* Experience cards */}
+      <div className="mt-8 sm:mt-10 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-5">
         {filtered.map(e => (
           <ExperienceCard key={e.id} exp={e} />
         ))}
       </div>
 
-      <div className="mt-12 rounded-[20px] bg-[#1A3A2F] text-[#F5EBDC] p-6 flex flex-wrap items-center justify-between gap-4">
-        <div className="text-[14px] leading-[1.5] max-w-[50ch]">
-          <strong className="text-white"></strong> {t.seoText}
+      {/* WhatsApp banner */}
+      <div className="mt-10 sm:mt-12 rounded-[20px] bg-[#1A3A2F] text-[#F5EBDC] p-5 sm:p-7 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-5">
+
+        <div className="text-[13px] sm:text-[14px] leading-[1.6] max-w-[50ch]">
+          {t.seoText}
         </div>
 
         <a
           href={WA_LINK(t.whatsappMessage)}
           target="_blank"
           rel="noopener noreferrer"
-          className="h-11 px-6 rounded-full bg-[#D9773A] text-white font-[650] text-[13px] inline-flex items-center gap-2"
+          className="h-11 px-6 rounded-full bg-[#D9773A] text-white font-bold text-[12px] inline-flex items-center justify-center gap-2 hover:bg-[#B85C24] transition shrink-0"
         >
           {t.recommendationBtn}
+          <ArrowUpRight className="w-4 h-4" />
         </a>
+
       </div>
+
     </main>
   );
 }
+
 
 
 // HALF-DAY PAGE
@@ -724,7 +758,7 @@ function HalfDayPage() {
     <main className="max-w-[1280px] mx-auto px-6 lg:px-8 py-10">
       <div className="rounded-[28px] overflow-hidden bg-[#1A3A2F] relative min-h-[320px] flex items-end p-10">
         <img
-          src="/images/ourika_valley_mountains.png"
+          src="/images/hafldayimage.jpg"
           alt="medio día"
           className="absolute inset-0 w-full h-full object-cover opacity-50"
           loading="lazy"
@@ -768,7 +802,7 @@ function FullDayPage() {
     <main className="max-w-[1280px] mx-auto px-6 lg:px-8 py-10">
       <div className="rounded-[28px] overflow-hidden bg-[#1A3A2F] relative min-h-[320px] flex items-end p-10">
         <img
-          src="/images/fullhero.jpg"
+          src="/images/imlilhiking.jpg"
           alt="día completo"
           className="absolute inset-0 w-full h-full object-cover opacity-60"
           loading="lazy"
@@ -909,184 +943,16 @@ function ExperienceDetailPage() {
              <div className="mt-4 grid md:grid-cols-2 gap-4">{experiences.filter(e=>e.id!==exp.id).slice(0,2).map(e=><ExperienceCard key={e.id} exp={e}/>)}</div>
            </div> 
       </div>
+   
     </main>
+   
   );
-}
-
-// function GalleryPage() {
-//   const imgs = [,"/images/cooking.jpg","/images/waterfall.jpg","/images/mint-tea.jpg","/images/bread.jpg","/images/cooperative.jpg","/images/hiking.jpg","/images/ourika-river.jpg","/images/farm.jpg","/images/spices.jpg","/images/village2.jpg",];
-//   return (
-//     <main className="max-w-[1280px] mx-auto px-6 lg:px-8 py-10">
-//       <h1 className="font-display text-[42px] font-[650] leading-[0.9] tracking-tight">Gallery — Atlas light, Berber life.</h1>
-//       <p className="text-[14px] text-[#8A7D6B] mt-3 max-w-[50ch]">All photos by travelers & families (no stock staging). Optimized WebP, lazy-loaded, shot on iPhone & Fuji.</p>
-//       <div className="mt-8 masonry">
-//         {imgs.map((src,i)=><img key={i} src={src} alt={`Ourika gallery ${i}`} loading="lazy" className="w-full rounded-[18px] border border-black/5"/>)}
-//       </div>
-//     </main>
-//   );
-// }
-
-
-
-
-function ContactPage() {
-  const [sent,setSent]=useState(false);
-   const { t, lang } = useContext(LangContext);
-  return (
-    <main className="max-w-[1280px] mx-auto px-6 lg:px-8 py-10 grid lg:grid-cols-[1fr_0.9fr] gap-10">
-
-<div>
-  <Badge>{t.contact.badge}</Badge>
-
-  <h1 className="font-display text-[42px] font-[650] leading-[0.9] tracking-tight mt-4">
-    {t.contact.title}
-  </h1>
-
-  <div className="mt-8 grid sm:grid-cols-2 gap-4">
-
-    {/* WhatsApp / Phone */}
-    <div className="rounded-[18px] bg-white border border-black/5 p-5">
-      <div className="text-[12px] font-[800] uppercase tracking-wide text-[#8A7D6B] flex items-center gap-2">
-        <Phone className="w-4 h-4 text-[#D9773A]" />
-        {t.contact.phoneTitle}
-      </div>
-
-      <div className="font-[600] mt-2">
-        +212 6 06 12 50 22
-      </div>
-
-      <a
-        href={WA_LINK(t.contact.whatsappGreeting)}
-        target="_blank"
-        rel="noopener noreferrer"
-        className="mt-3 inline-flex h-9 px-4 rounded-full bg-[#1A3A2F] text-white text-[12px] font-[700] items-center"
-      >
-        {t.contact.whatsappBtn}
-      </a>
-    </div>
-
-    {/* Email */}
-    <div className="rounded-[18px] bg-white border border-black/5 p-5">
-      <div className="text-[12px] font-[800] uppercase tracking-wide text-[#8A7D6B] flex items-center gap-2">
-        <Mail className="w-4 h-4 text-[#D9773A]" />
-        {t.contact.emailTitle}
-      </div>
-
-      <div className="font-[600] mt-2">
-        hola@atlas-desierto.com
-      </div>
-
-      <div className="text-[12px] text-[#8A7D6B] mt-1">
-        {t.contact.emailInfo}
-      </div>
-    </div>
-
-  </div>
-
-  {/* Map */}
-  <div className="mt-6 rounded-[18px] overflow-hidden border border-black/10">
-    <iframe
-      title={t.contact.mapTitle}
-      src="https://www.openstreetmap.org/export/embed.html?bbox=-7.85%2C31.25%2C-7.68%2C31.38&layer=mapnik&marker=31.316%2C-7.78"
-      className="w-full h-[320px] border-0"
-      loading="lazy"
-    />
-  </div>
-</div>
-
-
   
-<form
-  onSubmit={e => {
-    e.preventDefault();
-    setSent(true);
-  }}
-  className="bg-white rounded-[24px] border border-black/5 p-6 shadow-[0_12px_40px_rgba(0,0,0,0.05)]"
->
-  {sent ? (
-    <div className="text-center py-16">
-      <div className="w-14 h-14 rounded-full bg-[#8FBDA3]/20 grid place-items-center mx-auto mb-4">
-        <Check className="w-7 h-7 text-[#1A3A2F]" />
-      </div>
+} 
 
-      <h3 className="font-display text-[22px] font-[650]">
-        {t.contact.successTitle}
-      </h3>
+   <ContactPage/>
 
-      <p className="text-[13px] text-[#8A7D6B] mt-2">
-        {t.contact.successText}
-      </p>
-    </div>
-  ) : (
-    <>
-      <h3 className="font-display text-[20px] font-[650]">
-        {t.contact.formTitle}
-      </h3>
 
-      <div className="mt-6 grid gap-4">
-        <div className="grid grid-cols-2 gap-3">
-          <input
-            required
-            placeholder={t.contact.name}
-            className="h-11 rounded-full border border-black/10 px-4 text-[14px]"
-          />
-
-          <input
-            required
-            placeholder={t.contact.people}
-            type="number"
-            min={1}
-            className="h-11 rounded-full border border-black/10 px-4 text-[14px]"
-          />
-        </div>
-
-        <input
-          required
-          type="email"
-          placeholder={t.contact.email}
-          className="h-11 rounded-full border border-black/10 px-4 text-[14px]"
-        />
-
-        <input
-          placeholder={t.contact.date}
-          type="date"
-          className="h-11 rounded-full border border-black/10 px-4 text-[14px]"
-        />
-
-        <textarea
-          required
-          placeholder={t.contact.message}
-          rows={5}
-          className="rounded-[16px] border border-black/10 p-4 text-[14px] resize-none"
-        />
-      </div>
-
-      <button
-        type="submit"
-        className="mt-6 w-full h-[48px] rounded-full bg-[#D9773A] text-white font-[700] text-[14px] hover:bg-[#B85C24] transition"
-      >
-        {t.contact.submit}
-      </button>
-
-      <a
-        href={WA_LINK(t.contact.whatsappMessage)}
-        target="_blank"
-        rel="noopener noreferrer"
-        className="mt-3 w-full h-[48px] rounded-full border border-black/10 font-[600] text-[14px] grid place-items-center"
-      >
-        {t.contact.whatsappLink}
-      </a>
-
-      <p className="text-[11px] text-[#8A7D6B] text-center mt-4">
-        {t.contact.privacy}
-      </p>
-    </>
-  )}
-</form>
-
-</main>
-  );
-}
 
 function ScrollTop() {
   const loc = useLocation();
@@ -1112,6 +978,7 @@ export default function App() {
                           <Route path="/half-day-tours" element={<HalfDayPage />} />
                           <Route path="/full-day-tours" element={<FullDayPage />} />
                           <Route path="/sahara-desert" element={<SaharaDesertPage />} />
+                           <Route path="/contact" element={<ContactPage />} />
                         </Routes>
 
                         <Footer />
@@ -1119,6 +986,7 @@ export default function App() {
                         {/* WhatsApp floating button */}
                         <a
                           href={WA_LINK("Salam! I found you on Atlas & Desierto website")}
+                        
                           target="_blank"
                           rel="noopener noreferrer"
                           aria-label="WhatsApp"

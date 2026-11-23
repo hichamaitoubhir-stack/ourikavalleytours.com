@@ -55,7 +55,7 @@ export const experiences: Experience[] = [
   // EXPERIENCE DETAILS
   category: 'cultural',
   duration: '3.5 hours',
-  price: 45,
+  price: 25,
   difficulty: 'Easy',
   groupSize: '2-8 guests',
 
@@ -176,8 +176,8 @@ export const experiences: Experience[] = [
   },
 
   // WHAT'S NOT INCLUDED
-  notIncluded: {
-    en: ['Transport from Marrakech'],
+  notIncluded: {  
+    en: ['Transport from Marrakech , unless selected'],
     fr: ['Transport depuis Marrakech'],
     es: ['Transporte desde Marrakech'],
   },
@@ -186,6 +186,7 @@ export const experiences: Experience[] = [
   rating: 4.97,
   reviewsCount: 312,
   featured: true,
+  
 },
 
 {
@@ -216,7 +217,7 @@ export const experiences: Experience[] = [
   // EXPERIENCE DETAILS
   category: 'nature',
   duration: '5-6 hours',
-  price: 58,
+  price: 25,
   difficulty: 'Moderate',
   groupSize: '2-12 guests',
 
@@ -387,7 +388,7 @@ export const experiences: Experience[] = [
   // EXPERIENCE DETAILS
   category: 'cultural',
   duration: '4 hours',
-  price: 38,
+  price: 25,
   difficulty: 'Easy',
   groupSize: '2-10 guests',
 
@@ -749,7 +750,7 @@ export const experiences: Experience[] = [
   // EXPERIENCE DETAILS
   category: 'nature',
   duration: '3 hours',
-  price: 35,
+  price: 19,
   difficulty: 'Moderate',
   groupSize: '2-15 guests',
 
@@ -886,7 +887,7 @@ export const experiences: Experience[] = [
     longDesc: { en: 'Tea is not a drink, it’s a contract of friendship. Ahmed will show how to pick mint, how much gunpowder green to use, sugar rocks, the high pour for foam, and why you must drink three glasses.', fr: 'Le thé n’est pas une boisson, c’est un contrat d’amitié. Choix menthe, dosage, versage haut, trois verres.', es: 'El té no es bebida, es contrato de amistad. Elección de menta, dosis, vertido alto, tres vasos.' },
     category: 'cultural',
     duration: '1.5 hours',
-    price: 18,
+    price: 10,
     difficulty: 'Easy',
     groupSize: '2-20 guests',
     image: '/images/mint-tea.jpg',
@@ -929,7 +930,7 @@ export const experiences: Experience[] = [
 
   category: 'Sahara-Desert',
   duration: '5 hours',
-  price: 15,
+  price: 25,
   difficulty: 'Easy',
   groupSize: '2-25 guests',
 
@@ -1557,7 +1558,7 @@ export const reviews = [
   { name: 'Sophie L.',gender:'male', country: 'France', rating: 5, text: { en: 'The cooking class with Fatima changed how I cook forever. Real, slow, generous.', fr: 'Le cours avec Fatima a changé ma cuisine pour toujours. Vrai, lent, généreux.', es: 'La clase con Fatima cambió mi forma de cocinar para siempre.' }, avatar: '/images/woman.jpg' },
   { name: 'James & Clara',gender:'female', country: 'UK', rating: 5, text: { en: 'Not touristy at all. We were in a real home. Our guide grew up there. Magic.', fr: "Pas touristique du tout. Dans une vraie maison. Guide né là. Magique.", es: 'Nada turístico. Estuvimos en una casa real. Guía criado allí. Mágico.' }, avatar: '/images/woman.jpg' },
   { name: 'Ana M.',gender:'female', country: 'Spain', rating: 5, text: { en: 'Waterfalls hike was perfect. Tea at the top with view of whole valley — unforgettable.', fr: 'Rando cascades parfaite. Thé au sommet avec vue vallée — inoubliable.', es: 'Caminata cascadas perfecta. Té en la cima con vistas al valle — inolvidable.' }, avatar: '/images/woman.jpg' },
-  { name: 'David K.',gender:'male', country: 'Germany', rating: 5, text: { en: 'Full-day tour worth every dirham. Supports locals directly, you feel it.', fr: 'Journée complète vaut chaque dirham. Soutien direct aux locaux, on le sent.', es: 'Tour de día completo vale cada dirham. Apoya a locales directamente.' }, avatar: '/images/woman.jpg' },
+ 
   { name: 'Mouna bK.',gender:'female', country: 'Morocco', rating: 5, text: { en: 'Full-day tour worth every dirham. Supports locals directly, you feel it.', fr: 'Journée complète vaut chaque dirham. Soutien direct aux locaux, on le sent.', es: 'Tour de día completo vale cada dirham. Apoya a locales directamente.' }, avatar: '/images/woman.jpg' },
 ];
 

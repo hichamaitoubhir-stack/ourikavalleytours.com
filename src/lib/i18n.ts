@@ -31,7 +31,7 @@ export const dict: Record<Lang, any> = {
     headlines: {
       travel: 'Travel at your own pace, make real connections.',
       badge1: 'Ourika Valley excursions • Atlas Mountains hiking • Things to do near Marrakech',
-      badge2: 'Average rating of 4.94/5 from over 2,400 travelers • GetYourGuide / Airbnb / Google',
+      badge2: 'Average rating of 4.94/5 from over 2,400 travelers • ',
       experience: 'Authentic Amazigh Experiences',
       description: "Discover Morocco's authentic Amazigh (Berber) culture through traditional cooking, ancient mountain trails, homemade bread and unforgettable encounters with local families in the Ourika Valley and Atlas Mountains.",
     },
@@ -184,6 +184,7 @@ contact: {
   whatsappLink: 'Or message us on WhatsApp',
   privacy: 'Your information is protected. We do not send spam or share your email address. We will inform you about the free cancellation conditions.',
   whatsappMessage: 'Hello, Atlas team. I have a question about your experiences.',
+  planMessage :'Tell us a little about your plans. Well help you organize your Moroccan experience.'
 },
 experiencesPage: {
   badge: '20+ Experiences • Direct Booking • No Middlemen',
@@ -237,7 +238,7 @@ formehead:{
     headlines: {
       travel: 'Voyagez sans vous presser, créez de vraies rencontres.',
       badge1: 'Excursions dans la vallée de l’Ourika • Randonnée dans le Haut Atlas • Activités près de Marrakech',
-      badge2: 'Note moyenne de 4,94/5 sur plus de 2 400 voyageurs • GetYourGuide / Airbnb / Google',
+      badge2: 'Note moyenne de 4,94/5 sur plus de 2 400 voyageurs • ',
       experience: 'Expériences amazighes authentiques',
       description: 'Découvrez la culture amazighe (berbère) authentique du Maroc à travers la cuisine traditionnelle, les anciens sentiers de montagne, le pain fait maison et des rencontres inoubliables avec les familles locales de la vallée de l’Ourika et du Haut Atlas.',
     },
@@ -390,7 +391,7 @@ contact: {
   whatsappLink: 'Ou écrivez-nous sur WhatsApp',
   privacy: 'Vos données sont protégées. Nous n’envoyons pas de spam et ne partageons pas votre adresse e-mail. Nous vous informerons des conditions d’annulation gratuite.',
   whatsappMessage: 'Bonjour, équipe Atlas. J’ai une question concernant vos expériences.',
-},
+planMessage: "Parlez-nous un peu de vos projets. Nous vous aiderons à organiser votre expérience au Maroc."},
 experiencesPage: {
   badge: 'Plus de 20 expériences • Réservation directe • Sans intermédiaires',
   title: 'Toutes nos expériences, créées avec les familles locales.',
@@ -442,7 +443,7 @@ formehead: {
     headlines: {
       travel: 'Viaja sin prisas, crea conexiones reales.',
       badge1: 'Excursiones al valle de Ourika • Senderismo en las montañas del Atlas • Qué hacer cerca de Marrakech',
-      badge2: 'Valoración media de 4,94/5 entre más de 2.400 viajeros • GetYourGuide / Airbnb / Google',
+      badge2: 'Valoración media de 4,94/5 entre más de 2.400 viajeros •',
       experience: 'Experiencias amazighes auténticas',
       description: 'Descubre la auténtica cultura amazigh (bereber) de Marruecos a través de la cocina tradicional, antiguos senderos de montaña, pan casero y encuentros inolvidables con familias locales en el valle de Ourika y las montañas del Atlas.',
     },
@@ -595,6 +596,7 @@ contact: {
   whatsappLink: 'O escríbenos por WhatsApp',
   privacy: 'Tus datos están protegidos. No enviamos spam ni compartimos tu correo electrónico. Te informaremos sobre las condiciones de cancelación gratuita.',
   whatsappMessage: 'Hola, equipo de Atlas. Tengo una pregunta sobre las experiencias.',
+  planMessage: "Cuéntanos un poco sobre tus planes. Te ayudaremos a organizar tu experiencia en Marruecos."
 },
 experiencesPage: {
   badge: 'Más de 20 experiencias • Reservas directas • Sin intermediarios',
