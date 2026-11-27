@@ -2050,7 +2050,7 @@ export const experiences: Experience[] = [
   },
 
   category: 'full-day',
-  duration: '10-11 hours',
+  duration: '10 hours',
 
   price: 0, // Set your actual Standard selling price
   // originalPrice: 0, // Only use for a genuine discount
@@ -2249,81 +2249,7 @@ export const experiences: Experience[] = [
     ],
   },
 
-  packages: {
-    standard: {
-      name: {
-        en: 'Standard Experience',
-        fr: 'Expérience Standard',
-        es: 'Experiencia Estándar',
-      },
-      price: 0, // Set your Standard price
-      description: {
-        en: 'Discover Ouzoud Waterfalls with comfortable transport and free time to explore this spectacular natural destination.',
-        fr: 'Découvrez les cascades d’Ouzoud avec un transport confortable et du temps libre pour explorer ce site naturel exceptionnel.',
-        es: 'Descubre las cascadas de Ouzoud con transporte cómodo y tiempo libre para explorar este espectacular destino natural.',
-      },
-      features: {
-        en: [
-          'Round-trip shared transport',
-          'Professional driver',
-          'Free time at the waterfalls',
-          'Optional local guide and boat ride',
-        ],
-        fr: [
-          'Transport partagé aller-retour',
-          'Chauffeur professionnel',
-          'Temps libre aux cascades',
-          'Guide local et balade en bateau en option',
-        ],
-        es: [
-          'Transporte compartido de ida y vuelta',
-          'Conductor profesional',
-          'Tiempo libre en las cascadas',
-          'Guía local y paseo en barco opcionales',
-        ],
-      },
-    },
-
-    premium: {
-      name: {
-        en: 'Premium Private Experience',
-        fr: 'Expérience Privée Premium',
-        es: 'Experiencia Privada Premium',
-      },
-      price: 0, // Set your Premium price
-      description: {
-        en: 'Enjoy Ouzoud your way with private transport, a personalized schedule and a more exclusive day in nature.',
-        fr: 'Découvrez Ouzoud à votre rythme avec un transport privé, un programme personnalisé et une journée plus exclusive.',
-        es: 'Descubre Ouzoud a tu ritmo con transporte privado, un itinerario personalizado y una jornada más exclusiva en plena naturaleza.',
-      },
-      features: {
-        en: [
-          'Private comfortable transport',
-          'Flexible departure and return times',
-          'Private local guide',
-          'Personalized walking experience',
-          'Priority planning for lunch with waterfall views',
-          'Optional boat ride',
-        ],
-        fr: [
-          'Transport privé confortable',
-          'Horaires de départ et de retour flexibles',
-          'Guide local privé',
-          'Promenade personnalisée',
-          'Organisation privilégiée du déjeuner avec vue sur les cascades',
-          'Balade en bateau en option',
-        ],
-        es: [
-          'Transporte privado y cómodo',
-          'Horarios flexibles de salida y regreso',
-          'Guía local privado',
-          'Recorrido personalizado a pie',
-          'Organización especial del almuerzo con vistas a las cascadas',
-          'Paseo en barco opcional',
-        ],
-      },
-    },
-  },
+ 
 
   rating: 0, // Add genuine rating when available
   reviewsCount: 0, // Add genuine review count when available
@@ -2575,84 +2501,7 @@ export const experiences: Experience[] = [
     ],
   },
 
-  packages: {
-    standard: {
-      name: {
-        en: 'Standard Walking Tour',
-        fr: 'Visite à pied Standard',
-        es: 'Visita a pie Estándar',
-      },
-      price: 0,
-      description: {
-        en: 'Discover Marrakech on a guided walking tour with a small group and explore its most fascinating historic areas.',
-        fr: 'Découvrez Marrakech lors d’une visite guidée à pied en petit groupe.',
-        es: 'Descubre Marrakech con una visita guiada a pie en grupo pequeño.',
-      },
-      features: {
-        en: [
-          'Small-group walking tour',
-          'Professional local guide',
-          'Historic Medina and souks',
-          'Cultural explanations',
-          'Traditional mint tea',
-        ],
-        fr: [
-          'Visite à pied en petit groupe',
-          'Guide local professionnel',
-          'Médina historique et souks',
-          'Explications culturelles',
-          'Thé à la menthe traditionnel',
-        ],
-        es: [
-          'Visita a pie en grupo pequeño',
-          'Guía local profesional',
-          'Medina histórica y zocos',
-          'Explicaciones culturales',
-          'Té de menta tradicional',
-        ],
-      },
-    },
-
-    premium: {
-      name: {
-        en: 'Premium Private Experience',
-        fr: 'Expérience Privée Premium',
-        es: 'Experiencia Privada Premium',
-      },
-      price: 0,
-      description: {
-        en: 'Enjoy a personalized Marrakech discovery with your own private guide, a flexible itinerary and additional cultural experiences.',
-        fr: 'Profitez d’une découverte personnalisée de Marrakech avec votre propre guide privé, un programme flexible et des expériences culturelles supplémentaires.',
-        es: 'Disfruta de una visita personalizada por Marrakech con guía privado, itinerario flexible y experiencias culturales adicionales.',
-      },
-      features: {
-        en: [
-          'Private dedicated local guide',
-          'Flexible itinerary and timing',
-          'Personalized cultural explanations',
-          'Traditional Moroccan tea experience',
-          'Lunch reservation assistance',
-          'Optional private hotel pickup',
-        ],
-        fr: [
-          'Guide local privé dédié',
-          'Programme et horaires flexibles',
-          'Explications culturelles personnalisées',
-          'Expérience de thé marocain traditionnel',
-          'Aide à la réservation du déjeuner',
-          'Prise en charge privée à l’hôtel en option',
-        ],
-        es: [
-          'Guía local privado exclusivo',
-          'Itinerario y horarios flexibles',
-          'Explicaciones culturales personalizadas',
-          'Experiencia de té marroquí tradicional',
-          'Ayuda con la reserva del almuerzo',
-          'Recogida privada en el hotel opcional',
-        ],
-      },
-    },
-  },
+  
 
   rating: 0,
   reviewsCount: 0,
@@ -2905,88 +2754,7 @@ export const experiences: Experience[] = [
     ],
   },
 
-  packages: {
-    standard: {
-      name: {
-        en: 'Standard Experience',
-        fr: 'Expérience Standard',
-        es: 'Experiencia Estándar',
-      },
-      price: 0, // Set your Standard price
-
-      description: {
-        en: 'Enjoy a comfortable shared day trip from Marrakech and discover Essaouira at your own pace.',
-        fr: 'Profitez d’une excursion confortable en groupe depuis Marrakech et découvrez Essaouira à votre rythme.',
-        es: 'Disfruta de una cómoda excursión compartida desde Marrakech y descubre Essaouira a tu propio ritmo.',
-      },
-
-      features: {
-        en: [
-          'Shared round-trip transport',
-          'Professional driver',
-          'Free time in Essaouira',
-          'Explore the Medina, port and beach',
-          'Flexible free-time activities',
-        ],
-        fr: [
-          'Transport partagé aller-retour',
-          'Chauffeur professionnel',
-          'Temps libre à Essaouira',
-          'Découverte de la médina, du port et de la plage',
-          'Activités libres selon vos envies',
-        ],
-        es: [
-          'Transporte compartido de ida y vuelta',
-          'Conductor profesional',
-          'Tiempo libre en Essaouira',
-          'Descubre la medina, el puerto y la playa',
-          'Actividades libres según tus preferencias',
-        ],
-      },
-    },
-
-    premium: {
-      name: {
-        en: 'Premium Private Experience',
-        fr: 'Expérience Privée Premium',
-        es: 'Experiencia Privada Premium',
-      },
-      price: 0, // Set your Premium price
-
-      description: {
-        en: 'Discover Essaouira in comfort with private transport, a flexible schedule and a personalized coastal experience.',
-        fr: 'Découvrez Essaouira confortablement avec un transport privé, un programme flexible et une expérience côtière personnalisée.',
-        es: 'Descubre Essaouira con comodidad, transporte privado, horarios flexibles y una experiencia costera personalizada.',
-      },
-
-      features: {
-        en: [
-          'Private comfortable vehicle',
-          'Private departure and return schedule',
-          'Flexible stops along the journey',
-          'Personalized time in Essaouira',
-          'Optional private local guide',
-          'Assistance with restaurant reservations',
-        ],
-        fr: [
-          'Véhicule privé confortable',
-          'Horaires de départ et de retour privés',
-          'Arrêts flexibles pendant le trajet',
-          'Temps personnalisé à Essaouira',
-          'Guide local privé en option',
-          'Aide à la réservation du restaurant',
-        ],
-        es: [
-          'Vehículo privado y cómodo',
-          'Horarios privados de salida y regreso',
-          'Paradas flexibles durante el viaje',
-          'Tiempo personalizado en Essaouira',
-          'Guía local privado opcional',
-          'Ayuda con la reserva del restaurante',
-        ],
-      },
-    },
-  },
+  
 
   rating: 0,
   reviewsCount: 0,
