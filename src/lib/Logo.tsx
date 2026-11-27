@@ -36,7 +36,7 @@ export default function Logo() {
 
       <div className="leading-none">
         <div className="font-display font-[660] text-[18px] tracking-[-0.02em] text-[#1A3A2]">
-          Atlas <span className="text-[#1A3A2] text-[1.2em]  font-serif  mx-0.7">&</span>  Desierto
+          Atlas <span className="text-[#1A3A2] text-[1.2em]  font-serif  mx-0.7">&</span>  Desert
         </div> 
         <div className="text-center text-[10px] tracking-[0.28em] uppercase font-[700] text-[#1A3A2] mt-1">
          EST. 2014
