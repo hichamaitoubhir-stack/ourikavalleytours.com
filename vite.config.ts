@@ -20,6 +20,7 @@ export default defineConfig(async ({ mode }) => {
 
   return {
     plugins,
+    base: '/',
     envPrefix: ['VITE_', 'NEXT_PUBLIC_'],
     define: processEnvDefines,
   };

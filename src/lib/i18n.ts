@@ -136,7 +136,7 @@ export const dict: Record<Lang, any> = {
 
   paymentInfo: 'Payments processed securely through Stripe and PayPal. Free cancellation up to 24 hours before your experience. 100% of profits go directly to local families, with no intermediaries.',
 
-  legal: '© 2026 Atlas & Desert. Crafted in the Atlas.',
+  legal: '© 2026 Atlas & Desert. ',
 },
    fullDayPage: {
   badge: 'Full-day tours • 8 hours • Authentic immersion • All meals',

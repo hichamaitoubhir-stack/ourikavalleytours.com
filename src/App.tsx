@@ -28,6 +28,7 @@ import Imprint from "./lib/pages/Imprint";
 import  Footer  from './lib/footer';
 import BookingWidget from "./lib/BookingWidget";
 import  ContactPage from './lib/contactpage';
+import Blog from "./blog/Blog";
 
 
 
@@ -74,7 +75,7 @@ function Header() {
     { to: '/experiences', label: t.nav.experiences, icon: Compass },
     { to: '/half-day-tours', label: t.nav.half, icon: Sun },
     { to: '/full-day-tours', label: t.nav.full, icon: CalendarDays },
-    { to: '/sahara-desert', label: 'Sahara Desert', icon: Mountain },
+    
     { to: '/blog', label: t.nav.blog, icon: BookOpen },
     { to: '/contact', label: t.nav.contact, icon: Mail },
   ];
@@ -658,7 +659,7 @@ function ExperiencesPage() {
   const l = lang as 'en' | 'fr' | 'es';
 
   const [filter, setFilter] = useState<
-    'all' | 'half-day' | 'full-day' | 'cultural' | 'nature' | 'Sahara-Desert'
+    'all' | 'half-day' | 'full-day' | 'cultural' 
   >('all');
 
   const filtered = useMemo(
@@ -695,8 +696,7 @@ function ExperiencesPage() {
               'half-day',
               'full-day',
               'cultural',
-              'nature',
-              'Sahara-Desert',
+           
             ] as const
           ).map(f => (
             <button
@@ -979,6 +979,8 @@ export default function App() {
                           <Route path="/full-day-tours" element={<FullDayPage />} />
                           <Route path="/sahara-desert" element={<SaharaDesertPage />} />
                            <Route path="/contact" element={<ContactPage />} />
+                           <Route path="/blog" element={<Blog />} />
+                            <Route path="/blog/:slug" element={<Blog />} />
                         </Routes>
 
                         <Footer />

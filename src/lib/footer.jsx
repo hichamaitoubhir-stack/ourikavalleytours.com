@@ -133,7 +133,7 @@ export default function Footer() {
 
           <span className="flex gap-4">
             <Link to="/privacy" className="hover:text-white/70">
-              privacy
+              {t.footer.privacy}
             </Link>
 
             <Link to="/terms" className="hover:text-white/70">
