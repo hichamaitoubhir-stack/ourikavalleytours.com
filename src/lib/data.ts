@@ -55,7 +55,7 @@ export const experiences: Experience[] = [
   // EXPERIENCE DETAILS
   category: 'cultural',
   duration: '3.5 hours',
-  price: 25,
+  price: 150,
   difficulty: 'Easy',
   groupSize: '2-8 guests',
 
@@ -158,28 +158,28 @@ export const experiences: Experience[] = [
     en: [
       'All ingredients',
       'Market tour',
-      'Lunch & tea',
+      'tea',
       'Recipe PDF',
     ],
     fr: [
       'Ingrédients',
       'Tour du marché',
-      'Déjeuner & thé',
+      'thé',
       'Recettes PDF',
     ],
     es: [
       'Ingredientes',
       'Tour del mercado',
-      'Almuerzo y té',
+      ' té',
       'Recetas PDF',
     ],
   },
 
   // WHAT'S NOT INCLUDED
   notIncluded: {  
-    en: ['Transport from Marrakech , unless selected'],
-    fr: ['Transport depuis Marrakech'],
-    es: ['Transporte desde Marrakech'],
+     en: [  'Personal expenses'],
+    fr: [ 'Déjeuner', 'Dépenses personnelles'],
+    es: [ 'Almuerzo', 'Gastos personales'],
   },
 
   // RATINGS & VISIBILITY
@@ -218,7 +218,7 @@ export const experiences: Experience[] = [
   // EXPERIENCE DETAILS
   category: 'nature',
   duration: '5-6 hours',
-  price: 25,
+  price: 250,
   difficulty: 'Moderate',
   groupSize: '2-12 guests',
 
@@ -352,9 +352,9 @@ export const experiences: Experience[] = [
 
   // WHAT'S NOT INCLUDED
   notIncluded: {
-    en: ['Transport', 'Lunch', 'Personal expenses and gratuities'],
-    fr: ['Transport', 'Déjeuner', 'Dépenses personnelles et pourboires'],
-    es: ['Transporte', 'Almuerzo', 'Gastos personales y propinas'],
+    en: [ 'Lunch', 'Personal expenses and gratuities'],
+    fr: [ 'Déjeuner', 'Dépenses personnelles et pourboires'],
+    es: [ 'Almuerzo', 'Gastos personales y propinas'],
   },
 
   // RATINGS & VISIBILITY
@@ -390,7 +390,7 @@ export const experiences: Experience[] = [
   // EXPERIENCE DETAILS
   category: 'cultural',
   duration: '4 hours',
-  price: 25,
+  price: 125,
   difficulty: 'Easy',
   groupSize: '2-10 guests',
 
@@ -525,9 +525,9 @@ export const experiences: Experience[] = [
 
   // WHAT'S NOT INCLUDED
   notIncluded: {
-    en: ['Transport from Marrakech', 'Lunch'],
-    fr: ['Transport depuis Marrakech', 'Déjeuner'],
-    es: ['Transporte desde Marrakech', 'Almuerzo'],
+    en: [ 'Lunch', 'Personal expenses'],
+    fr: [ 'Déjeuner', 'Dépenses personnelles'],
+    es: [ 'Almuerzo', 'Gastos personales'],
   },
 
   // RATINGS & VISIBILITY
@@ -568,7 +568,7 @@ export const experiences: Experience[] = [
   // EXPERIENCE DETAILS
   category: 'nature',
   duration: '3 hours',
-  price: 19,
+  price: 150,
   difficulty: 'Moderate',
   groupSize: '2-15 guests',
 
@@ -683,9 +683,9 @@ export const experiences: Experience[] = [
 
   // WHAT'S NOT INCLUDED
   notIncluded: {
-    en: ['Transport from Marrakech', 'Lunch', 'Personal expenses'],
-    fr: ['Transport depuis Marrakech', 'Déjeuner', 'Dépenses personnelles'],
-    es: ['Transporte desde Marrakech', 'Almuerzo', 'Gastos personales'],
+     en: [ 'Lunch', 'Personal expenses'],
+    fr: [ 'Déjeuner', 'Dépenses personnelles'],
+    es: [ 'Almuerzo', 'Gastos personales'],
   },
 
   // RATINGS & VISIBILITY
@@ -736,7 +736,7 @@ export const experiences: Experience[] = [
   // EXPERIENCE DETAILS
   category: 'full-day',
   duration: '12-13 hours',
-  price: 0, // Set your selling price before publishing
+  price: 400, 
   difficulty: 'Moderate',
   groupSize: '2-12 guests',
 
@@ -998,8 +998,8 @@ export const experiences: Experience[] = [
   },
 
   // RATINGS & VISIBILITY
-  rating: 0, // Add genuine customer rating when available
-  reviewsCount: 0,
+   rating: 4.80,
+  reviewsCount: 71,
   featured: true,
 },
 
@@ -1031,7 +1031,7 @@ export const experiences: Experience[] = [
 
   category: 'full-day',
   duration: '8-9 hours',
-  price: 90, // Set your actual selling price before publishing
+  price: 190, // Set your actual selling price before publishing
   // originalPrice: 0, // Add only when offering a genuine discount
 
   difficulty: 'Moderate',
@@ -1244,243 +1244,7 @@ export const experiences: Experience[] = [
 },
 
 //ouzoud
-{
-  id: 'full-day-atlas-hiking',
-  slug: 'full-day-atlas-mountains-hiking-cooking-experience',
 
-  title: {
-    en: 'Full-Day Atlas Mountains Hiking & Cultural Experience',
-    fr: 'Journée complète de randonnée et d’expérience culturelle dans l’Atlas',
-    es: 'Excursión de día completo por el Atlas: senderismo y experiencia cultural',
-  },
-
-  shortDesc: {
-    en: 'Hike mountain trails, discover Berber village life, bake traditional bread, cook a Moroccan tagine and enjoy mint tea with a local family.',
-    fr: 'Partez sur les sentiers de montagne, découvrez la vie des villages berbères, préparez du pain traditionnel et cuisinez un tajine marocain.',
-    es: 'Recorre senderos de montaña, descubre la vida bereber, prepara pan tradicional y cocina un tajín marroquí con una familia local.',
-  },
-
-  longDesc: {
-    en: 'Discover the authentic side of the Atlas Mountains on a full-day experience in the beautiful Ourika Valley, just outside Marrakech. This experience brings together nature, local traditions and everyday village life. Start with a guided mountain walk through traditional Berber villages and agricultural landscapes. Meet local farmers and discover how families cultivate the land. Continue to a traditional Berber home, where you will learn how to bake homemade bread and prepare a Moroccan tagine using local ingredients. Enjoy a homemade lunch, visit a local women’s cooperative and finish with traditional Moroccan mint tea while taking in the mountain scenery. More than a sightseeing tour, this is an opportunity to connect with the people, food and traditions of the Ourika Valley.',
-
-    fr: 'Découvrez l’authenticité des montagnes de l’Atlas lors d’une journée complète dans la magnifique vallée de l’Ourika, à proximité de Marrakech. Cette expérience associe nature, traditions locales et vie quotidienne des villages berbères. Commencez par une randonnée guidée à travers les villages traditionnels et les paysages agricoles. Rencontrez des agriculteurs locaux et découvrez leur mode de vie. Rejoignez ensuite une maison berbère traditionnelle pour apprendre à préparer du pain maison et un tajine marocain avec des ingrédients locaux. Savourez un déjeuner fait maison, visitez une coopérative féminine et terminez par un thé à la menthe traditionnel face aux montagnes.',
-
-    es: 'Descubre el lado más auténtico de las montañas del Atlas con una experiencia de día completo en el hermoso valle de Ourika, cerca de Marrakech. Una jornada que combina naturaleza, tradiciones locales y vida rural bereber. Comienza con una caminata guiada por senderos de montaña, pueblos tradicionales y paisajes agrícolas. Conoce a agricultores locales y descubre cómo trabajan la tierra. Después, visita una casa bereber donde aprenderás a preparar pan tradicional y un tajín marroquí con ingredientes locales. Disfruta de un almuerzo casero, visita una cooperativa local de mujeres y termina con un té de menta tradicional mientras contemplas las montañas.',
-  },
-
-  category: 'full-day',
-  duration: '8-9 hours',
-  price: 90, // Set your actual selling price before publishing
-  // originalPrice: 0, // Add only when offering a genuine discount
-
-  difficulty: 'Moderate',
-  groupSize: '2-15 guests',
-
-  image: '/images/3valleys/3valleyourika.jpg',
-
-  gallery: [
-    '/images/3valleys/3valleyourika.jpg',
-    '/images/hiking.jpg',
-    '/images/cooking.jpg',
-    '/images/farm.jpg',
-    '/images/mint-tea.jpg',
-  ],
-
-  highlights: {
-    en: [
-      'Full-day Atlas Mountains adventure',
-      'Guided hike through traditional Berber villages',
-      'Discover local farming and rural life',
-      'Learn to bake traditional homemade bread',
-      'Prepare and enjoy a Moroccan tagine',
-      'Homemade lunch with a local family',
-      'Visit a local women’s cooperative',
-      'Traditional Moroccan mint tea with mountain views',
-    ],
-    fr: [
-      'Journée complète d’aventure dans les montagnes de l’Atlas',
-      'Randonnée guidée dans les villages berbères',
-      'Découverte de l’agriculture et de la vie rurale',
-      'Apprentissage de la préparation du pain traditionnel',
-      'Préparation et dégustation d’un tajine marocain',
-      'Déjeuner fait maison chez une famille locale',
-      'Visite d’une coopérative féminine',
-      'Thé à la menthe avec vue sur les montagnes',
-    ],
-    es: [
-      'Aventura de día completo en las montañas del Atlas',
-      'Senderismo guiado por pueblos bereberes tradicionales',
-      'Descubre la agricultura y la vida rural',
-      'Aprende a preparar pan tradicional en horno local',
-      'Prepara y disfruta de un tajín marroquí',
-      'Almuerzo casero con una familia local',
-      'Visita una cooperativa local de mujeres',
-      'Té de menta tradicional con vistas a las montañas',
-    ],
-  },
-
-  itinerary: [
-    {
-      time: '08:30',
-      title: {
-        en: 'Departure from Marrakech',
-        fr: 'Départ de Marrakech',
-        es: 'Salida desde Marrakech',
-      },
-      desc: {
-        en: 'Meet your driver and begin the scenic journey towards the Ourika Valley and the Atlas Mountains.',
-        fr: 'Rencontrez votre chauffeur et commencez le trajet panoramique vers la vallée de l’Ourika.',
-        es: 'Encuentra a tu conductor y comienza el recorrido panorámico hacia el valle de Ourika.',
-      },
-    },
-    {
-      time: '09:30',
-      title: {
-        en: 'Guided Mountain Hike',
-        fr: 'Randonnée guidée en montagne',
-        es: 'Senderismo guiado por la montaña',
-      },
-      desc: {
-        en: 'Explore mountain trails, traditional villages and beautiful agricultural landscapes with your local guide.',
-        fr: 'Explorez les sentiers de montagne, les villages traditionnels et les paysages agricoles avec votre guide local.',
-        es: 'Explora senderos de montaña, pueblos tradicionales y paisajes agrícolas acompañado por tu guía local.',
-      },
-    },
-    {
-      time: '11:30',
-      title: {
-        en: 'Farm Visit & Traditional Bread',
-        fr: 'Visite de la ferme et pain traditionnel',
-        es: 'Visita a la granja y pan tradicional',
-      },
-      desc: {
-        en: 'Discover local farming traditions and learn how traditional Moroccan bread is prepared.',
-        fr: 'Découvrez les traditions agricoles locales et apprenez comment préparer le pain marocain traditionnel.',
-        es: 'Descubre las tradiciones agrícolas locales y aprende cómo se prepara el pan marroquí tradicional.',
-      },
-    },
-    {
-      time: '12:30',
-      title: {
-        en: 'Moroccan Cooking Experience',
-        fr: 'Atelier de cuisine marocaine',
-        es: 'Experiencia de cocina marroquí',
-      },
-      desc: {
-        en: 'Join a local family in preparing a traditional Moroccan tagine using fresh, local ingredients.',
-        fr: 'Participez à la préparation d’un tajine marocain traditionnel avec une famille locale.',
-        es: 'Participa con una familia local en la preparación de un tajín marroquí con ingredientes frescos.',
-      },
-    },
-    {
-      time: '14:00',
-      title: {
-        en: 'Homemade Lunch',
-        fr: 'Déjeuner fait maison',
-        es: 'Almuerzo casero',
-      },
-      desc: {
-        en: 'Enjoy the meal you helped prepare, served in a welcoming traditional setting.',
-        fr: 'Dégustez le repas que vous avez préparé dans un cadre traditionnel et accueillant.',
-        es: 'Disfruta de la comida que has ayudado a preparar en un ambiente tradicional y acogedor.',
-      },
-    },
-    {
-      time: '15:00',
-      title: {
-        en: 'Women’s Cooperative Visit',
-        fr: 'Visite d’une coopérative féminine',
-        es: 'Visita a una cooperativa de mujeres',
-      },
-      desc: {
-        en: 'Discover local handmade products and learn about the work of women in the community.',
-        fr: 'Découvrez les produits artisanaux locaux et le travail des femmes de la communauté.',
-        es: 'Descubre productos artesanales locales y conoce el trabajo de las mujeres de la comunidad.',
-      },
-    },
-    {
-      time: '16:00',
-      title: {
-        en: 'Traditional Mint Tea',
-        fr: 'Thé à la menthe traditionnel',
-        es: 'Té de menta tradicional',
-      },
-      desc: {
-        en: 'Relax with Moroccan mint tea and enjoy the peaceful mountain atmosphere before returning.',
-        fr: 'Détendez-vous autour d’un thé à la menthe marocain et profitez du calme des montagnes avant le retour.',
-        es: 'Relájate con un té de menta marroquí y disfruta del ambiente tranquilo de las montañas antes del regreso.',
-      },
-    },
-    {
-      time: '17:30',
-      title: {
-        en: 'Return to Marrakech',
-        fr: 'Retour à Marrakech',
-        es: 'Regreso a Marrakech',
-      },
-      desc: {
-        en: 'Enjoy the return journey after a full day discovering the Ourika Valley and Berber culture.',
-        fr: 'Profitez du trajet de retour après une journée de découverte de la vallée de l’Ourika et de la culture berbère.',
-        es: 'Disfruta del viaje de regreso después de un día descubriendo el valle de Ourika y la cultura bereber.',
-      },
-    },
-  ],
-
-  included: {
-    en: [
-      'Round-trip transport from Marrakech, if selected',
-      'Local mountain guide',
-      'Traditional bread-making activity',
-      'Moroccan cooking experience',
-      'Homemade lunch',
-      'Traditional mint tea',
-      'Visits and activities listed in the itinerary',
-    ],
-    fr: [
-      'Transport aller-retour depuis Marrakech, si sélectionné',
-      'Guide de montagne local',
-      'Atelier de préparation du pain traditionnel',
-      'Expérience de cuisine marocaine',
-      'Déjeuner fait maison',
-      'Thé à la menthe traditionnel',
-      'Visites et activités mentionnées dans le programme',
-    ],
-    es: [
-      'Transporte de ida y vuelta desde Marrakech, si se selecciona',
-      'Guía local de montaña',
-      'Actividad de elaboración de pan tradicional',
-      'Experiencia de cocina marroquí',
-      'Almuerzo casero',
-      'Té de menta tradicional',
-      'Visitas y actividades indicadas en el itinerario',
-    ],
-  },
-
-  notIncluded: {
-    en: [
-      'Personal expenses',
-      'Additional drinks',
-      'Tips and gratuities',
-      'Optional activities not mentioned in the itinerary',
-    ],
-    fr: [
-      'Dépenses personnelles',
-      'Boissons supplémentaires',
-      'Pourboires',
-      'Activités facultatives non mentionnées dans le programme',
-    ],
-    es: [
-      'Gastos personales',
-      'Bebidas adicionales',
-      'Propinas',
-      'Actividades opcionales no mencionadas en el itinerario',
-    ],
-  },
-
-  rating: 4.8,
-  reviewsCount: 600,
-  featured: false,
-},
 
 //marrakesh
 

@@ -90,9 +90,7 @@ Atlas & Desert Customer
               {t.contact.emailTitle}
             </div>
 
-            <div className="font-[600] mt-2">
-              hola@atlas-desierto.com
-            </div>
+           
 
             <div className="text-[12px] text-[#8A7D6B] mt-1">
               {t.contact.emailInfo}

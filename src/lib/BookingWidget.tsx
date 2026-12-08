@@ -178,7 +178,7 @@ export default function BookingWidget({ exp }: BookingWidgetProps) {
               </span>
 
               <span className="text-[12px] text-white/65">
-                {t.common.perPerson}
+                {t.common.per} / Group
               </span>
             </div>
           </div>

@@ -427,14 +427,14 @@ function HomePage() {
               <p className="text-[16px] lg:text-[18px] leading-[1.5] text-white/75 max-w-[48ch] mt-6">{t.hero.subtitle}</p>
               <div className="flex flex-wrap gap-3 mt-8">
                 <Link to="/experiences" className="h-12 px-7 rounded-full bg-[#FFFBF2] text-[#1A3A2F] font-[700] text-[14px] inline-flex items-center gap-2 hover:bg-white transition">{t.hero.ctaPrimary}<ArrowUpRight className="w-4 h-4"/></Link>
-                <a href="https://www.youtube.com/watch?v=dQw4w9WgXcQ" target="_blank" className="h-12 px-6 rounded-full bg-white/10 backdrop-blur text-white border border-white/20 font-[600] text-[14px] inline-flex items-center gap-2 hover:bg-white/15 transition"><span className="w-7 h-7 rounded-full bg-white text-[#1A3A2F] grid place-items-center"><Play className="w-3.5 h-3.5 fill-[#1A3A2F] ml-[1px]"/></span>{t.hero.ctaSecondary}</a>
+                <a href="https://www.youtube.com/watch?v=GK8EHEZQlcE" target="_blank" className="h-12 px-6 rounded-full bg-white/10 backdrop-blur text-white border border-white/20 font-[600] text-[14px] inline-flex items-center gap-2 hover:bg-white/15 transition"><span className="w-7 h-7 rounded-full bg-white text-[#1A3A2F] grid place-items-center"><Play className="w-3.5 h-3.5 fill-[#1A3A2F] ml-[1px]"/></span>{t.hero.ctaSecondary}</a>
               </div>
             </div>
             <div className="lg:justify-self-end w-full lg:max-w-[360px]">
               <div className="rounded-[20px] bg-white/10 backdrop-blur-xl border border-white/15 p-5 text-white">
                 <div className="flex items-center gap-3 mb-4">
                   <img src="/images/woman.jpg" alt="host" className="w-10 h-10 rounded-full object-cover"/>
-                  <div><div className="text-[13px] font-[700] tracking-tight">Organizado por Hicham, Fatima & Hossain</div><div className="text-[11px] text-white/60">Berber families • Since 2014</div></div>
+                  <div><div className="text-[13px] font-[700] tracking-tight">Organized by Hicham - Houssain and Ali</div><div className="text-[11px] text-white/60">Local guides • Since 2014</div></div>
                 </div>
                 <div className="grid grid-cols-3 gap-3">
                   {t.hero.stats.map((s:any,i:number)=>(
@@ -900,7 +900,7 @@ function ExperienceDetailPage() {
           <div className="mt-6 grid grid-cols-3 gap-3 max-w-[520px]">
             <div className="rounded-[16px] bg-white border border-black/5 p-3"><div className="text-[11px] uppercase tracking-wide font-[700] text-[#8A7D6B]">Rating</div><div className="flex items-center gap-1 mt-1 font-[700]"><Star className="w-4 h-4 fill-[#1A3A2F]"/>{exp.rating} ({exp.reviewsCount})</div></div>
             <div className="rounded-[16px] bg-white border border-black/5 p-3"><div className="text-[11px] uppercase tracking-wide font-[700] text-[#8A7D6B]">Difficulty</div><div className="mt-1 font-[700] text-[14px]">{exp.difficulty}</div></div>
-            <div className="rounded-[16px] bg-[#F5EBDC] border border-black/5 p-3"><div className="text-[11px] uppercase tracking-wide font-[700] text-[#8A7D6B]">Price</div><div className="mt-1 font-display font-[750] text-[18px]">€{exp.price}/pp</div></div>
+            <div className="rounded-[16px] bg-[#F5EBDC] border border-black/5 p-3"><div className="text-[11px] uppercase tracking-wide font-[700] text-[#8A7D6B]">Price</div><div className="mt-1 font-display font-[750] text-[18px]">€{exp.price}/PGR</div></div>
           </div>
 
           <div className="mt-8 grid grid-cols-3 gap-3">
