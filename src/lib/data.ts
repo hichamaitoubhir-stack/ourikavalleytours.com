@@ -1243,14 +1243,1324 @@ export const experiences: Experience[] = [
   featured: false,
 },
 
-//ouzoud
 
+// agafay
+{
+  id: 'excursion-to-agafay',
+  slug: 'agafay-desert-half-day-tour',
+
+  title: {
+    en: 'Agafay Desert Escape – Half-Day Experience',
+    fr: 'Évasion dans le désert d’Agafay – Demi-journée',
+    es: 'Escapada al Desierto de Agafay – Medio Día'
+  },
+
+  shortDesc: {
+    en: 'Escape Marrakech and discover Agafay’s dramatic rocky landscapes, golden hills, Atlas Mountain views and authentic Berber hospitality.',
+    fr: 'Échappez à l’agitation de Marrakech et découvrez les paysages rocheux d’Agafay, les collines dorées, les vues sur l’Atlas et l’hospitalité berbère.',
+    es: 'Escapa del bullicio de Marrakech y descubre los paisajes rocosos de Agafay, sus colinas doradas, vistas al Atlas y la auténtica hospitalidad bereber.'
+  },
+
+  longDesc: {
+    en: 'Discover the unique beauty of the Agafay Desert on a half-day escape from Marrakech. Although it is not a sandy Sahara desert, Agafay offers a spectacular landscape of rocky hills, dry valleys and wide-open horizons with views of the High Atlas Mountains on clear days. Explore the desert surroundings, visit a traditional Berber-style camp and experience Moroccan hospitality over a refreshing glass of mint tea. Enjoy the peaceful atmosphere, take memorable photographs and discover a different side of Morocco just outside the city. Optional activities such as camel rides, quad biking and traditional meals can be arranged at an additional cost, depending on availability.',
+
+    fr: 'Découvrez la beauté unique du désert d’Agafay lors d’une escapade d’une demi-journée au départ de Marrakech. Contrairement au Sahara, Agafay offre des collines rocheuses, des vallées arides et de vastes horizons avec des vues sur le Haut Atlas par temps clair. Explorez les environs, découvrez un campement d’inspiration berbère et profitez de l’hospitalité marocaine autour d’un thé à la menthe. Prenez de belles photos et découvrez une autre facette du Maroc, à quelques kilomètres de la ville. Des activités optionnelles comme la balade à dos de chameau, le quad et les repas traditionnels peuvent être organisées avec supplément, selon disponibilité.',
+
+    es: 'Descubre la belleza única del desierto de Agafay en una escapada de medio día desde Marrakech. Aunque no es un desierto de arena como el Sáhara, Agafay ofrece espectaculares colinas rocosas, valles secos y amplios horizontes con vistas al Alto Atlas en días despejados. Explora los alrededores, visita un campamento de estilo bereber y disfruta de la hospitalidad marroquí con un té de menta. Contempla el paisaje, haz fotografías inolvidables y descubre otra cara de Marruecos a poca distancia de la ciudad. Se pueden organizar actividades opcionales como paseos en camello, quad y comidas tradicionales con un coste adicional, según disponibilidad.'
+  },
+
+  category: 'Sahara-Desert',
+  duration: '5 hours',
+  price: 100,
+  difficulty: 'Easy',
+  groupSize: '2-25 guests',
+
+  image: '/images/agafay/agafay-excursion.png',
+
+  gallery: [
+    '/images/agafay/agafay-excursion.png',
+    '/images/agafay/agafay-landscape.jpg',
+    '/images/agafay/agafay-camp.jpg',
+    '/images/agafay/agafay-sunset.jpg'
+  ],
+
+  highlights: {
+    en: [
+      'Escape the busy streets of Marrakech',
+      'Explore Agafay’s rocky desert landscapes',
+      'Enjoy panoramic views of the High Atlas on clear days',
+      'Visit a traditional Berber-style desert camp',
+      'Experience Moroccan mint tea and local hospitality',
+      'Discover beautiful photography spots',
+      'Optional camel ride or quad biking',
+      'Enjoy an optional traditional Moroccan meal'
+    ],
+
+    fr: [
+      'Échappez à l’agitation de Marrakech',
+      'Explorez les paysages rocheux du désert d’Agafay',
+      'Admirez les vues panoramiques sur le Haut Atlas par temps clair',
+      'Visitez un campement d’inspiration berbère',
+      'Savourez un thé à la menthe et découvrez l’hospitalité marocaine',
+      'Profitez de beaux endroits pour la photographie',
+      'Balade à dos de chameau ou quad en option',
+      'Repas marocain traditionnel en option'
+    ],
+
+    es: [
+      'Escapa del bullicio de Marrakech',
+      'Explora los paisajes rocosos del desierto de Agafay',
+      'Disfruta de vistas panorámicas del Alto Atlas en días despejados',
+      'Visita un campamento de estilo bereber',
+      'Prueba el té de menta y disfruta de la hospitalidad marroquí',
+      'Descubre lugares ideales para hacer fotografías',
+      'Paseo en camello o quad opcional',
+      'Comida tradicional marroquí opcional'
+    ]
+  },
+
+  itinerary: [
+    {
+      time: '09:00',
+      title: {
+        en: 'Departure from Marrakech',
+        fr: 'Départ de Marrakech',
+        es: 'Salida desde Marrakech'
+      },
+      desc: {
+        en: 'Meet your driver or guide at the agreed meeting point and leave the city behind for the open landscapes of Agafay.',
+        fr: 'Retrouvez votre chauffeur ou guide au point de rendez-vous convenu et quittez la ville en direction des paysages d’Agafay.',
+        es: 'Reúnete con tu conductor o guía en el punto acordado y deja atrás la ciudad para descubrir los paisajes abiertos de Agafay.'
+      }
+    },
+    {
+      time: '10:00',
+      title: {
+        en: 'Discover the Agafay Desert',
+        fr: 'Découverte du désert d’Agafay',
+        es: 'Descubre el desierto de Agafay'
+      },
+      desc: {
+        en: 'Explore the rocky hills, dry valleys and wide desert horizons. Stop at scenic viewpoints for photographs and enjoy the peaceful atmosphere.',
+        fr: 'Explorez les collines rocheuses, les vallées arides et les grands horizons du désert. Faites des pauses aux plus beaux points de vue.',
+        es: 'Explora las colinas rocosas, los valles secos y los amplios horizontes del desierto. Haz paradas en miradores para tomar fotografías.'
+      }
+    },
+    {
+      time: '11:00',
+      title: {
+        en: 'Berber Hospitality and Mint Tea',
+        fr: 'Hospitalité berbère et thé à la menthe',
+        es: 'Hospitalidad bereber y té de menta'
+      },
+      desc: {
+        en: 'Visit a desert camp and enjoy traditional Moroccan mint tea while learning about local hospitality and life in the surrounding region.',
+        fr: 'Visitez un campement dans le désert et savourez un thé à la menthe tout en découvrant l’hospitalité marocaine et la vie locale.',
+        es: 'Visita un campamento en el desierto y disfruta de un té de menta mientras descubres la hospitalidad marroquí y la vida local.'
+      }
+    },
+    {
+      time: '12:00',
+      title: {
+        en: 'Optional Desert Activities',
+        fr: 'Activités optionnelles dans le désert',
+        es: 'Actividades opcionales en el desierto'
+      },
+      desc: {
+        en: 'Add an optional camel ride or quad biking adventure to make your Agafay experience even more memorable.',
+        fr: 'Ajoutez une balade à dos de chameau ou une excursion en quad pour rendre votre expérience encore plus mémorable.',
+        es: 'Añade un paseo en camello o una aventura en quad para hacer tu experiencia aún más especial.'
+      }
+    },
+    {
+      time: '13:00',
+      title: {
+        en: 'Return to Marrakech',
+        fr: 'Retour à Marrakech',
+        es: 'Regreso a Marrakech'
+      },
+      desc: {
+        en: 'After a memorable desert escape, begin your return journey to Marrakech.',
+        fr: 'Après cette belle escapade dans le désert, prenez le chemin du retour hacia Marrakech.',
+        es: 'Después de esta experiencia en el desierto, comienza el viaje de regreso a Marrakech.'
+      }
+    }
+  ],
+
+  included: {
+    en: [
+      'Guided Agafay Desert experience',
+      'Visit to a desert camp',
+      'Moroccan mint tea',
+      'Scenic photo stops'
+    ],
+    fr: [
+      'Expérience guidée dans le désert d’Agafay',
+      'Visite d’un campement dans le désert',
+      'Thé marocain à la menthe',
+      'Arrêts photos panoramiques'
+    ],
+    es: [
+      'Experiencia guiada por el desierto de Agafay',
+      'Visita a un campamento del desierto',
+      'Té marroquí de menta',
+      'Paradas panorámicas para fotografías'
+    ]
+  },
+
+  notIncluded: {
+    en: [
+      'Transportation, unless selected',
+      'Camel ride',
+      'Quad biking',
+      'Lunch or dinner',
+      'Personal expenses'
+    ],
+    fr: [
+      'Transport, sauf si sélectionné',
+      'Balade à dos de chameau',
+      'Quad',
+      'Déjeuner ou dîner',
+      'Dépenses personnelles'
+    ],
+    es: [
+      'Transporte, salvo que se seleccione',
+      'Paseo en camello',
+      'Quad',
+      'Almuerzo o cena',
+      'Gastos personales'
+    ]
+  },
+
+  rating: 4.93,
+  reviewsCount: 134,
+  featured: false,
+},
+
+//ait ben hadou
+{
+  id: 'sahara-tour',
+  slug: 'ait-ben-haddou-kasbah-full-day-tour',
+
+  title: {
+    en: 'Aït Ben Haddou Kasbah & Atlas Mountains Full-Day Tour',
+    fr: 'Excursion à Aït Ben Haddou et dans le Haut Atlas – Journée complète',
+    es: 'Excursión a Ait Ben Haddou y el Alto Atlas – Día Completo'
+  },
+
+  shortDesc: {
+    en: 'Cross the spectacular High Atlas Mountains, discover traditional Berber villages and explore the ancient UNESCO-listed Kasbah of Aït Ben Haddou.',
+    fr: 'Traversez les magnifiques montagnes du Haut Atlas, découvrez des villages berbères traditionnels et explorez l’ancienne kasbah d’Aït Ben Haddou, classée à l’UNESCO.',
+    es: 'Cruza las espectaculares montañas del Alto Atlas, descubre pueblos bereberes tradicionales y explora la antigua kasbah de Ait Ben Haddou, declarada Patrimonio de la Humanidad por la UNESCO.'
+  },
+
+  longDesc: {
+    en: 'Travel from Marrakech through the spectacular landscapes of the High Atlas Mountains on a full-day journey to the historic Kasbah of Aït Ben Haddou. Cross the famous Tizi n’Tichka mountain pass, admire panoramic views of valleys and traditional Berber villages, and discover the changing landscapes along the route. Arrive at Aït Ben Haddou, a remarkable fortified earthen village and UNESCO World Heritage Site. Walk through its narrow alleys, climb towards the old granary and enjoy breathtaking views over the surrounding valley. Discover the architecture, history and stories of this historic caravan settlement, which has also appeared in famous film and television productions. Enjoy time for lunch and photography before returning to Marrakech through the Atlas Mountains.',
+
+    fr: 'Partez de Marrakech à travers les paysages spectaculaires du Haut Atlas pour une excursion d’une journée à la célèbre kasbah d’Aït Ben Haddou. Traversez le col de Tizi n’Tichka, admirez les panoramas sur les vallées et les villages berbères traditionnels. Découvrez Aït Ben Haddou, un remarquable village fortifié en terre, classé au patrimoine mondial de l’UNESCO. Promenez-vous dans ses ruelles, montez vers l’ancien grenier et profitez d’une vue magnifique sur la vallée. Découvrez son architecture, son histoire et son ancien rôle sur les routes commerciales caravanières. Profitez d’un temps libre pour déjeuner et prendre des photos avant de retourner à Marrakech à travers les montagnes de l’Atlas.',
+
+    es: 'Viaja desde Marrakech a través de los espectaculares paisajes del Alto Atlas en una excursión de día completo hasta la histórica kasbah de Ait Ben Haddou. Cruza el famoso puerto de montaña de Tizi n’Tichka, contempla las vistas panorámicas de los valles y descubre los pueblos bereberes tradicionales. Llega a Ait Ben Haddou, un impresionante pueblo fortificado de adobe declarado Patrimonio de la Humanidad por la UNESCO. Pasea por sus estrechas calles, sube hasta el antiguo granero y disfruta de las vistas del valle. Descubre su arquitectura, su historia y su pasado como importante punto de las antiguas rutas comerciales. Disfruta de tiempo libre para almorzar y hacer fotografías antes de regresar a Marrakech atravesando las montañas del Atlas.'
+  },
+
+  category: 'Sahara-Desert',
+  duration: '12 hours',
+  price: 15,
+  difficulty: 'Easy',
+  groupSize: '2-25 guests',
+
+  image: '/images/agafay/ait-ben-haddou.jpg',
+
+  gallery: [
+    '/images/agafay/ait-ben-haddou.jpg',
+    '/images/ait-ben-haddou-kasbah.jpg',
+    '/images/atlas-mountains.jpg',
+    '/images/tizi-n-tichka.jpg'
+  ],
+
+  highlights: {
+    en: [
+      'Discover the UNESCO World Heritage Site of Aït Ben Haddou',
+      'Cross the spectacular Tizi n’Tichka mountain pass',
+      'Enjoy panoramic views of the High Atlas Mountains',
+      'Explore traditional Berber villages and earthen architecture',
+      'Walk through the ancient fortified Kasbah',
+      'Discover the history of ancient caravan trading routes',
+      'Visit famous filming locations',
+      'Capture beautiful photographs of the Atlas landscapes',
+      'Enjoy free time for a traditional Moroccan lunch'
+    ],
+
+    fr: [
+      'Découvrez le site d’Aït Ben Haddou classé au patrimoine mondial de l’UNESCO',
+      'Traversez le spectaculaire col de Tizi n’Tichka',
+      'Admirez les panoramas sur le Haut Atlas',
+      'Découvrez les villages berbères et l’architecture en terre',
+      'Explorez l’ancienne kasbah fortifiée',
+      'Découvrez l’histoire des anciennes routes caravanières',
+      'Découvrez des lieux de tournage célèbres',
+      'Prenez de magnifiques photos des paysages de l’Atlas',
+      'Profitez d’un temps libre pour déjeuner'
+    ],
+
+    es: [
+      'Descubre Ait Ben Haddou, Patrimonio Mundial de la UNESCO',
+      'Cruza el espectacular puerto de montaña de Tizi n’Tichka',
+      'Disfruta de vistas panorámicas del Alto Atlas',
+      'Descubre pueblos bereberes y arquitectura de adobe',
+      'Explora la antigua kasbah fortificada',
+      'Conoce la historia de las antiguas rutas comerciales',
+      'Descubre famosos escenarios de cine',
+      'Haz fotografías increíbles de los paisajes del Atlas',
+      'Disfruta de tiempo libre para un almuerzo tradicional'
+    ]
+  },
+
+  itinerary: [
+    {
+      time: '07:00',
+      title: {
+        en: 'Departure from Marrakech',
+        fr: 'Départ de Marrakech',
+        es: 'Salida desde Marrakech'
+      },
+      desc: {
+        en: 'Meet your driver or guide and begin your journey towards the High Atlas Mountains.',
+        fr: 'Retrouvez votre chauffeur ou guide et commencez votre voyage vers le Haut Atlas.',
+        es: 'Reúnete con tu conductor o guía y comienza el viaje hacia las montañas del Alto Atlas.'
+      }
+    },
+    {
+      time: '09:00',
+      title: {
+        en: 'Cross the Tizi n’Tichka Pass',
+        fr: 'Traversée du col de Tizi n’Tichka',
+        es: 'Cruce del puerto de Tizi n’Tichka'
+      },
+      desc: {
+        en: 'Enjoy spectacular mountain scenery, panoramic viewpoints and photo stops along one of Morocco’s most famous mountain roads.',
+        fr: 'Admirez les paysages montagneux, les panoramas et les arrêts photos le long de l’une des routes de montagne les plus célèbres du Maroc.',
+        es: 'Disfruta de los paisajes de montaña, miradores panorámicos y paradas fotográficas en una de las carreteras de montaña más famosas de Marruecos.'
+      }
+    },
+    {
+      time: '10:30',
+      title: {
+        en: 'Discover Berber Villages',
+        fr: 'Découverte des villages berbères',
+        es: 'Descubre los pueblos bereberes'
+      },
+      desc: {
+        en: 'Pass through traditional mountain villages and discover local architecture, terraced landscapes and everyday life in the Atlas region.',
+        fr: 'Traversez des villages de montagne traditionnels et découvrez l’architecture locale, les paysages en terrasses et la vie quotidienne dans l’Atlas.',
+        es: 'Atraviesa pueblos tradicionales de montaña y descubre la arquitectura local, los paisajes en terrazas y la vida cotidiana del Atlas.'
+      }
+    },
+    {
+      time: '12:00',
+      title: {
+        en: 'Explore Aït Ben Haddou Kasbah',
+        fr: 'Visite de la kasbah d’Aït Ben Haddou',
+        es: 'Explora la kasbah de Ait Ben Haddou'
+      },
+      desc: {
+        en: 'Walk through the ancient fortified village, explore its narrow alleys and climb towards the upper viewpoint overlooking the valley.',
+        fr: 'Promenez-vous dans l’ancien village fortifié, explorez ses ruelles et montez jusqu’au point de vue dominant la vallée.',
+        es: 'Pasea por el antiguo pueblo fortificado, recorre sus callejuelas y sube hasta el mirador con vistas al valle.'
+      }
+    },
+    {
+      time: '13:30',
+      title: {
+        en: 'Traditional Moroccan Lunch',
+        fr: 'Déjeuner marocain traditionnel',
+        es: 'Almuerzo tradicional marroquí'
+      },
+      desc: {
+        en: 'Enjoy free time to have lunch at a local restaurant with views of the historic Kasbah.',
+        fr: 'Profitez d’un temps libre pour déjeuner dans un restaurant local avec vue sur la kasbah historique.',
+        es: 'Disfruta de tiempo libre para almorzar en un restaurante local con vistas a la kasbah histórica.'
+      }
+    },
+    {
+      time: '15:00',
+      title: {
+        en: 'Return Journey through the Atlas',
+        fr: 'Retour à travers l’Atlas',
+        es: 'Regreso a través del Atlas'
+      },
+      desc: {
+        en: 'Begin the scenic drive back to Marrakech, enjoying the changing mountain landscapes along the way.',
+        fr: 'Commencez le trajet panoramique vers Marrakech en profitant des paysages changeants de la montagne.',
+        es: 'Comienza el viaje panorámico de regreso a Marrakech disfrutando de los paisajes cambiantes de las montañas.'
+      }
+    },
+    {
+      time: '19:00',
+      title: {
+        en: 'Arrival in Marrakech',
+        fr: 'Arrivée à Marrakech',
+        es: 'Llegada a Marrakech'
+      },
+      desc: {
+        en: 'Arrive back in Marrakech after a full day exploring the Atlas Mountains and Aït Ben Haddou.',
+        fr: 'Retour à Marrakech après une journée complète à explorer l’Atlas et Aït Ben Haddou.',
+        es: 'Regreso a Marrakech después de un día completo explorando el Atlas y Ait Ben Haddou.'
+      }
+    }
+  ],
+
+  included: {
+    en: [
+      'Professional driver',
+      'Air-conditioned vehicle, if transport is selected',
+      'Visit to Aït Ben Haddou',
+      'Scenic photo stops',
+      'Free time to explore the Kasbah'
+    ],
+    fr: [
+      'Chauffeur professionnel',
+      'Véhicule climatisé, si le transport est sélectionné',
+      'Visite d’Aït Ben Haddou',
+      'Arrêts photos panoramiques',
+      'Temps libre pour explorer la kasbah'
+    ],
+    es: [
+      'Conductor profesional',
+      'Vehículo con aire acondicionado, si se selecciona el transporte',
+      'Visita a Ait Ben Haddou',
+      'Paradas panorámicas para fotografías',
+      'Tiempo libre para explorar la kasbah'
+    ]
+  },
+
+  notIncluded: {
+    en: [
+      'Lunch and drinks',
+      'Local Kasbah guide, unless arranged',
+      'Entrance fees, if applicable',
+      'Personal expenses',
+      'Optional activities'
+    ],
+    fr: [
+      'Déjeuner et boissons',
+      'Guide local de la kasbah, sauf arrangement préalable',
+      'Frais d’entrée, le cas échéant',
+      'Dépenses personnelles',
+      'Activités optionnelles'
+    ],
+    es: [
+      'Almuerzo y bebidas',
+      'Guía local de la kasbah, salvo acuerdo previo',
+      'Entradas, si corresponde',
+      'Gastos personales',
+      'Actividades opcionales'
+    ]
+  },
+
+  rating: 4.93,
+  reviewsCount: 134,
+  featured: true,
+},
+
+
+//ouzoud
+{
+  id: 'ouzoud-waterfalls',
+  slug: 'ouzoud-waterfalls-full-day-trip-from-marrakech',
+
+  title: {
+    en: 'Ouzoud Waterfalls Full-Day Adventure from Marrakech',
+    fr: 'Excursion d’une journée aux cascades d’Ouzoud depuis Marrakech',
+    es: 'Excursión de día completo a las Cascadas de Ouzoud desde Marrakech',
+  },
+
+  shortDesc: {
+    en: 'Discover Morocco’s spectacular Ouzoud Waterfalls, walk through beautiful mountain scenery, meet local macaques and enjoy an unforgettable day in nature.',
+    fr: 'Découvrez les magnifiques cascades d’Ouzoud, parcourez les sentiers de montagne, observez les singes magots et profitez d’une journée inoubliable en pleine nature.',
+    es: 'Descubre las espectaculares cascadas de Ouzoud, recorre senderos de montaña, observa los famosos monos de Berbería y disfruta de un día inolvidable en plena naturaleza.',
+  },
+
+  longDesc: {
+    en: 'Escape the busy streets of Marrakech and discover the breathtaking Ouzoud Waterfalls, one of Morocco’s most impressive natural attractions. Located in the Middle Atlas Mountains, these spectacular waterfalls offer beautiful panoramic views, lush landscapes and peaceful walking trails. Explore the area with a local guide, discover traditional Berber villages, walk down towards the base of the cascades and enjoy different viewpoints along the way. Look out for the wild Barbary macaques living in the surrounding olive groves. You can also enjoy an optional traditional boat ride close to the waterfalls. Take a break for a Moroccan lunch overlooking the natural scenery before returning to Marrakech. Whether you are looking for nature, photography, adventure or an authentic Moroccan day trip, Ouzoud offers an unforgettable experience.',
+
+    fr: 'Échappez à l’agitation de Marrakech et découvrez les magnifiques cascades d’Ouzoud, l’un des sites naturels les plus impressionnants du Maroc. Situées dans les montagnes du Moyen Atlas, elles offrent des panoramas exceptionnels, une végétation luxuriante et de beaux sentiers de promenade. Explorez la région avec un guide local, découvrez les villages berbères traditionnels et descendez jusqu’au pied des cascades pour admirer leur beauté depuis différents points de vue. Observez les singes magots dans les oliveraies environnantes et profitez, si vous le souhaitez, d’une balade en bateau près des cascades. Faites une pause pour savourer un déjeuner marocain avec vue sur le paysage avant de retourner à Marrakech.',
+
+    es: 'Escapa del bullicio de Marrakech y descubre las impresionantes cascadas de Ouzoud, uno de los lugares naturales más espectaculares de Marruecos. Situadas en las montañas del Medio Atlas, ofrecen vistas panorámicas, paisajes verdes y senderos naturales. Explora la zona acompañado por un guía local, descubre pueblos bereberes tradicionales y baja hasta la base de las cascadas para contemplarlas desde diferentes perspectivas. Observa los monos de Berbería que habitan en los olivares de los alrededores y disfruta, si lo deseas, de un paseo opcional en barco cerca de las cascadas. Haz una pausa para disfrutar de un almuerzo marroquí con vistas al paisaje antes de regresar a Marrakech.',
+  },
+
+  category: 'full-day',
+  duration: '10 hours',
+
+  price: 0, // Set your actual Standard selling price
+  // originalPrice: 0, // Only use for a genuine discount
+
+  difficulty: 'Moderate',
+  groupSize: '2-15 guests',
+
+  image: '/images/ouzoud-waterfalls-green-nature-landscape/ouzoud-waterfalls-morocco-panoramic-view.jpg',
+
+  gallery: [
+'/images/ouzoud-waterfalls-green-nature-landscape/ouzoud-waterfalls-morocco-panoramic-view.jpg',
+'/images/ouzoud-waterfalls-green-nature-landscape/ouzoud-waterfalls-morocco-panoramic-view.jpg',
+'/images/ouzoud-waterfalls-green-nature-landscape/ouzoud-waterfalls-atlas-mountains-morocco.webp',
+'/images/ouzoud-waterfalls-green-nature-landscape/ouzoud-waterfalls-natural-cascades.jpg',
+'/images/ouzoud-waterfalls-green-nature-landscape/ouzoud-waterfalls-morocco-tourist-visit.jpg',
+'/images/ouzoud-waterfalls-green-nature-landscape/ouzoud-waterfalls-boat-trip-under-waterfall.jpg',
+'/images/ouzoud-waterfalls-green-nature-landscape/ouzoud-waterfalls-green-nature-landscape.jpg',
+  ],
+
+  highlights: {
+    en: [
+      'Visit the spectacular Ouzoud Waterfalls',
+      'Discover one of Morocco’s most beautiful natural landscapes',
+      'Walk along scenic mountain trails and viewpoints',
+      'See wild Barbary macaques in their natural environment',
+      'Explore traditional Berber villages',
+      'Optional traditional boat ride',
+      'Enjoy Moroccan food overlooking the waterfalls',
+      'Perfect for nature lovers and photography enthusiasts',
+    ],
+    fr: [
+      'Découvrez les spectaculaires cascades d’Ouzoud',
+      'Explorez l’un des plus beaux paysages naturels du Maroc',
+      'Promenade sur des sentiers panoramiques',
+      'Observez les singes magots dans leur environnement naturel',
+      'Découvrez les villages berbères traditionnels',
+      'Balade en bateau traditionnelle en option',
+      'Savourez un repas marocain avec vue sur les cascades',
+      'Une expérience idéale pour les amoureux de la nature et de la photographie',
+    ],
+    es: [
+      'Descubre las espectaculares cascadas de Ouzoud',
+      'Explora uno de los paisajes naturales más bonitos de Marruecos',
+      'Camina por senderos y miradores panorámicos',
+      'Observa monos de Berbería en su entorno natural',
+      'Descubre pueblos bereberes tradicionales',
+      'Paseo tradicional en barco opcional',
+      'Disfruta de comida marroquí con vistas a las cascadas',
+      'Ideal para amantes de la naturaleza y la fotografía',
+    ],
+  },
+
+  itinerary: [
+    {
+      time: '08:00',
+      title: {
+        en: 'Departure from Marrakech',
+        fr: 'Départ de Marrakech',
+        es: 'Salida desde Marrakech',
+      },
+      desc: {
+        en: 'Meet your driver and travel towards the Middle Atlas Mountains through beautiful Moroccan countryside.',
+        fr: 'Retrouvez votre chauffeur et partez vers les montagnes du Moyen Atlas à travers de magnifiques paysages marocains.',
+        es: 'Encuentra a tu conductor y viaja hacia las montañas del Medio Atlas atravesando hermosos paisajes marroquíes.',
+      },
+    },
+    {
+      time: '10:30',
+      title: {
+        en: 'Arrival at Ouzoud Waterfalls',
+        fr: 'Arrivée aux cascades d’Ouzoud',
+        es: 'Llegada a las cascadas de Ouzoud',
+      },
+      desc: {
+        en: 'Discover the spectacular waterfalls and enjoy your first panoramic views of the cascades.',
+        fr: 'Découvrez les impressionnantes cascades et profitez des premiers panoramas.',
+        es: 'Descubre las impresionantes cascadas y disfruta de las primeras vistas panorámicas.',
+      },
+    },
+    {
+      time: '11:00',
+      title: {
+        en: 'Guided Nature Walk',
+        fr: 'Promenade guidée dans la nature',
+        es: 'Paseo guiado por la naturaleza',
+      },
+      desc: {
+        en: 'Follow scenic walking paths, discover viewpoints and explore the natural surroundings with your local guide.',
+        fr: 'Suivez les sentiers panoramiques, découvrez les points de vue et explorez les environs avec votre guide local.',
+        es: 'Recorre senderos panorámicos, descubre miradores y explora los alrededores con tu guía local.',
+      },
+    },
+    {
+      time: '12:30',
+      title: {
+        en: 'Explore the Lower Waterfalls',
+        fr: 'Découverte du pied des cascades',
+        es: 'Descubre la parte baja de las cascadas',
+      },
+      desc: {
+        en: 'Walk down towards the base of the waterfalls and enjoy the impressive scenery up close.',
+        fr: 'Descendez vers le pied des cascades pour admirer leur beauté de près.',
+        es: 'Desciende hasta la base de las cascadas y contempla de cerca su impresionante belleza.',
+      },
+    },
+    {
+      time: '13:00',
+      title: {
+        en: 'Optional Boat Ride',
+        fr: 'Balade en bateau en option',
+        es: 'Paseo en barco opcional',
+      },
+      desc: {
+        en: 'Enjoy an optional traditional boat ride near the waterfalls, depending on local conditions and availability.',
+        fr: 'Profitez d’une balade traditionnelle en bateau près des cascades, selon les conditions locales et la disponibilité.',
+        es: 'Disfruta de un paseo tradicional en barco cerca de las cascadas, según las condiciones y disponibilidad.',
+      },
+    },
+    {
+      time: '13:30',
+      title: {
+        en: 'Traditional Moroccan Lunch',
+        fr: 'Déjeuner marocain traditionnel',
+        es: 'Almuerzo tradicional marroquí',
+      },
+      desc: {
+        en: 'Relax and enjoy Moroccan cuisine at a local restaurant, with beautiful views of the surrounding landscape.',
+        fr: 'Détendez-vous et dégustez la cuisine marocaine dans un restaurant local avec une belle vue sur le paisaje.',
+        es: 'Relájate y disfruta de la gastronomía marroquí en un restaurante local con bonitas vistas al paisaje.',
+      },
+    },
+    {
+      time: '15:00',
+      title: {
+        en: 'Free Time & Photography',
+        fr: 'Temps libre et photographie',
+        es: 'Tiempo libre y fotografía',
+      },
+      desc: {
+        en: 'Enjoy some free time to take photographs, explore the area and discover the local atmosphere.',
+        fr: 'Profitez de votre temps libre pour prendre des photos et découvrir l’ambiance locale.',
+        es: 'Disfruta de tiempo libre para hacer fotografías y descubrir el ambiente local.',
+      },
+    },
+    {
+      time: '16:00',
+      title: {
+        en: 'Return to Marrakech',
+        fr: 'Retour à Marrakech',
+        es: 'Regreso a Marrakech',
+      },
+      desc: {
+        en: 'Relax during the scenic journey back to Marrakech after a memorable day in nature.',
+        fr: 'Profitez du trajet panoramique de retour à Marrakech après une belle journée dans la nature.',
+        es: 'Disfruta del viaje panorámico de regreso a Marrakech después de un día inolvidable en la naturaleza.',
+      },
+    },
+  ],
+
+  included: {
+    en: [
+      'Round-trip transport from Marrakech, according to selected package',
+      'Professional driver',
+      'Local guide, if selected or confirmed',
+      'Time to explore Ouzoud Waterfalls',
+    ],
+    fr: [
+      'Transport aller-retour depuis Marrakech, selon la formule choisie',
+      'Chauffeur professionnel',
+      'Guide local, selon la formule choisie ou confirmation',
+      'Temps libre pour découvrir les cascades d’Ouzoud',
+    ],
+    es: [
+      'Transporte de ida y vuelta desde Marrakech, según el paquete elegido',
+      'Conductor profesional',
+      'Guía local, según el paquete elegido o confirmación',
+      'Tiempo para descubrir las cascadas de Ouzoud',
+    ],
+  },
+
+  notIncluded: {
+    en: [
+      'Lunch and drinks unless specified in the selected package',
+      'Optional boat ride',
+      'Personal expenses',
+      'Tips and gratuities',
+    ],
+    fr: [
+      'Déjeuner et boissons sauf indication contraire dans la formule choisie',
+      'Balade en bateau en option',
+      'Dépenses personnelles',
+      'Pourboires',
+    ],
+    es: [
+      'Almuerzo y bebidas, salvo que estén incluidos en el paquete seleccionado',
+      'Paseo en barco opcional',
+      'Gastos personales',
+      'Propinas',
+    ],
+  },
+
+ 
+
+  rating: 0, // Add genuine rating when available
+  reviewsCount: 0, // Add genuine review count when available
+  featured: true,
+},
+
+//merzouga
+{
+  id: 'merzouga-desert',
+  slug: 'three-days-sahara-highlights',
+  title: {
+    en: '3-Day Merzouga Sahara Desert Adventure',
+    fr: 'Circuit de 3 jours dans le désert du Sahara à Merzouga',
+    es: 'Aventura de 3 días en el desierto del Sahara de Merzouga'
+  },
+  shortDesc: {
+    en: 'Cross the Atlas Mountains, discover ancient kasbahs and experience a magical night among the Sahara dunes.',
+    fr: 'Traversez les montagnes de l’Atlas, découvrez d’anciennes kasbahs et vivez une nuit magique au cœur des dunes du Sahara.',
+    es: 'Cruza las montañas del Atlas, descubre antiguas kasbahs y vive una noche mágica entre las dunas del Sahara.'
+  },
+  longDesc: {
+    en: 'Set off from Marrakech on an unforgettable three-day journey to the Merzouga Desert. Travel across the spectacular High Atlas Mountains, visit traditional Berber villages and explore the historic Kasbah of Aït Ben Haddou. Continue through the dramatic landscapes of southern Morocco, passing through the Dades Valley and the impressive Todra Gorges. In Merzouga, enjoy a camel trek across the golden Erg Chebbi dunes, watch the sunset over the Sahara and spend the night in a desert camp under a sky full of stars. Experience the hospitality, landscapes and traditions of southern Morocco before returning to Marrakech.',
+    fr: 'Partez de Marrakech pour un voyage inoubliable de trois jours vers le désert de Merzouga. Traversez les magnifiques montagnes du Haut Atlas, découvrez des villages berbères traditionnels et explorez la célèbre kasbah d’Aït Ben Haddou. Continuez à travers les paysages du sud marocain, la vallée du Dadès et les impressionnantes gorges du Todra. À Merzouga, profitez d’une balade à dos de chameau dans les dunes dorées de l’Erg Chebbi, admirez le coucher du soleil et passez une nuit dans un campement saharien sous un magnifique ciel étoilé. Découvrez l’hospitalité et les traditions du sud du Maroc avant de retourner à Marrakech.',
+    es: 'Sal de Marrakech para vivir un viaje inolvidable de tres días hacia el desierto de Merzouga. Cruza las espectaculares montañas del Alto Atlas, descubre pueblos bereberes tradicionales y visita la famosa kasbah de Ait Ben Haddou. Continúa por los impresionantes paisajes del sur de Marruecos, el valle del Dades y las gargantas del Todra. Al llegar a Merzouga, disfruta de un paseo en camello por las dunas doradas de Erg Chebbi, contempla la puesta de sol y pasa la noche en un campamento del desierto bajo un cielo lleno de estrellas. Descubre la hospitalidad y las tradiciones del sur de Marruecos antes de regresar a Marrakech.'
+  },
+  category: 'Sahara-Desert',
+  duration: '3 days',
+  price: 62,
+  originalPrice: 75,
+  difficulty: 'Easy',
+  groupSize: '2-16 guests',
+  image: '/images/sahara/desert-merzouga-camp.jpg',
+  gallery: [
+    '/images/sahara/desert-merzouga-camp.jpg',
+    '/images/sahara/erg-chebbi-dunes.jpg',
+    '/images/sahara/camel-trekking.jpg',
+    '/images/sahara/desert-camp.jpg'
+  ],
+  highlights: {
+    en: [
+      'Journey across the High Atlas Mountains',
+      'Visit the UNESCO-listed Aït Ben Haddou Kasbah',
+      'Discover the Dades Valley and Todra Gorges',
+      'Explore the golden Erg Chebbi dunes',
+      'Camel trek at sunset in the Sahara',
+      'Overnight stay in a desert camp',
+      'Traditional Moroccan dinner and breakfast',
+      'Stargazing in the Sahara Desert'
+    ],
+    fr: [
+      'Traversée des montagnes du Haut Atlas',
+      'Visite de la kasbah d’Aït Ben Haddou, classée à l’UNESCO',
+      'Découverte de la vallée du Dadès et des gorges du Todra',
+      'Exploration des dunes dorées de l’Erg Chebbi',
+      'Balade à dos de chameau au coucher du soleil',
+      'Nuit dans un campement saharien',
+      'Dîner traditionnel marocain et petit-déjeuner',
+      'Observation des étoiles dans le désert'
+    ],
+    es: [
+      'Ruta por las montañas del Alto Atlas',
+      'Visita a la kasbah de Ait Ben Haddou, Patrimonio de la UNESCO',
+      'Descubre el valle del Dades y las gargantas del Todra',
+      'Explora las dunas doradas de Erg Chebbi',
+      'Paseo en camello al atardecer',
+      'Noche en un campamento del desierto',
+      'Cena tradicional marroquí y desayuno',
+      'Observación de estrellas en el Sahara'
+    ]
+  },
+  itinerary: [
+    {
+      time: 'Day 1',
+      title: {
+        en: 'Marrakech – Aït Ben Haddou – Dades Valley',
+        fr: 'Marrakech – Aït Ben Haddou – Vallée du Dadès',
+        es: 'Marrakech – Ait Ben Haddou – Valle del Dades'
+      },
+      desc: {
+        en: 'Depart from Marrakech, cross the High Atlas Mountains through the Tizi n’Tichka Pass and visit the historic Aït Ben Haddou Kasbah. Continue through Ouarzazate and the Valley of Roses before reaching the Dades Valley for the night.',
+        fr: 'Départ de Marrakech, traversée du Haut Atlas par le col de Tizi n’Tichka et visite de la kasbah historique d’Aït Ben Haddou. Continuation vers Ouarzazate et la vallée des Roses avant de rejoindre la vallée du Dadès pour la nuit.',
+        es: 'Salida de Marrakech, travesía del Alto Atlas por el puerto de Tizi n’Tichka y visita de la histórica kasbah de Ait Ben Haddou. Continuación hacia Ouarzazate y el Valle de las Rosas antes de llegar al valle del Dades para pasar la noche.'
+      }
+    },
+    {
+      time: 'Day 2',
+      title: {
+        en: 'Dades Valley – Todra Gorges – Merzouga Desert',
+        fr: 'Vallée du Dadès – Gorges du Todra – Désert de Merzouga',
+        es: 'Valle del Dades – Gargantas del Todra – Desierto de Merzouga'
+      },
+      desc: {
+        en: 'Explore the spectacular Todra Gorges before travelling through traditional desert villages towards Merzouga. Enjoy a camel trek across the Erg Chebbi dunes at sunset and spend the night in a Sahara desert camp.',
+        fr: 'Explorez les impressionnantes gorges du Todra avant de traverser des villages traditionnels en direction de Merzouga. Profitez d’une balade à dos de chameau dans les dunes de l’Erg Chebbi au coucher du soleil et passez la nuit dans un campement saharien.',
+        es: 'Explora las impresionantes gargantas del Todra antes de atravesar pueblos tradicionales hacia Merzouga. Disfruta de un paseo en camello por las dunas de Erg Chebbi al atardecer y pasa la noche en un campamento del Sahara.'
+      }
+    },
+    {
+      time: 'Day 3',
+      title: {
+        en: 'Merzouga – Return to Marrakech',
+        fr: 'Merzouga – Retour à Marrakech',
+        es: 'Merzouga – Regreso a Marrakech'
+      },
+      desc: {
+        en: 'Wake up early to admire the sunrise over the dunes. After breakfast, begin the return journey to Marrakech, enjoying scenic stops along the way.',
+        fr: 'Réveillez-vous tôt pour admirer le lever du soleil sur les dunes. Après le petit-déjeuner, commencez le retour vers Marrakech avec des arrêts panoramiques en chemin.',
+        es: 'Despiértate temprano para admirar el amanecer sobre las dunas. Después del desayuno, comienza el viaje de regreso a Marrakech con paradas panorámicas durante el recorrido.'
+      }
+    }
+  ],
+  included: {
+    en: [
+      'Transport from Marrakech in an air-conditioned vehicle',
+      'Driver and transport expenses',
+      'Accommodation during the tour',
+      'Desert camp overnight stay',
+      'Camel trek in Merzouga',
+      'Breakfasts and dinners as specified in the package'
+    ],
+    fr: [
+      'Transport depuis Marrakech en véhicule climatisé',
+      'Chauffeur et frais de transport',
+      'Hébergement pendant le circuit',
+      'Nuit dans un campement saharien',
+      'Balade à dos de chameau à Merzouga',
+      'Petits-déjeuners et dîners selon le forfait'
+    ],
+    es: [
+      'Transporte desde Marrakech en vehículo climatizado',
+      'Conductor y gastos de transporte',
+      'Alojamiento durante el circuito',
+      'Noche en un campamento del desierto',
+      'Paseo en camello en Merzouga',
+      'Desayunos y cenas según el paquete'
+    ]
+  },
+  notIncluded: {
+    en: [
+      'Lunches',
+      'Drinks',
+      'Optional activities',
+      'Personal expenses',
+      'Tips'
+    ],
+    fr: [
+      'Déjeuners',
+      'Boissons',
+      'Activités optionnelles',
+      'Dépenses personnelles',
+      'Pourboires'
+    ],
+    es: [
+      'Almuerzos',
+      'Bebidas',
+      'Actividades opcionales',
+      'Gastos personales',
+      'Propinas'
+    ]
+  },
+  rating: 4.7,
+  reviewsCount: 523,
+  featured: false,
+},
 
 //marrakesh
 
+{
+  id: 'marrakech-cultural-tour',
+  slug: 'marrakech-medina-souks-palaces-cultural-tour',
 
+  title: {
+    en: 'Discover Marrakech: Medina, Souks & Moroccan Culture',
+    fr: 'Découvrez Marrakech : Médina, Souks et Culture Marocaine',
+    es: 'Descubre Marrakech: Medina, Zocos y Cultura Marroquí',
+  },
+
+  shortDesc: {
+    en: 'Explore the historic Medina, discover magnificent palaces, wander through traditional souks and experience the authentic culture of the Red City with a local guide.',
+    fr: 'Explorez la médina historique, découvrez de magnifiques palais, parcourez les souks traditionnels et plongez dans la culture authentique de la ville rouge avec un guide local.',
+    es: 'Explora la medina histórica, descubre magníficos palacios, pasea por los zocos tradicionales y conoce la auténtica cultura de la Ciudad Roja con un guía local.',
+  },
+
+  longDesc: {
+    en: 'Discover the fascinating history, architecture and everyday traditions of Marrakech on an immersive cultural journey through the Red City. Accompanied by a knowledgeable local guide, explore the historic Medina, a UNESCO World Heritage Site, and discover the stories behind its ancient streets, traditional markets and impressive monuments. Admire the Koutoubia Mosque from its surrounding gardens, visit the beautiful Bahia Palace, explore the historic Mellah and wander through colourful souks filled with spices, lanterns, handmade carpets and traditional Moroccan crafts. Continue towards Ben Youssef Madrasa to admire its extraordinary architecture and decorative details. Along the way, discover Moroccan traditions, local craftsmanship, food culture and the everyday life of the Medina. This experience is ideal for travellers who want to understand Marrakech beyond its famous photographs and connect with the authentic spirit of Morocco.',
+
+    fr: 'Découvrez l’histoire fascinante, l’architecture et les traditions quotidiennes de Marrakech lors d’une immersion culturelle au cœur de la ville rouge. Accompagné d’un guide local expérimenté, explorez la médina historique, classée au patrimoine mondial de l’UNESCO, et découvrez les histoires de ses ruelles anciennes, de ses marchés traditionnels et de ses monuments remarquables. Admirez la mosquée Koutoubia depuis ses jardins, visitez le magnifique palais de la Bahia, découvrez le Mellah historique et parcourez les souks colorés remplis d’épices, de lanternes, de tapis faits main et d’artisanat marocain. Continuez vers la médersa Ben Youssef pour admirer son architecture exceptionnelle. Découvrez les traditions marocaines, l’artisanat local et la vie quotidienne de la médina.',
+
+    es: 'Descubre la fascinante historia, arquitectura y tradiciones de Marrakech en una experiencia cultural por el corazón de la Ciudad Roja. Acompañado por un guía local, explora la medina histórica, declarada Patrimonio Mundial por la UNESCO, y conoce las historias de sus antiguas callejuelas, mercados tradicionales y monumentos emblemáticos. Admira la mezquita Koutoubia desde sus jardines, visita el magnífico Palacio de la Bahía, descubre el histórico barrio del Mellah y pasea por los coloridos zocos llenos de especias, lámparas, alfombras artesanales y productos tradicionales marroquíes. Continúa hacia la Madrasa Ben Youssef para admirar su extraordinaria arquitectura. Durante el recorrido descubrirás las tradiciones marroquíes, la artesanía local, la gastronomía y la vida cotidiana de la medina.',
+  },
+
+  category: 'cultural',
+  duration: '7-8 hours',
+
+  price: 0, // Set actual Standard price
+
+  difficulty: 'Easy',
+  groupSize: '2-12 guests',
+
+  image: '/images/marrakesh-tour/marrakesh1.jpg',
+
+  gallery: [
+   
+    '/images/marrakesh-tour/marrakesh1.jpg',
+    '/images/marrakesh-tour/palace-bahia.jpg',
+    
+    
+  ],
+
+  highlights: {
+    en: [
+      'Discover the UNESCO-listed historic Medina',
+      'Explore the famous Jemaa el-Fna Square',
+      'Admire the Koutoubia Mosque and gardens',
+      'Visit the beautiful Bahia Palace',
+      'Discover the historic Mellah and spice market',
+      'Explore traditional Moroccan souks',
+      'Visit the magnificent Ben Youssef Madrasa',
+      'Discover Moroccan food, crafts and traditions',
+      'Experience Marrakech with a knowledgeable local guide',
+    ],
+    fr: [
+      'Découvrez la médina historique classée à l’UNESCO',
+      'Explorez la célèbre place Jemaa el-Fna',
+      'Admirez la mosquée Koutoubia et ses jardins',
+      'Visitez le magnifique palais de la Bahia',
+      'Découvrez le Mellah historique et le marché aux épices',
+      'Parcourez les souks traditionnels marocains',
+      'Visitez la magnifique médersa Ben Youssef',
+      'Découvrez la gastronomie, l’artisanat et les traditions marocaines',
+      'Explorez Marrakech avec un guide local expérimenté',
+    ],
+    es: [
+      'Descubre la medina histórica declarada Patrimonio de la UNESCO',
+      'Explora la famosa plaza Jemaa el-Fna',
+      'Admira la mezquita Koutoubia y sus jardines',
+      'Visita el magnífico Palacio de la Bahía',
+      'Descubre el histórico barrio del Mellah y el mercado de especias',
+      'Recorre los zocos tradicionales marroquíes',
+      'Visita la impresionante Madrasa Ben Youssef',
+      'Descubre la gastronomía, artesanía y tradiciones marroquíes',
+      'Conoce Marrakech acompañado por un guía local experimentado',
+    ],
+  },
+
+  itinerary: [
+    {
+      time: '09:00',
+      title: {
+        en: 'Meet Your Local Guide',
+        fr: 'Rencontre avec votre guide local',
+        es: 'Encuentro con tu guía local',
+      },
+      desc: {
+        en: 'Meet at an agreed meeting point in Marrakech and begin your cultural discovery of the Red City.',
+        fr: 'Retrouvez votre guide au point de rencontre convenu à Marrakech et commencez votre découverte culturelle de la ville rouge.',
+        es: 'Encuéntrate con tu guía en el punto acordado de Marrakech y comienza a descubrir la cultura de la Ciudad Roja.',
+      },
+    },
+    {
+      time: '09:30',
+      title: {
+        en: 'Jemaa el-Fna & Koutoubia',
+        fr: 'Jemaa el-Fna et Koutoubia',
+        es: 'Jemaa el-Fna y Koutoubia',
+      },
+      desc: {
+        en: 'Discover the famous square and admire the iconic Koutoubia Mosque from its gardens while learning about Marrakech’s history.',
+        fr: 'Découvrez la célèbre place et admirez la mosquée Koutoubia depuis ses jardins tout en découvrant l’histoire de Marrakech.',
+        es: 'Descubre la famosa plaza y admira la mezquita Koutoubia desde sus jardines mientras conoces la historia de Marrakech.',
+      },
+    },
+    {
+      time: '10:30',
+      title: {
+        en: 'Bahia Palace',
+        fr: 'Palais de la Bahia',
+        es: 'Palacio de la Bahía',
+      },
+      desc: {
+        en: 'Explore the palace’s beautiful courtyards, traditional decoration and Moroccan architectural details.',
+        fr: 'Explorez les magnifiques cours du palais, ses décorations traditionnelles et son architecture marocaine.',
+        es: 'Explora los hermosos patios del palacio, su decoración tradicional y los detalles de la arquitectura marroquí.',
+      },
+    },
+    {
+      time: '11:45',
+      title: {
+        en: 'Mellah & Traditional Markets',
+        fr: 'Mellah et marchés traditionnels',
+        es: 'Mellah y mercados tradicionales',
+      },
+      desc: {
+        en: 'Walk through the historic Mellah and discover the spice market, local shops and traditional neighbourhoods.',
+        fr: 'Parcourez le Mellah historique et découvrez le marché aux épices, les commerces locaux et les quartiers traditionnels.',
+        es: 'Recorre el histórico Mellah y descubre el mercado de especias, los comercios locales y los barrios tradicionales.',
+      },
+    },
+    {
+      time: '13:00',
+      title: {
+        en: 'Traditional Moroccan Lunch',
+        fr: 'Déjeuner marocain traditionnel',
+        es: 'Almuerzo tradicional marroquí',
+      },
+      desc: {
+        en: 'Enjoy a traditional Moroccan meal at a local restaurant and discover the flavours of the city.',
+        fr: 'Savourez un repas marocain traditionnel dans un restaurant local et découvrez les saveurs de la ville.',
+        es: 'Disfruta de una comida tradicional marroquí en un restaurante local y descubre los sabores de la ciudad.',
+      },
+    },
+    {
+      time: '14:15',
+      title: {
+        en: 'Explore the Traditional Souks',
+        fr: 'Découverte des souks traditionnels',
+        es: 'Descubre los zocos tradicionales',
+      },
+      desc: {
+        en: 'Explore colourful markets, meet local artisans and discover traditional Moroccan carpets, leatherwork, lanterns and spices.',
+        fr: 'Explorez les marchés colorés, rencontrez les artisans locaux et découvrez les tapis marocains, le cuir, les lanternes et les épices.',
+        es: 'Explora mercados llenos de color, conoce a los artesanos locales y descubre alfombras marroquíes, cuero, lámparas y especias.',
+      },
+    },
+    {
+      time: '15:30',
+      title: {
+        en: 'Ben Youssef Madrasa',
+        fr: 'Médersa Ben Youssef',
+        es: 'Madrasa Ben Youssef',
+      },
+      desc: {
+        en: 'Discover one of Marrakech’s most remarkable historic buildings and admire its intricate Moroccan craftsmanship.',
+        fr: 'Découvrez l’un des monuments historiques les plus remarquables de Marrakech et admirez son artisanat marocain raffiné.',
+        es: 'Descubre uno de los edificios históricos más destacados de Marrakech y admira su extraordinaria artesanía marroquí.',
+      },
+    },
+    {
+      time: '16:30',
+      title: {
+        en: 'Moroccan Tea & Local Experience',
+        fr: 'Thé marocain et expérience locale',
+        es: 'Té marroquí y experiencia local',
+      },
+      desc: {
+        en: 'Take a relaxing break with traditional Moroccan mint tea and enjoy the atmosphere of the old Medina.',
+        fr: 'Profitez d’une pause autour d’un thé à la menthe marocain dans l’atmosphère de la vieille médina.',
+        es: 'Disfruta de una pausa con té de menta marroquí en el ambiente de la antigua medina.',
+      },
+    },
+    {
+      time: '17:00',
+      title: {
+        en: 'End of the Experience',
+        fr: 'Fin de l’expérience',
+        es: 'Fin de la experiencia',
+      },
+      desc: {
+        en: 'Finish your cultural journey in the heart of Marrakech, with time to continue exploring independently.',
+        fr: 'Terminez votre découverte culturelle au cœur de Marrakech et profitez de temps libre pour continuer à explorer.',
+        es: 'Termina tu recorrido cultural en el corazón de Marrakech y disfruta de tiempo libre para seguir explorando.',
+      },
+    },
+  ],
+
+  included: {
+    en: [
+      'Professional local guide',
+      'Guided walking tour of the Medina',
+      'Cultural and historical explanations',
+      'Traditional Moroccan mint tea',
+    ],
+    fr: [
+      'Guide local professionnel',
+      'Visite guidée à pied de la médina',
+      'Explications culturelles et historiques',
+      'Thé à la menthe marocain traditionnel',
+    ],
+    es: [
+      'Guía local profesional',
+      'Visita guiada a pie por la medina',
+      'Explicaciones culturales e históricas',
+      'Té de menta marroquí tradicional',
+    ],
+  },
+
+  notIncluded: {
+    en: [
+      'Entrance tickets to monuments unless specified',
+      'Lunch and additional drinks',
+      'Hotel transfers unless arranged',
+      'Personal purchases and shopping',
+      'Tips and gratuities',
+    ],
+    fr: [
+      'Billets d’entrée aux monuments sauf indication contraire',
+      'Déjeuner et boissons supplémentaires',
+      'Transferts depuis l’hôtel sauf arrangement préalable',
+      'Achats et dépenses personnelles',
+      'Pourboires',
+    ],
+    es: [
+      'Entradas a los monumentos, salvo que se indique lo contrario',
+      'Almuerzo y bebidas adicionales',
+      'Traslados desde el hotel, salvo acuerdo previo',
+      'Compras y gastos personales',
+      'Propinas',
+    ],
+  },
+
+  
+
+  rating: 0,
+  reviewsCount: 0,
+  featured: true,
+},
 
 //essouira tour
+
+
+{
+  id: 'essaouira-day-trip',
+  slug: 'essaouira-full-day-coastal-trip-from-marrakech',
+
+  title: {
+    en: 'Essaouira Day Trip: Atlantic Coast, Medina & Culture',
+    fr: 'Essaouira : Excursion sur la côte atlantique, médina et culture',
+    es: 'Essaouira: Excursión por la Costa Atlántica, Medina y Cultura',
+  },
+
+  shortDesc: {
+    en: 'Escape to the Atlantic coast and discover Essaouira’s historic Medina, fishing port, ocean ramparts, traditional souks and beautiful beach.',
+    fr: 'Évadez-vous sur la côte atlantique et découvrez la médina historique d’Essaouira, son port de pêche, ses remparts, ses souks traditionnels et sa magnifique plage.',
+    es: 'Escápate a la costa atlántica y descubre la medina histórica de Essaouira, su puerto pesquero, sus murallas, sus zocos tradicionales y su hermosa playa.',
+  },
+
+  longDesc: {
+    en: 'Discover the coastal charm of Essaouira on a full-day excursion from Marrakech. Known as the Atlantic Pearl of Morocco, this beautiful seaside town offers a completely different atmosphere from the busy streets of Marrakech. Travel across the Moroccan countryside towards the Atlantic coast and explore the UNESCO-listed historic Medina, famous for its whitewashed buildings, blue doors, traditional markets and artistic atmosphere. Visit the picturesque fishing port, where traditional blue boats fill the harbour and fishermen bring in their daily catch. Walk along the impressive Skala ramparts, admire the historic cannons and enjoy panoramic views over the Atlantic Ocean. Explore the local souks, discover handmade crafts and thuya wood workshops, and enjoy a traditional seafood lunch or Moroccan meal at a local restaurant. Finish your day with a relaxing walk along Essaouira’s beautiful beach before returning to Marrakech. An ideal experience for travellers seeking history, culture, ocean scenery and authentic Moroccan coastal life.',
+
+    fr: 'Découvrez le charme de la côte atlantique lors d’une excursion d’une journée à Essaouira depuis Marrakech. Surnommée la perle de l’Atlantique, cette magnifique ville côtière offre une atmosphère très différente de l’agitation de Marrakech. Traversez les paysages de la campagne marocaine en direction de l’océan et explorez la médina historique classée au patrimoine mondial de l’UNESCO, célèbre pour ses maisons blanches, ses portes bleues, ses marchés traditionnels et son ambiance artistique. Visitez le pittoresque port de pêche, où les bateaux bleus traditionnels remplissent le port. Promenez-vous sur les remparts de la Skala, admirez les anciens canons et profitez de vues panoramiques sur l’Atlantique. Explorez les souks, découvrez l’artisanat local et les ateliers de bois de thuya, puis savourez un déjeuner marocain ou des fruits de mer dans un restaurant local. Terminez la journée par une promenade sur la magnifique plage avant de retourner à Marrakech.',
+
+    es: 'Descubre el encanto de la costa atlántica con una excursión de día completo a Essaouira desde Marrakech. Conocida como la Perla del Atlántico, esta hermosa ciudad costera ofrece un ambiente completamente diferente al de las animadas calles de Marrakech. Viaja a través de los paisajes rurales de Marruecos hasta llegar al océano y explora la medina histórica, declarada Patrimonio Mundial por la UNESCO, famosa por sus edificios blancos, puertas azules, mercados tradicionales y ambiente artístico. Visita el pintoresco puerto pesquero, donde los barcos azules tradicionales llenan el puerto y los pescadores descargan sus capturas. Pasea por las impresionantes murallas de la Skala, contempla los antiguos cañones y disfruta de vistas panorámicas del Atlántico. Explora los zocos, descubre la artesanía local y los talleres de madera de tuya, y disfruta de un almuerzo tradicional marroquí o pescado fresco en un restaurante local. Termina el día con un paseo por la hermosa playa antes de regresar a Marrakech.',
+  },
+
+  category: 'full-day',
+  duration: '11-12 hours',
+
+  price: 0, // Set your actual Standard price
+
+  difficulty: 'Easy',
+  groupSize: '2-15 guests',
+
+  image: '/images/essouira-full-day-tour/essouira-tour.jpg',
+
+  gallery: [
+    '/images/essouira-full-day-tour/essouira-tour.jpg',
+    '/images/essouira-full-day-tour/essouira-tour-fishing-port.jpg',
+    '/images/essouira-full-day-tour/essouira-tour-old-medina.jpg',
+    '/images/essouira-full-day-tour/essouira-tour.jpg',
+    '/images/essaouira-medina.jpg',
+    '/images/essaouira-port.jpg',
+    '/images/essaouira-ramparts.jpg',
+    '/images/essaouira-beach.jpg',
+  ],
+
+  highlights: {
+    en: [
+      'Discover Essaouira, Morocco’s Atlantic coastal gem',
+      'Explore the UNESCO-listed historic Medina',
+      'Visit the traditional fishing port and blue boats',
+      'Walk along the historic Skala ocean ramparts',
+      'Discover colourful souks and local artisan workshops',
+      'See traditional thuya wood craftsmanship',
+      'Enjoy fresh seafood or traditional Moroccan cuisine',
+      'Relax on the beautiful Atlantic beach',
+      'Experience the authentic atmosphere of coastal Morocco',
+    ],
+    fr: [
+      'Découvrez Essaouira, la perle de la côte atlantique marocaine',
+      'Explorez la médina historique classée à l’UNESCO',
+      'Visitez le port de pêche et ses bateaux bleus',
+      'Promenez-vous sur les remparts historiques de la Skala',
+      'Découvrez les souks et les ateliers d’artisans locaux',
+      'Découvrez l’artisanat traditionnel du bois de thuya',
+      'Savourez des fruits de mer ou une cuisine marocaine traditionnelle',
+      'Profitez de la magnifique plage atlantique',
+      'Découvrez l’atmosphère authentique de la côte marocaine',
+    ],
+    es: [
+      'Descubre Essaouira, la joya de la costa atlántica marroquí',
+      'Explora la medina histórica declarada Patrimonio de la UNESCO',
+      'Visita el puerto pesquero y sus barcos azules',
+      'Pasea por las históricas murallas de la Skala',
+      'Descubre los zocos y talleres de artesanos locales',
+      'Conoce la artesanía tradicional de madera de tuya',
+      'Disfruta de pescado fresco o gastronomía marroquí',
+      'Relájate en la hermosa playa atlántica',
+      'Vive el auténtico ambiente de la costa marroquí',
+    ],
+  },
+
+  itinerary: [
+    {
+      time: '07:30',
+      title: {
+        en: 'Departure from Marrakech',
+        fr: 'Départ de Marrakech',
+        es: 'Salida desde Marrakech',
+      },
+      desc: {
+        en: 'Meet your driver and begin the scenic journey across the Moroccan countryside towards the Atlantic coast.',
+        fr: 'Retrouvez votre chauffeur et commencez le trajet panoramique à travers la campagne marocaine vers la côte atlantique.',
+        es: 'Encuentra a tu conductor y comienza el viaje panorámico a través del campo marroquí hacia la costa atlántica.',
+      },
+    },
+    {
+      time: '10:30',
+      title: {
+        en: 'Arrival in Essaouira',
+        fr: 'Arrivée à Essaouira',
+        es: 'Llegada a Essaouira',
+      },
+      desc: {
+        en: 'Arrive in this charming coastal town and enjoy your first views of the Atlantic Ocean.',
+        fr: 'Arrivez dans cette charmante ville côtière et profitez des premières vues sur l’océan Atlantique.',
+        es: 'Llega a esta encantadora ciudad costera y disfruta de las primeras vistas del océano Atlántico.',
+      },
+    },
+    {
+      time: '10:45',
+      title: {
+        en: 'Traditional Fishing Port',
+        fr: 'Port de pêche traditionnel',
+        es: 'Puerto pesquero tradicional',
+      },
+      desc: {
+        en: 'Explore the colourful fishing harbour, see traditional blue boats and discover the daily life of local fishermen.',
+        fr: 'Explorez le port de pêche coloré, admirez les bateaux bleus traditionnels et découvrez le quotidien des pêcheurs locaux.',
+        es: 'Explora el colorido puerto pesquero, contempla los barcos azules tradicionales y descubre la vida diaria de los pescadores locales.',
+      },
+    },
+    {
+      time: '11:30',
+      title: {
+        en: 'Historic Medina & Souks',
+        fr: 'Médina historique et souks',
+        es: 'Medina histórica y zocos',
+      },
+      desc: {
+        en: 'Walk through the historic Medina, explore traditional souks, discover local crafts and visit the famous thuya wood workshops.',
+        fr: 'Parcourez la médina historique, explorez les souks traditionnels et découvrez l’artisanat local ainsi que les ateliers de bois de thuya.',
+        es: 'Recorre la medina histórica, explora los zocos tradicionales y descubre la artesanía local y los talleres de madera de tuya.',
+      },
+    },
+    {
+      time: '13:00',
+      title: {
+        en: 'Traditional Moroccan Lunch',
+        fr: 'Déjeuner marocain traditionnel',
+        es: 'Almuerzo tradicional marroquí',
+      },
+      desc: {
+        en: 'Enjoy a relaxing lunch at a local restaurant. Fresh seafood and traditional Moroccan dishes are popular choices.',
+        fr: 'Profitez d’un déjeuner dans un restaurant local. Les fruits de mer frais et les plats marocains traditionnels sont très appréciés.',
+        es: 'Disfruta de un almuerzo en un restaurante local. El pescado fresco y los platos tradicionales marroquíes son opciones populares.',
+      },
+    },
+    {
+      time: '14:15',
+      title: {
+        en: 'Skala Ocean Ramparts',
+        fr: 'Remparts de la Skala',
+        es: 'Murallas de la Skala',
+      },
+      desc: {
+        en: 'Walk along the historic sea walls, discover the old cannons and enjoy spectacular Atlantic Ocean views.',
+        fr: 'Promenez-vous sur les remparts historiques, découvrez les anciens canons et profitez de magnifiques vues sur l’Atlantique.',
+        es: 'Pasea por las murallas históricas, descubre los antiguos cañones y disfruta de espectaculares vistas del Atlántico.',
+      },
+    },
+    {
+      time: '15:15',
+      title: {
+        en: 'Atlantic Beach & Free Time',
+        fr: 'Plage atlantique et temps libre',
+        es: 'Playa atlántica y tiempo libre',
+      },
+      desc: {
+        en: 'Enjoy free time to relax by the ocean, take photographs, explore the beach or enjoy a coffee.',
+        fr: 'Profitez de votre temps libre pour vous détendre au bord de l’océan, prendre des photos ou savourer un café.',
+        es: 'Disfruta de tiempo libre para relajarte junto al océano, hacer fotografías, explorar la playa o tomar un café.',
+      },
+    },
+    {
+      time: '16:30',
+      title: {
+        en: 'Return to Marrakech',
+        fr: 'Retour à Marrakech',
+        es: 'Regreso a Marrakech',
+      },
+      desc: {
+        en: 'Meet your driver and enjoy the return journey through the Moroccan countryside.',
+        fr: 'Retrouvez votre chauffeur et profitez du trajet de retour à travers la campagne marocaine.',
+        es: 'Encuentra a tu conductor y disfruta del viaje de regreso a través del campo marroquí.',
+      },
+    },
+    {
+      time: '19:30',
+      title: {
+        en: 'Arrival in Marrakech',
+        fr: 'Arrivée à Marrakech',
+        es: 'Llegada a Marrakech',
+      },
+      desc: {
+        en: 'Arrive back in Marrakech after a memorable day discovering the Atlantic coast.',
+        fr: 'Retour à Marrakech après une journée inoubliable à la découverte de la côte atlantique.',
+        es: 'Regreso a Marrakech después de un día inolvidable descubriendo la costa atlántica.',
+      },
+    },
+  ],
+
+  included: {
+    en: [
+      'Round-trip transport from Marrakech according to selected package',
+      'Professional driver',
+      'Free time to explore Essaouira',
+    ],
+    fr: [
+      'Transport aller-retour depuis Marrakech selon la formule choisie',
+      'Chauffeur professionnel',
+      'Temps libre pour découvrir Essaouira',
+    ],
+    es: [
+      'Transporte de ida y vuelta desde Marrakech según el paquete elegido',
+      'Conductor profesional',
+      'Tiempo libre para descubrir Essaouira',
+    ],
+  },
+
+  notIncluded: {
+    en: [
+      'Lunch and drinks',
+      'Monument entrance tickets',
+      'Optional local guide',
+      'Personal expenses and shopping',
+      'Tips and gratuities',
+    ],
+    fr: [
+      'Déjeuner et boissons',
+      'Billets d’entrée aux monuments',
+      'Guide local en option',
+      'Dépenses personnelles et achats',
+      'Pourboires',
+    ],
+    es: [
+      'Almuerzo y bebidas',
+      'Entradas a monumentos',
+      'Guía local opcional',
+      'Gastos personales y compras',
+      'Propinas',
+    ],
+  },
+
+  
+
+  rating: 0,
+  reviewsCount: 0,
+  featured: true,
+},
 
 
 
