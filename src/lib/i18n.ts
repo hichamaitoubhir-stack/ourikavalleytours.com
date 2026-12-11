@@ -129,7 +129,7 @@ export const dict: Record<Lang, any> = {
   blog: 'Travel Journal',
   gallery: 'Gallery',
 
-  destination: 'Sahara Desert & Atlas Mountains',
+  destination: 'Sahara Desert, Ourika valley & Atlas Mountains',
   location: 'From Marrakech',
   phone: '+212 6 06 12 50 22',
   email: 'hola@atlas-desierto.com',
@@ -336,7 +336,7 @@ formehead:{
   blog: 'Carnet de voyage',
   gallery: 'Galerie',
 
-  destination: 'Désert du Sahara & Montagnes de l’Atlas',
+  destination: 'Désert du Sahara, Ourika Valley  & Montagnes de l’Atlas',
   location: 'Au départ de Marrakech',
   phone: '+212 6 06 12 50 22',
   email: 'hola@atlas-desierto.com',

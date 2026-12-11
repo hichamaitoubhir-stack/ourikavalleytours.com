@@ -73,9 +73,9 @@ function Header() {
   const links = [
     { to: '/', label: t.nav.home, icon: Home },
     { to: '/experiences', label: t.nav.experiences, icon: Compass },
-    { to: '/half-day-tours', label: t.nav.half, icon: Sun },
+    // { to: '/half-day-tours', label: t.nav.half, icon: Sun },
     { to: '/full-day-tours', label: t.nav.full, icon: CalendarDays },
-    
+    { to: '/desert-tours', label: 'Desert', icon: Mountain },
     { to: '/blog', label: t.nav.blog, icon: BookOpen },
     { to: '/contact', label: t.nav.contact, icon: Mail },
   ];
@@ -399,7 +399,7 @@ function HomePage() {
       {/* HERO */}
       <section className="relative max-w-[1280px] mx-auto px-6 lg:px-8 pt-2">
         <div className="relative rounded-[28px] md:rounded-[32px] overflow-hidden bg-[#1A3A2F] min-h-[720px] md:min-h-[88vh] flex items-end">
-          <img src="/images/cookingClass.png" alt="Atlas Mountains Ourika Valley" fetchPriority="high" decoding="async" className="absolute inset-0 
+          <img src="/images/ourika valley tours and excursions/cooking_class_experience_berber_house.webp" alt="Atlas Mountains Ourika Valley" fetchPriority="high" decoding="async" className="absolute inset-0 
           w-full h-full object-cover opacity-[0.72]" loading="eager"/>
 
           <div className="absolute inset-0 bg-gradient-to-t from-[oklch(75% 0.183 55.934)] via-[oklch(93.8% 0.127 124.321)]/30 to-transparent" />
@@ -479,6 +479,7 @@ function HomePage() {
           <Link to="/experiences" className="h-12 px-7 rounded-full bg-[#1A3A2F] text-white font-[650] text-[14px] inline-flex items-center gap-2">{t.common.viewAll}<ArrowUpRight className="w-4 h-4"/></Link>
           <Link to="/half-day-tours" className="h-12 px-7 rounded-full bg-white border border-black/10 font-[600] text-[14px] inline-flex items-center gap-2"><Clock className="w-4 h-4"/> {t.fullHalf.button1}</Link>
           <Link to="/full-day-tours" className="h-12 px-7 rounded-full bg-[#F5EBDC] border border-black/5 font-[600] text-[14px] inline-flex items-center gap-2"><Mountain className="w-4 h-4"/> {t.fullHalf.button2}</Link>
+          
         </div>
       </section>
 
@@ -486,7 +487,7 @@ function HomePage() {
       <section className="bg-white border-y border-black/5">
         <div className="max-w-[1280px] mx-auto px-6 lg:px-8 py-20 grid lg:grid-cols-2 gap-12 items-center">
           <div className="relative">
-            <img src="/images/asguine_pueblo_atlas_mountains.png" alt="Berber village" className="rounded-[28px] aspect-[4/3] object-cover w-full" loading="lazy"/>
+            <img src="/images/ourika valley tours and excursions/atlas-mountains-berber-village-landscape.png" alt="Berber village" className="rounded-[28px] aspect-[4/3] object-cover w-full" loading="lazy"/>
             <div className="absolute -bottom-6 -right-6 bg-[#FFFBF2] rounded-[20px] p-4 border border-black/5 shadow-[0_20px_50px_rgba(0,0,0,0.12)] max-w-[240px]">
               <div className="flex items-center gap-2 text-[11px] font-[800] uppercase tracking-wide text-[#D9773A]"><Heart className="w-4 h-4"/> Community Impact</div>
               <div className="grid grid-cols-3 gap-2 mt-3 text-center">
@@ -534,40 +535,48 @@ function HomePage() {
       <section className="max-w-[1280px] mx-auto px-6 lg:px-8 py-16 grid lg:grid-cols-2 gap-5">
 
   {/* HALF-DAY TOURS */}
-  <Link to="/half-day-tours" className="group relative rounded-[28px] overflow-hidden min-h-[360px] flex items-end p-8 bg-[#1A3A2F]">
-    <img
-      src="/images/farm.jpg"
-      alt="Half-day tour"
-      className="absolute inset-0 w-full h-full object-cover opacity-60 group-hover:scale-[1.03] transition duration-[1000ms]"
-      loading="lazy"
-    />
-    <div className="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent"/>
+{/* FEATURED EXPERIENCE */}
+<Link
+  to="/experiences/setti-fatma-waterfalls-excursion"
+  className="group relative rounded-[28px] overflow-hidden min-h-[360px] flex items-end p-8 bg-[#1A3A2F]"
+>
+  <img
+    src="/images/Setti Fadma -ourika valley - Seven waterfalls/ourika-valley-waterfalls-mountains-hiking-berber-village.jpeg"
+    alt="Ourika Valley and Seven Waterfalls guided tour"
+    className="absolute inset-0 w-full h-full object-cover opacity-60 group-hover:scale-[1.03] transition duration-[1000ms]"
+    loading="lazy"
+  />
 
-    <div className="relative text-white">
-      <div className="inline-flex px-3 py-1 rounded-full bg-white text-[#1A3A2F] text-[11px] font-[800] uppercase">
-        {t.section3.halfDay.badge}
-      </div>
+  <div className="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent"/>
 
-      <h3 className="font-display text-[32px] font-[600] leading-[0.95] mt-3">
-        {t.section3.halfDay.title}<br/>
-        {t.section3.halfDay.subtitle}
-      </h3>
+  <div className="relative text-white">
+    <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white/15 backdrop-blur-md border border-white/40 shadow-lg text-white text-[11px] font-[800] uppercase tracking-[1.5px]">
+  <span className="w-2 h-2 rounded-full bg-[#F4B183]" />
+  MOST booked experience
+</div>
 
-      <p className="text-white/70 text-[13px] mt-2 max-w-[32ch]">
-        {t.section3.halfDay.description}
-      </p>
+    <h3 className="font-display text-[32px] font-[600] leading-[0.95] mt-3">
+      Ourika Valley
+      <br />
+      Seven Waterfalls
+    </h3>
 
-      <div className="mt-4 h-10 px-5 rounded-full bg-white text-[#1A3A2F] inline-flex items-center gap-2 text-[13px] font-[700]">
-        {t.section3.halfDay.button}
-        <ArrowUpRight className="w-4 h-4"/>
-      </div>
+    <p className="text-white/80 text-[13px] mt-2 max-w-[32ch]">
+      Discover the Atlas Mountains, traditional Berber villages
+      and spectacular waterfalls with a local guide.
+    </p>
+
+    <div className="mt-4 h-10 px-5 rounded-full bg-white text-[#1A3A2F] inline-flex items-center gap-2 text-[13px] font-[700]">
+      BOOK THIS EXPERIENCE
+      <ArrowUpRight className="w-4 h-4"/>
     </div>
-  </Link>
+  </div>
+</Link>
 
   {/* FULL-DAY TOURS */}
   <Link to="/full-day-tours" className="group relative rounded-[28px] overflow-hidden min-h-[360px] flex items-end p-8 bg-[#D9773A]">
     <img
-      src="/images/hiking.jpg"
+      src="/images/ourika valley tours and excursions/essaouira-atlantic-ocean-beach-view.jpg"
       alt="Full-day tour"
       className="absolute inset-0 w-full h-full object-cover opacity-70 group-hover:scale-[1.03] transition duration-[1000ms]"
       loading="lazy"
@@ -659,7 +668,7 @@ function ExperiencesPage() {
   const l = lang as 'en' | 'fr' | 'es';
 
   const [filter, setFilter] = useState<
-    'all' | 'half-day' | 'full-day' | 'cultural' 
+    'all' | 'half-day' | 'full-day' | 'cultural' |'Sahara-Desert'
   >('all');
 
   const filtered = useMemo(
@@ -693,6 +702,7 @@ function ExperiencesPage() {
           {(
             [
               'all',
+              'Sahara-Desert',
               'half-day',
               'full-day',
               'cultural',
@@ -758,7 +768,7 @@ function HalfDayPage() {
     <main className="max-w-[1280px] mx-auto px-6 lg:px-8 py-10">
       <div className="rounded-[28px] overflow-hidden bg-[#1A3A2F] relative min-h-[320px] flex items-end p-10">
         <img
-          src="/images/hafldayimage.jpg"
+          src="/images/ourika valley tours and excursions/setti-fatma-mountain-hiking-trail.jpg"
           alt="medio día"
           className="absolute inset-0 w-full h-full object-cover opacity-50"
           loading="lazy"
@@ -802,7 +812,7 @@ function FullDayPage() {
     <main className="max-w-[1280px] mx-auto px-6 lg:px-8 py-10">
       <div className="rounded-[28px] overflow-hidden bg-[#1A3A2F] relative min-h-[320px] flex items-end p-10">
         <img
-          src="/images/imlilhiking.jpg"
+          src="/images/ourika valley tours and excursions/atlas-mountains-berber-village-landscape.png"
           alt="día completo"
           className="absolute inset-0 w-full h-full object-cover opacity-60"
           loading="lazy"
@@ -847,7 +857,7 @@ function SaharaDesertPage() {
     <main className="max-w-[1280px] mx-auto px-6 lg:px-8 py-10">
       <div className="rounded-[28px] overflow-hidden bg-[#D9773A] relative min-h-[320px] flex items-end p-10">
         <img
-          src="/images/sahara/fulldaytours.jpg"
+          src="/images/Merzouga Sahara Desert Tour/merzouga-sahara-sunset-over-sand-dunes.avif"
           alt="desierto del Sáhara"
           className="absolute inset-0 w-full h-full object-cover opacity-60"
           loading="lazy"
@@ -976,11 +986,19 @@ export default function App() {
                           <Route path="/experiences" element={<ExperiencesPage />} />
                           <Route path="/experiences/:slug" element={<ExperienceDetailPage />} />
                           <Route path="/half-day-tours" element={<HalfDayPage />} />
+                          
                           <Route path="/full-day-tours" element={<FullDayPage />} />
+                          <Route path="/desert-tours" element={<SaharaDesertPage />} />
                           <Route path="/sahara-desert" element={<SaharaDesertPage />} />
+
                            <Route path="/contact" element={<ContactPage />} />
                            <Route path="/blog" element={<Blog />} />
                             <Route path="/blog/:slug" element={<Blog />} />
+                           
+
+                            <Route path="/privacy" element={<Privacy />} />
+                            <Route path="/terms" element={<Terms />} />
+                            <Route path="/imprint" element={<Imprint />} />
                         </Routes>
 
                         <Footer />

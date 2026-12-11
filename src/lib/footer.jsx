@@ -12,8 +12,11 @@ import { useContext } from "react";
 import { LangContext } from "../lib/i18n";
 import Logo from "./Logo";
 
+
+
 export default function Footer() {
-  const { t } = useContext(LangContext);
+  const { lang, t } = useContext(LangContext);
+
   return (
     <footer className="bg-[#1A3A2F] text-[#F5EBDC]">
       <div className="max-w-[1280px] mx-auto px-6 lg:px-8 pt-16 pb-8">
@@ -92,12 +95,12 @@ export default function Footer() {
                 </a>
               </div>
 
-              <div className="flex gap-2">
+              {/* <div className="flex gap-2">
                 <Mail className="w-4 h-4 mt-0.5 text-[#D9773A] shrink-0" />
                 <a href={`mailto:${t.footer.email}`} className="hover:text-white">
                   {t.footer.email}
                 </a>
-              </div>
+              </div> */}
             </div>
           </div>
 
@@ -127,24 +130,25 @@ export default function Footer() {
 
         </div>
 
-        {/* Legal */}
-        <div className="flex flex-wrap items-center justify-between gap-4 pt-6 text-[12px] text-white/40">
-          <span>{t.footer.legal}</span>
+{/* Legal */}
+<div className="flex flex-wrap items-center justify-between gap-4 pt-6 text-[12px] text-white/40">
+  <span>{t.footer.legal}</span>
 
-          <span className="flex gap-4">
-            <Link to="/privacy" className="hover:text-white/70">
-              {t.footer.privacy}
-            </Link>
+  <span className="flex gap-4">
+    <Link to="/privacy" className="hover:text-white/70 transition-colors">
+      {lang === "fr" ? "Confidentialité" : lang === "es" ? "Privacidad" : "Privacy Policy"}
+    </Link>
 
-            <Link to="/terms" className="hover:text-white/70">
-              terms
-            </Link>
+    <Link to="/terms" className="hover:text-white/70 transition-colors">
+      {lang === "fr" ? "Conditions générales" : lang === "es" ? "Términos y condiciones" : "Terms"}
+    </Link>
 
-            <Link to="/Imprint" className="hover:text-white/70">
-              imprint
-            </Link>
-          </span>
-        </div>
+    <Link to="/imprint" className="hover:text-white/70 transition-colors">
+      {lang === "fr" ? "Mentions légales" : lang === "es" ? "Aviso legal" : "Legal Notice"}
+    </Link>
+  </span>
+</div>
+
 
       </div>
     </footer>

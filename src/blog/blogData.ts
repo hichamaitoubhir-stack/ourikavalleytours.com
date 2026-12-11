@@ -25,7 +25,7 @@ export const blogArticles: BlogArticle[] = [
     excerpt:
       "Discover Ourika Valley near Marrakech: beautiful Atlas Mountain landscapes, traditional Amazigh villages, waterfalls, local food and authentic experiences.",
     image:
-      "/images/3valleys/3valleyourika.jpg",
+      "/images/Setti Fadma -ourika valley - Seven waterfalls/ourika-valley-waterfalls-atlas-mountains.jpg.jpg",
     date: "November 2026",
     readTime: "10 min read",
     introduction:
@@ -172,7 +172,7 @@ export const blogArticles: BlogArticle[] = [
         ]
       },
       {
-        heading: "Discover Ourika Valley with Atlas & Desert",
+        heading: "Discover Ourika Valley with Ourika Valley Tours",
         paragraphs: [
           "At Atlas & Desert, we believe the best way to discover Morocco is through its landscapes, traditions and local people. Ourika Valley is more than a beautiful destination. It is a place to slow down, explore nature, discover Amazigh culture and enjoy genuine moments with local families.",
           "Whether you want to hike in the Atlas Mountains, discover traditional villages, enjoy a Moroccan cooking class or simply relax beside the river, we can help you experience the valley in an authentic way.",
@@ -190,7 +190,7 @@ export const blogArticles: BlogArticle[] = [
   excerpt:
     "Explore Morocco's spectacular Atlas Mountains, discover traditional Amazigh villages, enjoy unforgettable hikes, visit mountain valleys and experience authentic local culture.",
   image:
-    "/images/fullday.jpg",
+    "/images/three valleys -Ourika- Imlil - Agafay desert/imlil-berber-village-mountain-view.jpg",
   date: "November 2026",
   readTime: "10 min read",
   introduction:
@@ -409,7 +409,7 @@ export const blogArticles: BlogArticle[] = [
   excerpt:
     "Discover Morocco's rich Amazigh heritage, traditional villages, handmade crafts, music, food and the warm hospitality of local mountain families.",
   image:
-    "/images/bread.jpg",
+    "/images/Traditional berber cooking class/authentic-berber-cooking-in-berber-house.jpg",
   date: "November 2026",
   readTime: "10 min read",
   introduction:
@@ -597,7 +597,7 @@ export const blogArticles: BlogArticle[] = [
   category: "Destinations",
   excerpt:
     "Discover Aït Ben Haddou, Morocco's famous UNESCO World Heritage ksar. Explore its ancient earthen architecture, fascinating history, panoramic views and unforgettable journey from Marrakech.",
-  image: "/images/ait-ben-haddou.jpg",
+  image: "/images/Merzouga Sahara Desert Tour/kasbah-ait-ben-hadou.avif",
   date: "November 2026",
   readTime: "10 min read",
   introduction:

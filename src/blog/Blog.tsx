@@ -14,8 +14,8 @@ export default function Blog() {
 
   useEffect(() => {
     document.title = article
-      ? `${article.title} | Atlas & Desert`
-      : "Travel Blog | Atlas & Desert";
+      ? `${article.title} | Ourika Valley Tours `
+      : "Travel Blog | Ourika Valley Tours";
 
     let meta = document.querySelector(
       'meta[name="description"]'
@@ -29,7 +29,7 @@ export default function Blog() {
 
     meta.content = article
       ? article.excerpt
-      : "Discover Morocco through travel guides, Atlas Mountain destinations and authentic local culture with Atlas & Desert.";
+      : "Discover Morocco through travel guides, Atlas Mountain destinations and authentic local culture with Ourika Valley Tours.";
 
   }, [article]);
 
@@ -103,7 +103,7 @@ export default function Blog() {
 
         <div className="blog-bottom">
 
-          <h2>Discover Morocco with Atlas & Desert</h2>
+          <h2>Discover Morocco with Ourika Valley Tours</h2>
 
           <p>
             Explore authentic experiences in the Atlas Mountains.
@@ -142,7 +142,7 @@ export default function Blog() {
 </h1>
 
       <p>
-        Discover the beauty of Morocco through Atlas & desert . <br/>
+        Discover the beauty of Morocco through Ourika Valley Tours . <br/>
         From breathtaking mountain landscapes and hidden valleys to authentic cultural encounters, explore the country's most remarkable destinations through unforgettable local experiences.
       </p>
 

@@ -272,48 +272,7 @@ export default function BookingWidget({ exp }: BookingWidgetProps) {
           />
         </div>
 
-        {/* Extras */}
-        <div className="mt-5">
-          <p className="text-[11px] font-bold uppercase tracking-[0.1em] text-[#66594B] mb-3">
-            {copy.extras}
-          </p>
-
-          <label className="flex items-start gap-3 p-3 rounded-xl border border-[#E8DED0] cursor-pointer mb-2 hover:border-[#D9773A] transition">
-            <input
-              type="checkbox"
-              checked={food}
-              onChange={(e) => setFood(e.target.checked)}
-              className="mt-1 accent-[#D9773A]"
-            />
-
-            <span className="flex-1">
-              <span className="block text-[13px] font-bold text-[#1A3A2F]">
-                {copy.food}
-              </span>
-              <span className="block text-[11px] text-[#8A7D6B] mt-1">
-                {copy.foodDescription}
-              </span>
-            </span>
-          </label>
-
-          <label className="flex items-start gap-3 p-3 rounded-xl border border-[#E8DED0] cursor-pointer hover:border-[#D9773A] transition">
-            <input
-              type="checkbox"
-              checked={transport}
-              onChange={(e) => setTransport(e.target.checked)}
-              className="mt-1 accent-[#D9773A]"
-            />
-
-            <span className="flex-1">
-              <span className="block text-[13px] font-bold text-[#1A3A2F]">
-                {copy.transport}
-              </span>
-              <span className="block text-[11px] text-[#8A7D6B] mt-1">
-                {copy.transportDescription}
-              </span>
-            </span>
-          </label>
-        </div>
+       
 
         {/* Price summary */}
         <div className="mt-5 p-4 rounded-2xl bg-[#FFFBF2] border border-[#E8DED0]">
