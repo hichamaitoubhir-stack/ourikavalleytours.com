@@ -9,7 +9,7 @@ const translations = {
     sections: [
       [
         "1. Website Information",
-        "This website presents the experiences, excursions, and cultural activities offered under the name Atlas & Desert in Morocco."
+        "This website presents the experiences, excursions, and cultural activities offered under the name OURIKA VALLEY TOURS  in Morocco."
       ],
       [
         "2. Website Operator",
@@ -42,7 +42,7 @@ const translations = {
     sections: [
       [
         "1. Informations sur le site web",
-        "Ce site web présente les expériences, excursions et activités culturelles proposées sous le nom Atlas & Desert au Maroc."
+        "Ce site web présente les expériences, excursions et activités culturelles proposées sous le nom OURIKA VALLEY TOURS  au Maroc."
       ],
       [
         "2. Responsable du site",
@@ -75,7 +75,7 @@ const translations = {
     sections: [
       [
         "1. Información del sitio web",
-        "Este sitio web presenta las experiencias, excursiones y actividades culturales ofrecidas bajo el nombre Atlas & Desierto en Marruecos."
+        "Este sitio web presenta las experiencias, excursiones y actividades culturales ofrecidas bajo el nombre OURIKA VALLEY TOURS  en Marruecos."
       ],
       [
         "2. Responsable",

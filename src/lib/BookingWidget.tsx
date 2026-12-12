@@ -26,8 +26,6 @@ export default function BookingWidget({ exp }: BookingWidgetProps) {
   const [email, setEmail] = useState("");
   const [phone, setPhone] = useState("");
   const [msg, setMsg] = useState("");
-  const [food, setFood] = useState(false);
-  const [transport, setTransport] = useState(false);
 
   // Minimum booking date: today
   const today = new Date();
@@ -37,77 +35,47 @@ export default function BookingWidget({ exp }: BookingWidgetProps) {
     String(today.getDate()).padStart(2, "0"),
   ].join("-");
 
-  // Translations for additional fields
+  // Translations
   const copy = {
     en: {
       phone: "Phone / WhatsApp number",
-      extras: "Optional extras",
-      food: "Traditional food and local snacks",
-      foodDescription: "€15 per person",
-      transport: "Private transportation",
-      transportDescription: "€80 per booking",
-      total: "Estimated total",
+      total: "Private group price",
       send: "Send booking request on WhatsApp",
       note: "No online payment required. Your booking request will be sent directly to us on WhatsApp. We will contact you to confirm availability.",
-      base: "Experience",
-      foodPrice: "Food and snacks",
-      transportPrice: "Transportation",
-      additional: "Additional requests",
-      yes: "Yes",
-      no: "No",
+      base: "Experience price",
+      group: "Fixed price for your private group",
     },
     fr: {
       phone: "Téléphone / WhatsApp",
-      extras: "Options supplémentaires",
-      food: "Repas traditionnel et collations locales",
-      foodDescription: "15 € par personne",
-      transport: "Transport privé",
-      transportDescription: "80 € par réservation",
-      total: "Total estimé",
+      total: "Prix du groupe privé",
       send: "Envoyer la demande sur WhatsApp",
       note: "Aucun paiement en ligne nécessaire. Votre demande sera envoyée directement sur WhatsApp. Nous vous contacterons pour confirmer la disponibilité.",
-      base: "Expérience",
-      foodPrice: "Repas et collations",
-      transportPrice: "Transport",
-      additional: "Demandes supplémentaires",
-      yes: "Oui",
-      no: "Non",
+      base: "Prix de l'expérience",
+      group: "Prix fixe pour votre groupe privé",
     },
     es: {
       phone: "Teléfono / WhatsApp",
-      extras: "Opciones adicionales",
-      food: "Comida tradicional y aperitivos locales",
-      foodDescription: "15 € por persona",
-      transport: "Transporte privado",
-      transportDescription: "80 € por reserva",
-      total: "Total estimado",
+      total: "Precio del grupo privado",
       send: "Enviar solicitud por WhatsApp",
       note: "No se requiere pago online. Tu solicitud se enviará directamente por WhatsApp. Nos pondremos en contacto contigo para confirmar la disponibilidad.",
-      base: "Experiencia",
-      foodPrice: "Comida y aperitivos",
-      transportPrice: "Transporte",
-      additional: "Solicitudes adicionales",
-      yes: "Sí",
-      no: "No",
+      base: "Precio de la experiencia",
+      group: "Precio fijo para tu grupo privado",
     },
   }[l];
 
-  // Calculate prices
-  const baseTotal = guests * exp.price;
-  const foodTotal = food ? guests * 15 : 0;
-  const transportTotal = transport ? 80 : 0;
-  const total = baseTotal + foodTotal + transportTotal;
+  // Fixed price per private group (not per person)
+  const total = exp.price;
 
   const experienceTitle = exp.title[l];
 
   const formatPrice = (price: number) => `€${price}`;
 
-  // Send all booking information through WhatsApp
+  // Send booking information through WhatsApp
   const submit = (e: FormEvent<HTMLFormElement>) => {
     e.preventDefault();
 
     const bookingMessage = [
-      "Hello! I would like to request a booking.",
+      "Hello! I would like to request a private group booking.",
       "",
       "━━━━━━━━━━━━━━━━━━━━",
       "BOOKING DETAILS",
@@ -121,23 +89,16 @@ export default function BookingWidget({ exp }: BookingWidgetProps) {
       `Email: ${email.trim()}`,
       `Phone / WhatsApp: ${phone.trim()}`,
       "",
-      "EXTRAS",
-      `Food and local snacks: ${food ? copy.yes : copy.no}`,
-      `Private transportation: ${transport ? copy.yes : copy.no}`,
-      "",
-      "PRICE BREAKDOWN",
-      `${copy.base}: ${formatPrice(baseTotal)}`,
-      ...(food ? [`${copy.foodPrice}: ${formatPrice(foodTotal)}`] : []),
-      ...(transport
-        ? [`${copy.transportPrice}: ${formatPrice(transportTotal)}`]
-        : []),
+      "PRICE DETAILS",
+      "Booking type: Private group",
+      `${copy.base}: ${formatPrice(total)}`,
       `TOTAL: ${formatPrice(total)}`,
       "",
-      `${copy.additional}:`,
-      msg.trim() || "None",
-      "",
       "Please confirm availability. Thank you!",
-    ].join("\n");
+      msg.trim() ? `Additional requests: ${msg.trim()}` : "",
+    ]
+      .filter(Boolean)
+      .join("\n");
 
     // Open WhatsApp with the completed booking message
     window.open(WA_LINK(bookingMessage), "_blank", "noopener,noreferrer");
@@ -272,50 +233,22 @@ export default function BookingWidget({ exp }: BookingWidgetProps) {
           />
         </div>
 
-       
-
-        {/* Price summary */}
+        {/* Fixed private group price summary */}
         <div className="mt-5 p-4 rounded-2xl bg-[#FFFBF2] border border-[#E8DED0]">
-          <div className="space-y-3 text-[13px]">
-            <div className="flex items-center justify-between gap-3">
-              <span className="text-[#8A7D6B]">
-                {copy.base} ({guests} × €{exp.price})
-              </span>
-              <span className="font-semibold text-[#1A3A2F]">
-                {formatPrice(baseTotal)}
-              </span>
-            </div>
-
-            {food && (
-              <div className="flex items-center justify-between gap-3">
-                <span className="text-[#8A7D6B]">{copy.foodPrice}</span>
-                <span className="font-semibold text-[#1A3A2F]">
-                  {formatPrice(foodTotal)}
-                </span>
-              </div>
-            )}
-
-            {transport && (
-              <div className="flex items-center justify-between gap-3">
-                <span className="text-[#8A7D6B]">
-                  {copy.transportPrice}
-                </span>
-                <span className="font-semibold text-[#1A3A2F]">
-                  {formatPrice(transportTotal)}
-                </span>
-              </div>
-            )}
-
-            <div className="h-px bg-[#E8DED0]" />
-
-            <div className="flex items-center justify-between">
-              <span className="text-sm font-bold text-[#1A3A2F]">
+          <div className="flex items-center justify-between gap-3">
+            <div>
+              <p className="text-sm font-bold text-[#1A3A2F]">
                 {copy.total}
-              </span>
-              <span className="text-[25px] font-extrabold text-[#1A3A2F]">
-                {formatPrice(total)}
-              </span>
+              </p>
+
+              <p className="text-xs text-[#8A7D6B] mt-1">
+                {copy.group}
+              </p>
             </div>
+
+            <span className="text-[25px] font-extrabold text-[#1A3A2F]">
+              {formatPrice(total)}
+            </span>
           </div>
         </div>
 

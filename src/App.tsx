@@ -3,7 +3,7 @@ import React, { useState, useContext, useEffect, useMemo } from 'react';
 import { BrowserRouter, Routes, Route, Link, useParams, useNavigate, useLocation } from 'react-router-dom';
 import { motion, AnimatePresence } from 'framer-motion';
 import { 
-  Clock, Users, MapPin, ArrowUpRight, Menu, X, 
+  Clock, Users, MapPin, ArrowUpRight, Menu, X, Timer,CalendarClock,
   Mountain, UtensilsCrossed, Droplets, Home as HomeIcon,
   Leaf, Heart, Quote, Check, Shield, Calendar,
   Mail, Phone, Instagram, Facebook, Youtube,
@@ -289,8 +289,8 @@ function Header() {
 
                   {/* Mobile languages */}
                   <div className="mt-4 flex items-center justify-between rounded-2xl border border-[#1A3A2F]/[0.06] bg-white/65 p-3">
-                    <span className="text-[11px] font-bold uppercase tracking-[0.12em] text-[#1A3A2F]/45">
-                      ATLAS & DESIERTO - {new Date().getFullYear()}
+                    <span className="text-[11px] font-bold  tracking-[0.12em] text-[#1A3A2F]/45">
+                      Ourika Valley Tours - {new Date().getFullYear()}
                     </span>
 
                     <div className="flex items-center gap-2">
@@ -433,8 +433,8 @@ function HomePage() {
             <div className="lg:justify-self-end w-full lg:max-w-[360px]">
               <div className="rounded-[20px] bg-white/10 backdrop-blur-xl border border-white/15 p-5 text-white">
                 <div className="flex items-center gap-3 mb-4">
-                  <img src="/images/woman.jpg" alt="host" className="w-10 h-10 rounded-full object-cover"/>
-                  <div><div className="text-[13px] font-[700] tracking-tight">Organized by Hicham - Houssain and Ali</div><div className="text-[11px] text-white/60">Local guides • Since 2014</div></div>
+                  <img src="/images/Setti Fadma -ourika valley - Seven waterfalls/ourika-valley-waterfalls-mountains-hiking-camel-ridingtours.avif" alt="host" className="w-10 h-10 rounded-full object-cover"/>
+                  <div><div className="text-[13px] font-[700] tracking-tight">Organized by local families</div><div className="text-[11px] text-white/60">Local guides • Since 2014</div></div>
                 </div>
                 <div className="grid grid-cols-3 gap-3">
                   {t.hero.stats.map((s:any,i:number)=>(
@@ -461,10 +461,9 @@ function HomePage() {
     <Leaf className="w-4 h-4" /> {t.headlines.experience}
   </div>
 
-  <h2 className="font-display text-[36px] lg:text-[52px] font-[620] leading-[0.95] tracking-[-0.03em] mt-3">
-    {t.headlines.travel.split(',')[0]},<br />
-    {t.headlines.travel.split(',')[1]?.trim()}
-  </h2>
+  <h2 className="font-display text-[36px] lg:text-[52px] font-[620] leading-[0.95] tracking-[-0.03em] mt-3 whitespace-pre-line">
+  {t.headlines.travel}
+</h2>
 </div>
           <p className="max-w-[36ch] text-[14px] leading-[1.6] text-[#8A7D6B]">
            {t.headlines.description}
@@ -478,7 +477,7 @@ function HomePage() {
         <div className="mt-10 flex flex-wrap gap-3">
           <Link to="/experiences" className="h-12 px-7 rounded-full bg-[#1A3A2F] text-white font-[650] text-[14px] inline-flex items-center gap-2">{t.common.viewAll}<ArrowUpRight className="w-4 h-4"/></Link>
           <Link to="/half-day-tours" className="h-12 px-7 rounded-full bg-white border border-black/10 font-[600] text-[14px] inline-flex items-center gap-2"><Clock className="w-4 h-4"/> {t.fullHalf.button1}</Link>
-          <Link to="/full-day-tours" className="h-12 px-7 rounded-full bg-[#F5EBDC] border border-black/5 font-[600] text-[14px] inline-flex items-center gap-2"><Mountain className="w-4 h-4"/> {t.fullHalf.button2}</Link>
+          <Link to="/full-day-tours" className="h-12 px-7 rounded-full bg-[#F5EBDC] border border-black/5 font-[600] text-[14px] inline-flex items-center gap-2"><Timer className="w-4 h-4" /> {t.fullHalf.button2}</Link>
           
         </div>
       </section>
@@ -537,7 +536,7 @@ function HomePage() {
   {/* HALF-DAY TOURS */}
 {/* FEATURED EXPERIENCE */}
 <Link
-  to="/experiences/setti-fatma-waterfalls-excursion"
+  to="/experiences/setti-fatma-waterfalls-day-trip-from-marrakech"
   className="group relative rounded-[28px] overflow-hidden min-h-[360px] flex items-end p-8 bg-[#1A3A2F]"
 >
   <img
@@ -703,7 +702,7 @@ function ExperiencesPage() {
             [
               'all',
               'Sahara-Desert',
-              'half-day',
+              
               'full-day',
               'cultural',
            
@@ -757,6 +756,7 @@ function ExperiencesPage() {
 
 
 // HALF-DAY PAGE
+
 function HalfDayPage() {
   const list = experiences.filter(e =>
     e.category.includes('half-day')
@@ -766,10 +766,11 @@ function HalfDayPage() {
 
   return (
     <main className="max-w-[1280px] mx-auto px-6 lg:px-8 py-10">
+      {/* HERO SECTION */}
       <div className="rounded-[28px] overflow-hidden bg-[#1A3A2F] relative min-h-[320px] flex items-end p-10">
         <img
           src="/images/ourika valley tours and excursions/setti-fatma-mountain-hiking-trail.jpg"
-          alt="medio día"
+          alt="Ourika Valley half-day experiences"
           className="absolute inset-0 w-full h-full object-cover opacity-50"
           loading="lazy"
         />
@@ -789,14 +790,39 @@ function HalfDayPage() {
         </div>
       </div>
 
-      <div className="mt-8 grid md:grid-cols-2 lg:grid-cols-3 gap-5">
-        {list.map(e => (
-          <ExperienceCard key={e.id} exp={e} />
-        ))}
-      </div>
+      {/* EXPERIENCES OR EMPTY STATE */}
+      {list.length > 0 ? (
+        <div className="mt-8 grid md:grid-cols-2 lg:grid-cols-3 gap-5">
+          {list.map(e => (
+            <ExperienceCard key={e.id} exp={e} />
+          ))}
+        </div>
+      ) : (
+        <div className="mt-12 mb-16 flex flex-col items-center justify-center text-center px-6 py-16">
+
+          <div className="w-16 h-16 rounded-full bg-[#F5EBDC] flex items-center justify-center mb-5">
+            <CalendarClock className="w-4 h-4" />
+          </div>
+
+          <span className="text-[#D9773A] text-[11px] font-extrabold uppercase tracking-[0.2em] mb-3">
+            Coming Soon
+          </span>
+
+          <h2 className="font-display text-2xl md:text-3xl font-semibold text-[#1A3A2F] mb-3">
+            No Half-Day Experiences Yet
+          </h2>
+
+          <p className="text-gray-500 text-sm leading-relaxed max-w-md">
+            No experiences available for half-day yet.
+            We're preparing new ways to explore Morocco. Stay tuned!
+          </p>
+
+        </div>
+      )}
     </main>
   );
 }
+
 
 
 // FULL-DAY PAGE
@@ -1005,7 +1031,7 @@ export default function App() {
 
                         {/* WhatsApp floating button */}
                         <a
-                          href={WA_LINK("Salam! I found you on Atlas & Desierto website")}
+                          href={WA_LINK("Salam! I found you on OURIKA VALLEY TOURS to website")}
                         
                           target="_blank"
                           rel="noopener noreferrer"

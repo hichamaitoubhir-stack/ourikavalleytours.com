@@ -23,7 +23,7 @@ export default function ContactPage() {
     const message = formData.get("message");
 
     const whatsappMessage = `
-Hello Atlas & Desert! 🌿
+Hello OURIKA VALLEY TOURS ! 🌿
 
 I'd like to enquire about your experiences in Morocco.
 
@@ -41,7 +41,7 @@ Could you please provide more information about availability, pricing, and meeti
 I'm looking forward to discovering Morocco with local families!
 
 Thank you!
-Atlas & Desert Customer
+OURIKA VALLEY TOURS  Customer
     `;
 
     window.open(WA_LINK(whatsappMessage), "_blank");
@@ -190,7 +190,7 @@ Atlas & Desert Customer
         </button>
 
         <a
-          href={WA_LINK("Hello Atlas & Desert! I'd like to know more about your experiences in Morocco.")}
+          href={WA_LINK("Hello OURIKA VALLEY TOURS ! I'd like to know more about your experiences in Morocco.")}
           target="_blank"
           rel="noopener noreferrer"
           className="mt-3 w-full h-[48px] rounded-full border border-black/10 font-[600] text-[14px] grid place-items-center"

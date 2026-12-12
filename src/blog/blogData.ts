@@ -174,7 +174,7 @@ export const blogArticles: BlogArticle[] = [
       {
         heading: "Discover Ourika Valley with Ourika Valley Tours",
         paragraphs: [
-          "At Atlas & Desert, we believe the best way to discover Morocco is through its landscapes, traditions and local people. Ourika Valley is more than a beautiful destination. It is a place to slow down, explore nature, discover Amazigh culture and enjoy genuine moments with local families.",
+          "At OURIKA VALLEY TOURS , we believe the best way to discover Morocco is through its landscapes, traditions and local people. Ourika Valley is more than a beautiful destination. It is a place to slow down, explore nature, discover Amazigh culture and enjoy genuine moments with local families.",
           "Whether you want to hike in the Atlas Mountains, discover traditional villages, enjoy a Moroccan cooking class or simply relax beside the river, we can help you experience the valley in an authentic way.",
           "Ready to explore Ourika Valley? Discover our Ourika Valley experiences and plan your next adventure from Marrakech."
         ]
@@ -390,9 +390,9 @@ export const blogArticles: BlogArticle[] = [
       ]
     },
     {
-      heading: "Discover the Atlas Mountains with Atlas & Desert",
+      heading: "Discover the Atlas Mountains with OURIKA VALLEY TOURS ",
       paragraphs: [
-        "At Atlas & Desert, we believe the best way to discover Morocco is through its landscapes, traditions and local people. Based in the Ourika Valley, we help travellers explore the Atlas Mountains through authentic local experiences.",
+        "At OURIKA VALLEY TOURS , we believe the best way to discover Morocco is through its landscapes, traditions and local people. Based in the Ourika Valley, we help travellers explore the Atlas Mountains through authentic local experiences.",
         "Whether you are interested in hiking, discovering traditional Amazigh villages, visiting beautiful valleys, enjoying Moroccan food or spending time with local families, we can help you plan an experience that matches your interests.",
         "Our experiences focus on nature, local culture and genuine connections with the people who call the Atlas Mountains home.",
         "Ready to discover the Atlas Mountains? Explore our Atlas and Ourika experiences and start planning your adventure from Marrakech."
@@ -579,9 +579,9 @@ export const blogArticles: BlogArticle[] = [
       ]
     },
     {
-      heading: "Discover Amazigh Culture with Atlas & Desert",
+      heading: "Discover Amazigh Culture with OURIKA VALLEY TOURS ",
       paragraphs: [
-        "At Atlas & Desert, we believe that discovering Morocco means connecting with its landscapes, traditions and local people. Based in the Ourika Valley, we create opportunities for travellers to experience the cultural richness of the Atlas Mountains.",
+        "At OURIKA VALLEY TOURS , we believe that discovering Morocco means connecting with its landscapes, traditions and local people. Based in the Ourika Valley, we create opportunities for travellers to experience the cultural richness of the Atlas Mountains.",
         "From traditional rug-making and Moroccan cooking to village visits, nature walks and authentic moments with local families, our experiences offer a closer look at Amazigh heritage.",
         "We work with local people and artisans to help visitors discover the traditions, skills and hospitality that make this region special.",
         "Ready to discover Amazigh culture? Explore our cultural experiences in Ourika Valley and the Atlas Mountains and enjoy a meaningful experience in Morocco."
@@ -795,12 +795,12 @@ export const blogArticles: BlogArticle[] = [
       ]
     },
     {
-      heading: "Discover Aït Ben Haddou with Atlas & Desert",
+      heading: "Discover Aït Ben Haddou with OURIKA VALLEY TOURS ",
       paragraphs: [
-        "At Atlas & Desert, we believe that discovering Morocco means exploring its landscapes, history and local traditions.",
+        "At OURIKA VALLEY TOURS , we believe that discovering Morocco means exploring its landscapes, history and local traditions.",
         "Aït Ben Haddou is one of the most fascinating destinations in southern Morocco. Its ancient architecture, historical atmosphere and beautiful surroundings make it an unforgettable stop on a journey from Marrakech towards Ouarzazate and the Sahara.",
         "Whether you want to discover historical villages, explore the Atlas Mountains or continue your adventure towards the desert, we can help you discover authentic experiences across Morocco.",
-        "Ready to explore Aït Ben Haddou? Discover our experiences and plan your next Moroccan adventure with Atlas & Desert."
+        "Ready to explore Aït Ben Haddou? Discover our experiences and plan your next Moroccan adventure with OURIKA VALLEY TOURS ."
       ]
     }
   ]

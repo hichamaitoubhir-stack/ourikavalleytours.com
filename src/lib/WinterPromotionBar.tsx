@@ -8,21 +8,9 @@ export default function WinterPromotionBar() {
   const [isVisible, setIsVisible] = useState(true);
 
   const messages = {
-    en: {
-      title: "The best top 10 attractions in Marrakesh of 2026!",
-      detail: "Enjoy 30% OFF of most booked tours & experiences in Marrakesh - Atlas Mountains - Desert - Ourika valley.",
-      button: "Explore offers",
-    },
-    fr: {
-      title: "Ne manquez pas notre promotion d’hiver 2027 !",
-      detail: "Profitez de -30 % sur nos expériences dans la vallée de l’Ourika et l’Atlas.",
-      button: "Voir les offres",
-    },
-    es: {
-      title: "¡Este invierno,!",
-      detail: "vive la magia del Valle Ourika y desierto con un 30 % de descuento!",
-      button: "Ver ofertas",
-    },
+    en: { title: "❄️ Winter offer: 30% OFF!", detail: "Our most booked tours from Marrakech.", button: "See offers" },
+fr: { title: "❄️ Offre d’hiver : -30 % !", detail: "Nos excursions les plus réservées depuis Marrakech.", button: "Voir les offres" },
+es: { title: "❄️ Oferta de invierno: ¡-30 %!", detail: "Nuestros tours más reservados desde Marrakech.", button: "Ver ofertas" },
   };
 
   const content = messages[lang as keyof typeof messages] ?? messages.en;
@@ -47,7 +35,7 @@ export default function WinterPromotionBar() {
 </button>
 
         <span className="text-sm font-bold">
-          ❄️ {content.title}
+          {content.title}
         </span>
 
         <span className="text-sm text-white/80">

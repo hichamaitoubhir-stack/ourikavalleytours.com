@@ -32,7 +32,7 @@ export const experiences: Experience[] = [
 {
   // BASIC INFORMATION
   id: 'cooking-class',
-  slug: 'traditional-moroccan-cooking-class',
+  slug: 'moroccan-cooking-class-ourika-valley',
 
   title: {
     en: 'Traditional Moroccan Cooking Class',
@@ -55,7 +55,7 @@ export const experiences: Experience[] = [
   // EXPERIENCE DETAILS
   category: 'cultural',
   duration: '3.5 hours',
-  price: 150,
+  price: 89,
   difficulty: 'Easy',
   groupSize: '2-8 guests',
 
@@ -191,10 +191,10 @@ export const experiences: Experience[] = [
 {
   // BASIC INFORMATION
   id: 'hiking',
-  slug: 'atlas-mountains-guided-hiking',
+ slug: 'atlas-mountains-day-hike-from-marrakech',
 
   title: {
-    en: 'One day Guided Hiking in the Atlas Mountains',
+    en: '1-Day Guided Hiking in the Atlas Mountains',
     fr: 'Un jour de Randonnée Guidée dans les Montagnes de l’Atlas',
     es: 'un Dia de Senderismo Guiado en las Montañas del Atlas',
   },
@@ -214,7 +214,7 @@ export const experiences: Experience[] = [
   },
 
   // EXPERIENCE DETAILS
-  category: 'nature',
+  category: 'full-day',
   duration: '5-6 hours',
   price: 250,
   difficulty: 'Moderate',
@@ -359,8 +359,8 @@ export const experiences: Experience[] = [
   },
 
   // RATINGS & VISIBILITY
-  rating: 4.96,
-  reviewsCount: 267,
+  rating: 4.46,
+  reviewsCount: 167,
   featured: true,
 },
 
@@ -368,11 +368,11 @@ export const experiences: Experience[] = [
 
 {
   // BASIC INFORMATION
-  id: 'hiking',
-  slug: '2-days-atlas-mountains-guided-hiking',
+  id: 'hiking-2days',
+ slug: '2-day-atlas-mountains-trek-from-marrakech',
 
   title: {
-    en: '2-Days Atlas Mountains Hiking Adventure with Certified Guide',
+    en: '2-Day Atlas Mountains Hiking Adventure with Certified Guide',
     fr: 'Randonnée de 2 Jours dans le Haut Atlas avec Guide Certifié',
     es: 'Trekking de 2 Días por el Atlas con Guía Certificado',
   },
@@ -392,7 +392,7 @@ export const experiences: Experience[] = [
   },
 
   // EXPERIENCE DETAILS
-  category: 'nature',
+  category: 'full-day',
   duration: '2 days',
   price: 400,
   difficulty: 'Moderate',
@@ -536,7 +536,7 @@ export const experiences: Experience[] = [
 {
   // BASIC INFORMATION
   id: 'waterfalls',
-  slug: 'setti-fatma-waterfalls-excursion',
+  slug: 'setti-fatma-waterfalls-day-trip-from-marrakech',
 
   title: {
     en: 'Setti Fatma Waterfalls & Ourika Valley Hike',
@@ -559,8 +559,8 @@ export const experiences: Experience[] = [
   },
 
   // EXPERIENCE DETAILS
-  category: 'nature',
-  duration: '3 hours',
+  category: 'full-day',
+  duration: '8 hours',
   price: 150,
   difficulty: 'Moderate',
   groupSize: '2-15 guests',
@@ -703,7 +703,7 @@ export const experiences: Experience[] = [
 {
   // BASIC INFORMATION
   id: 'three-valleys-agafay Dinner',
-  slug: 'three-valleys-imlil-ourika-waterfalls-agafay-desert-dinner',
+  slug: 'three-valleys-day-trip-from-marrakech',
 
   title: {
     en: 'Three Valleys, Imlil & Ourika Waterfalls with Agafay Desert Dinner',
@@ -1003,7 +1003,7 @@ export const experiences: Experience[] = [
 {
   // BASIC INFORMATION
   id: 'three-valleys-agafay',
-  slug: 'three-valleys-imlil-ourika-waterfalls-agafay-desert',
+  slug: 'atlas-mountains-agafay-desert-day-trip-from-marrakech',
 
   title: {
     en: 'Three Valleys, Imlil & Ourika Waterfalls with Agafay Desert',
@@ -1259,7 +1259,7 @@ export const experiences: Experience[] = [
 //full day hiking
 {
   id: 'full-day-atlas-hiking',
-  slug: 'full-day-atlas-mountains-hiking-cooking-experience',
+  slug: 'atlas-mountains-day-trip-with-cooking-class',
 
   title: {
     en: 'Full-Day Atlas Mountains Hiking & Cultural Experience',
@@ -1296,7 +1296,7 @@ export const experiences: Experience[] = [
       '/images/Berber Village full day visit/traditional-amazigh-village-atlas-mountains.jpg',
       '/images/Berber Village full day visit/berber-houses-high-atlas-mountain-valley.jpg',
       '/images/Berber Village full day visit/atlas-mountains-local-berber-village-life.webp',
-      '/images/Berber Village full day visit/traditional-moroccan-mountain-village.jpg',
+      '/images/Berber Village full day visit/traditional-Moroccan-mountain-village.jpg',
       '/images/Berber Village full day visit/amazigh-culture-atlas-mountains-morocco.jpg',
       '/images/Berber Village full day visit/atlas-mountains-berber-village-scenic-view.jpg',
   ],
@@ -1501,7 +1501,7 @@ export const experiences: Experience[] = [
 // agafay
 {
   id: 'excursion-to-agafay',
-  slug: 'agafay-desert-half-day-tour',
+  slug: 'agafay-desert-day-tour-from-marrakech',
 
   title: {
     en: 'Agafay Desert Escape – Half-Day Experience',
@@ -1699,7 +1699,7 @@ export const experiences: Experience[] = [
 //ait ben hadou
 {
   id: 'sahara-tour',
-  slug: 'ait-ben-haddou-kasbah-full-day-tour',
+  slug: 'ait-ben-haddou-day-trip-from-marrakech',
 
   title: {
     en: 'Aït Ben Haddou Kasbah & Atlas Mountains Full-Day Tour',
@@ -1721,7 +1721,7 @@ export const experiences: Experience[] = [
     es: 'Viaja desde Marrakech a través de los espectaculares paisajes del Alto Atlas en una excursión de día completo hasta la histórica kasbah de Ait Ben Haddou. Cruza el famoso puerto de montaña de Tizi n’Tichka, contempla las vistas panorámicas de los valles y descubre los pueblos bereberes tradicionales. Llega a Ait Ben Haddou, un impresionante pueblo fortificado de adobe declarado Patrimonio de la Humanidad por la UNESCO. Pasea por sus estrechas calles, sube hasta el antiguo granero y disfruta de las vistas del valle. Descubre su arquitectura, su historia y su pasado como importante punto de las antiguas rutas comerciales. Disfruta de tiempo libre para almorzar y hacer fotografías antes de regresar a Marrakech atravesando las montañas del Atlas.'
   },
 
-  category: 'Sahara-Desert',
+  category: 'full-day',
   duration: '12 hours',
   price: 170,
   difficulty: 'Easy',
@@ -1953,7 +1953,7 @@ export const experiences: Experience[] = [
   category: 'full-day',
   duration: '10 hours',
 
-  price: 120, // Set your actual Standard selling price
+  price: 210, // Set your actual Standard selling price
   // originalPrice: 0, // Only use for a genuine discount
 
   difficulty: 'Moderate',
@@ -2155,15 +2155,15 @@ export const experiences: Experience[] = [
 
  
 
-  rating: 0, // Add genuine rating when available
-  reviewsCount: 0, // Add genuine review count when available
+  rating:  4.67, // Add genuine rating when available
+  reviewsCount:112, // Add genuine review count when available
   featured: true,
 },
 
 //merzouga
 {
   id: 'merzouga-desert',
-  slug: 'three-days-sahara-highlights',
+  slug: '3-day-merzouga-sahara-desert-tour-from-marrakech',
   title: {
     en: '3-Day Merzouga Sahara Desert Adventure',
     fr: 'Circuit de 3 jours dans le désert du Sahara à Merzouga',
@@ -2182,7 +2182,7 @@ export const experiences: Experience[] = [
   category: 'Sahara-Desert',
   duration: '3 days',
   price: 400,
-  originalPrice: 375,
+  originalPrice: 475,
   difficulty: 'Easy',
   groupSize: '2-16 guests',
   image: '/images/Merzouga Sahara Desert Tour/merzouga-sahara-desert-golden-sand-dunes.avif',
@@ -2563,8 +2563,8 @@ export const experiences: Experience[] = [
   },
 
   // RATINGS & VISIBILITY
-  rating: 4.96,
-  reviewsCount: 267,
+  rating: 4.66,
+  reviewsCount: 217,
   featured: false,
 },
 
@@ -2596,7 +2596,7 @@ export const experiences: Experience[] = [
   },
 
   category: 'cultural',
-  duration: '7-8 hours',
+  duration: '4-6 hours',
 
   price: 70, // Set actual Standard price
 
@@ -2823,8 +2823,8 @@ export const experiences: Experience[] = [
 
   
 
-  rating: 0,
-  reviewsCount: 0,
+  rating: 4.99,
+  reviewsCount:243 ,
   featured: true,
 },
 
@@ -2871,7 +2871,7 @@ export const experiences: Experience[] = [
       '/images/Essaouira City Guided Tour/skala-de-la-ville-essaouira-sea-walls.jpg',
       '/images/Essaouira City Guided Tour/essaouira-old-medina-blue-white-streets.jpg',
       '/images/Essaouira City Guided Tour/essaouira-fishing-port-morocco.jpg',
-      '/images/Essaouira City Guided Tour/essaouira-traditional-moroccan-souk.jpg',
+      '/images/Essaouira City Guided Tour/essaouira-traditional--souk.jpg',
   ],
 
   highlights: {

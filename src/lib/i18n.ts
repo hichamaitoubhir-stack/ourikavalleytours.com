@@ -16,7 +16,7 @@ export const dict: Record<Lang, any> = {
     },
 
     hero: {
-      badge: '40 min from Marrakech •Atlas Mountains ',
+      badge: '40 min from Marrakech • Atlas Mountains ',
       title: 'Ourika Valley,\nWhere the Atlas Breathes',
       subtitle: 'Authentic Berber experiences with the families who have shaped these terraces for centuries. No staged tours — just real kitchens, real trails, real welcome.',
       ctaPrimary: 'Explore Experiences',
@@ -29,7 +29,7 @@ export const dict: Record<Lang, any> = {
     },
 
     headlines: {
-      travel: 'Travel at your own pace, make real connections.',
+      travel: 'Travel at your own pace.\nDiscover the best of Marrakech.',
       badge1: 'Ourika Valley excursions • Atlas Mountains hiking • Things to do near Marrakech',
       badge2: 'Average rating of 4.94/5 from over 2,400 travelers • ',
       experience: 'Authentic Amazigh Experiences',
@@ -41,7 +41,7 @@ export const dict: Record<Lang, any> = {
     section3: {
       halfDay: {
         badge: 'Most booked experiences',
-        title: 'Discover the Atlas & Desert',
+        title: 'Discover the OURIKA VALLEY TOURS ',
         subtitle: 'from Marrakech',
         description: '5 hours • 9:00 AM pickup • Village, waterfalls and lunch by the river. Ideal for short stays.',
         button: 'Explore Half-Day Tours',
@@ -49,7 +49,7 @@ export const dict: Record<Lang, any> = {
 
       fullDay: {
         badge: 'Complete Experience',
-        title: 'Immerse Yourself in the Atlas & Desert',
+        title: 'Immerse Yourself in the Ourika Valley and Atlas Mountains ',
         subtitle: 'A Full-Day Experience',
         description: '8 hours • Hiking, farming, traditional bread-making, cooking, a cooperative visit and sunset tea. Our complete story.',
         button: 'Explore Full-Day Tours',
@@ -136,15 +136,15 @@ export const dict: Record<Lang, any> = {
 
   paymentInfo: 'Payments processed securely through Stripe and PayPal. Free cancellation up to 24 hours before your experience. 100% of profits go directly to local families, with no intermediaries.',
 
-  legal: '© 2026 Atlas & Desert. ',
+  legal: '© 2026 Ourika Valley Tours.',
 },
    fullDayPage: {
-  badge: 'Full-day tours • 8 hours • Authentic immersion • All meals',
+  badge: 'Full-day tours • 8 hours • Authentic Immersion • All meals',
   title: 'One day to discover it all: hike, farm, bake and cook.',
   description: 'Our most complete experience: 2 hours of hiking, agricultural activities, traditional bread-making in a tabouna oven, lunch with a cooking class, a visit to a cooperative, and mint tea at sunset overlooking the terraces. 100% of the income goes directly to local families.',
 },
   saharaPage: {
-    badge: 'Excursions • 8 h to 72 h • Authentic immersion • Meals and transport included',
+    badge: 'Excursions • 8 h to 72 h • Authentic Immersion • Meals and transport included',
     title: 'Desert excursions: half-day, full-day and 3 days',
     description: 'Discover the magic of the Sahara, its golden dunes and the authentic essence of Morocco with our unforgettable desert excursions.',
 },
@@ -154,11 +154,11 @@ export const dict: Record<Lang, any> = {
   description: 'Leave Marrakech at 9:00 AM and return at 2:00 PM. Ideal for families and first-time visitors: a Berber home, Setti Fatma waterfalls, tagine by the river and a women’s cooperative.',
 },
   fullHalf:{
-    button1 :'Half-Day from Marrakesh',
-    button2:'Full-Day Imersion'
+    button1 :'Half-Day from Marrakech',
+    button2:'Full-Day Immersion'
   },
   map : {
-  badge:'Atlas & Desert from Marrakech — Pickup included on all tours and experiences',
+  badge:'Pickup from Marrakech included on all tours and experiences.',
   title : 'Come for the mountains, stay for the culture.',
   description : 'Direct transport or Marrakech pickup included. Small groups, instant booking, and 100% free cancellation up to 24 hours prior.',
   btn1 : 'Chat on WhatsApp — 2-min response',
@@ -343,7 +343,7 @@ formehead:{
 
   paymentInfo: 'Paiements sécurisés via Stripe et PayPal. Annulation gratuite jusqu’à 24 heures avant l’expérience. 100 % des bénéfices sont directement reversés aux familles locales, sans intermédiaires.',
 
-  legal: '© 2026 Atlas & Desert. Créé au cœur de l’Atlas.',
+  legal: '© 2026 Ourika Valley Tours.. Créé au cœur de l’Atlas.',
 },
    fullDayPage: {
         badge: 'Excursions à la journée • 8 heures • Immersion authentique • Tous les repas',
@@ -365,7 +365,8 @@ formehead:{
     button2: 'Immersion d’une journée complète',
 },
 map : {
-  badge :'Atlas et désert depuis Marrakech — Prise en charge incluse pour tous nos tours et activités',
+  badge :'Prise en charge à Marrakech incluse sur tous les circuits et expériences',
+  
   title : 'Venez pour la montagne, restez pour les rencontres.',
   description : 'Départ direct avec votre véhicule ou prise en charge à Marrakech. Groupes réduits, confirmation immédiate et annulation gratuite jusqu\'à 24h avant.',
   btn1 : 'Contactez-nous sur WhatsApp (réponse en 2 min)',
@@ -548,7 +549,7 @@ formehead: {
 
   paymentInfo: 'Pagos procesados de forma segura a través de Stripe y PayPal. Cancelación gratuita hasta 24 horas antes de la experiencia. El 100 % de los beneficios se destina directamente a las familias locales, sin intermediarios.',
 
-  legal: '© 2026 Atlas & Desert. Creado en el corazón del Atlas.',
+  legal: '© 2026 Ourika Valley Tours.. Creado en el corazón del Atlas.',
 },
     fullDayPage: {
       badge: 'Excursiones de día completo • 8 horas • Inmersión auténtica • Todas las comidas',
@@ -570,7 +571,7 @@ formehead: {
   button2: 'Inmersión de día completo',
 },
 map : {
-  badge:'Atlas Y desierto desde Marrakech — Recogida incluida en tours y experiencias',
+  badge:'Recogida en Marrakech incluida en todos los tours y experiencias.',
   title :'Ven por las montañas,quédate por su gente.',
   description :'Salida directa con transporte propio o recogida en Marrakech. Grupos reducidos, confirmación inmediata y cancelación gratuita hasta 24 horas antes.',
   btn1 :'Hablar por Whatsapp , respondemos en 2 minutos',
