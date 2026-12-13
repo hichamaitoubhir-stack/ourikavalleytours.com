@@ -70,15 +70,14 @@ function Header() {
     setLangOpen(false);
   }, [loc.pathname]);
 
-  const links = [
-    { to: '/', label: t.nav.home, icon: Home },
-    { to: '/experiences', label: t.nav.experiences, icon: Compass },
-    // { to: '/half-day-tours', label: t.nav.half, icon: Sun },
-    { to: '/full-day-tours', label: t.nav.full, icon: CalendarDays },
-    { to: '/desert-tours', label: 'Desert', icon: Mountain },
-    { to: '/blog', label: t.nav.blog, icon: BookOpen },
-    { to: '/contact', label: t.nav.contact, icon: Mail },
-  ];
+const links = [
+  { to: '/', label: t.nav.home, icon: Home },
+  { to: '/experiences', label: 'Experiences', icon: Compass },
+  { to: '/full-day-tours-from-marrakesh', label: 'Full Day', icon: CalendarDays },
+  { to: '/desert-tours-from-marrakesh', label: 'Desert Tours', icon: Mountain },
+  { to: '/blog', label: 'Blog', icon: BookOpen },
+  { to: '/contact', label: 'Contact', icon: Mail },
+];
 
   const languages = [
     {
@@ -531,78 +530,101 @@ function HomePage() {
       </section>
 
       {/* Half vs Full */}
-      <section className="max-w-[1280px] mx-auto px-6 lg:px-8 py-16 grid lg:grid-cols-2 gap-5">
+ <section className="max-w-[1280px] mx-auto px-6 lg:px-8 py-16">
 
-  {/* HALF-DAY TOURS */}
-{/* FEATURED EXPERIENCE */}
-<Link
-  to="/experiences/setti-fatma-waterfalls-day-trip-from-marrakech"
-  className="group relative rounded-[28px] overflow-hidden min-h-[360px] flex items-end p-8 bg-[#1A3A2F]"
->
-  <img
-    src="/images/Setti Fadma -ourika valley - Seven waterfalls/ourika-valley-waterfalls-mountains-hiking-berber-village.jpeg"
-    alt="Ourika Valley and Seven Waterfalls guided tour"
-    className="absolute inset-0 w-full h-full object-cover opacity-60 group-hover:scale-[1.03] transition duration-[1000ms]"
-    loading="lazy"
-  />
+  {/* SECTION TITLE */}
+  <div className="text-center mb-10">
+    <span className="inline-block text-[#D9773A] text-[11px] sm:text-xs font-extrabold uppercase tracking-[3px] mb-3">
+      Discover Morocco
+    </span>
 
-  <div className="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent"/>
+    <h2 className="font-display text-[#1A3A2F] text-[30px] sm:text-[38px] lg:text-[46px] font-bold tracking-tight leading-tight">
+      OURIKA VALLEY TOURS
+    </h2>
 
-  <div className="relative text-white">
-    <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white/15 backdrop-blur-md border border-white/40 shadow-lg text-white text-[11px] font-[800] uppercase tracking-[1.5px]">
-  <span className="w-2 h-2 rounded-full bg-[#F4B183]" />
-  MOST booked experience
-</div>
+    <div className="w-16 h-[3px] bg-[#D9773A] mx-auto mt-4 rounded-full" />
 
-    <h3 className="font-display text-[32px] font-[600] leading-[0.95] mt-3">
-      Ourika Valley
-      <br />
-      Seven Waterfalls
-    </h3>
-
-    <p className="text-white/80 text-[13px] mt-2 max-w-[32ch]">
-      Discover the Atlas Mountains, traditional Berber villages
-      and spectacular waterfalls with a local guide.
-    </p>
-
-    <div className="mt-4 h-10 px-5 rounded-full bg-white text-[#1A3A2F] inline-flex items-center gap-2 text-[13px] font-[700]">
-      BOOK THIS EXPERIENCE
-      <ArrowUpRight className="w-4 h-4"/>
-    </div>
+   
   </div>
-</Link>
 
-  {/* FULL-DAY TOURS */}
-  <Link to="/full-day-tours" className="group relative rounded-[28px] overflow-hidden min-h-[360px] flex items-end p-8 bg-[#D9773A]">
-    <img
-      src="/images/ourika valley tours and excursions/essaouira-atlantic-ocean-beach-view.jpg"
-      alt="Full-day tour"
-      className="absolute inset-0 w-full h-full object-cover opacity-70 group-hover:scale-[1.03] transition duration-[1000ms]"
-      loading="lazy"
-    />
-    <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-black/10 to-transparent"/>
+  {/* TOUR CARDS */}
+  <div className="grid lg:grid-cols-2 gap-5">
 
-    <div className="relative text-white">
-      <div className="inline-flex px-3 py-1 rounded-full bg-[#1A3A2F] text-white text-[11px] font-[800] uppercase">
-        {t.section3.fullDay.badge}
+    {/* HALF-DAY TOURS */}
+    {/* FEATURED EXPERIENCE */}
+    <Link
+      to="/experiences/setti-fatma-waterfalls-day-trip-from-marrakech"
+      className="group relative rounded-[28px] overflow-hidden min-h-[360px] flex items-end p-8 bg-[#1A3A2F]"
+    >
+      <img
+        src="/images/Setti Fadma -ourika valley - Seven waterfalls/ourika-valley-waterfalls-mountains-hiking-berber-village.jpeg"
+        alt="Ourika Valley and Seven Waterfalls guided tour"
+        className="absolute inset-0 w-full h-full object-cover opacity-60 group-hover:scale-[1.03] transition duration-[1000ms]"
+        loading="lazy"
+      />
+
+      <div className="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent"/>
+
+      <div className="relative text-white">
+        <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white/15 backdrop-blur-md border border-white/40 shadow-lg text-white text-[11px] font-[800] uppercase tracking-[1.5px]">
+          <span className="w-2 h-2 rounded-full bg-[#F4B183]" />
+          MOST BOOKED EXPERIENCE
+        </div>
+
+        <h3 className="font-display text-[32px] font-[600] leading-[0.95] mt-3">
+          Ourika Valley
+          <br />
+          Seven Waterfalls
+        </h3>
+
+        <p className="text-white/80 text-[13px] mt-2 max-w-[32ch]">
+          Discover the Atlas Mountains, traditional Berber villages
+          and spectacular waterfalls with a local guide.
+        </p>
+
+        <div className="mt-4 h-10 px-5 rounded-full bg-white text-[#1A3A2F] inline-flex items-center gap-2 text-[13px] font-[700]">
+          BOOK THIS EXPERIENCE
+          <ArrowUpRight className="w-4 h-4"/>
+        </div>
       </div>
+    </Link>
 
-      <h3 className="font-display text-[32px] font-[600] leading-[0.95] mt-3">
-        {t.section3.fullDay.title}<br/>
-        {t.section3.fullDay.subtitle}
-      </h3>
+    {/* FULL-DAY TOURS */}
+    <Link
+      to="/full-day-tours"
+      className="group relative rounded-[28px] overflow-hidden min-h-[360px] flex items-end p-8 bg-[#D9773A]"
+    >
+      <img
+        src="/images/ourika valley tours and excursions/essaouira-atlantic-ocean-beach-view.jpg"
+        alt="Full-day tour"
+        className="absolute inset-0 w-full h-full object-cover opacity-70 group-hover:scale-[1.03] transition duration-[1000ms]"
+        loading="lazy"
+      />
 
-      <p className="text-white/80 text-[13px] mt-2 max-w-[32ch]">
-        {t.section3.fullDay.description}
-      </p>
+      <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-black/10 to-transparent"/>
 
-      <div className="mt-4 h-10 px-5 rounded-full bg-[#1A3A2F] text-white inline-flex items-center gap-2 text-[13px] font-[700]">
-        {t.section3.fullDay.button}
-        <ArrowUpRight className="w-4 h-4"/>
+      <div className="relative text-white">
+        <div className="inline-flex px-3 py-1 rounded-full bg-[#1A3A2F] text-white text-[11px] font-[800] uppercase">
+          {t.section3.fullDay.badge}
+        </div>
+
+        <h3 className="font-display text-[32px] font-[600] leading-[0.95] mt-3">
+          {t.section3.fullDay.title}<br/>
+          {t.section3.fullDay.subtitle}
+        </h3>
+
+        <p className="text-white/80 text-[13px] mt-2 max-w-[32ch]">
+          {t.section3.fullDay.description}
+        </p>
+
+        <div className="mt-4 h-10 px-5 rounded-full bg-[#1A3A2F] text-white inline-flex items-center gap-2 text-[13px] font-[700]">
+          {t.section3.fullDay.button}
+          <ArrowUpRight className="w-4 h-4"/>
+        </div>
       </div>
-    </div>
-  </Link>
+    </Link>
 
+  </div>
 </section>
 
       {/* Reviews */}
@@ -1013,8 +1035,8 @@ export default function App() {
                           <Route path="/experiences/:slug" element={<ExperienceDetailPage />} />
                           <Route path="/half-day-tours" element={<HalfDayPage />} />
                           
-                          <Route path="/full-day-tours" element={<FullDayPage />} />
-                          <Route path="/desert-tours" element={<SaharaDesertPage />} />
+                          <Route path="/full-day-tours-from-marrakesh" element={<FullDayPage />} />
+                          <Route path="/desert-tours-from-marrakesh" element={<SaharaDesertPage />} />
                           <Route path="/sahara-desert" element={<SaharaDesertPage />} />
 
                            <Route path="/contact" element={<ContactPage />} />

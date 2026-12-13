@@ -17,7 +17,7 @@ export const dict: Record<Lang, any> = {
 
     hero: {
       badge: '40 min from Marrakech • Atlas Mountains ',
-      title: 'Ourika Valley,\nWhere the Atlas Breathes',
+     title: 'Ourika Valley from Marrakesh,\nWhere the Atlas Breathes',
       subtitle: 'Authentic Berber experiences with the families who have shaped these terraces for centuries. No staged tours — just real kitchens, real trails, real welcome.',
       ctaPrimary: 'Explore Experiences',
       ctaSecondary: 'Watch Story',
