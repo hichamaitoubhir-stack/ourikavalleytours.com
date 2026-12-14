@@ -476,7 +476,7 @@ function HomePage() {
         <div className="mt-10 flex flex-wrap gap-3">
           <Link to="/experiences" className="h-12 px-7 rounded-full bg-[#1A3A2F] text-white font-[650] text-[14px] inline-flex items-center gap-2">{t.common.viewAll}<ArrowUpRight className="w-4 h-4"/></Link>
           <Link to="/half-day-tours" className="h-12 px-7 rounded-full bg-white border border-black/10 font-[600] text-[14px] inline-flex items-center gap-2"><Clock className="w-4 h-4"/> {t.fullHalf.button1}</Link>
-          <Link to="/full-day-tours" className="h-12 px-7 rounded-full bg-[#F5EBDC] border border-black/5 font-[600] text-[14px] inline-flex items-center gap-2"><Timer className="w-4 h-4" /> {t.fullHalf.button2}</Link>
+          <Link to="/full-day-tours-from-marrakesh" className="h-12 px-7 rounded-full bg-[#F5EBDC] border border-black/5 font-[600] text-[14px] inline-flex items-center gap-2"><Timer className="w-4 h-4" /> {t.fullHalf.button2}</Link>
           
         </div>
       </section>
@@ -591,7 +591,7 @@ function HomePage() {
 
     {/* FULL-DAY TOURS */}
     <Link
-      to="/full-day-tours"
+      to="/full-day-tours-from-marrakesh"
       className="group relative rounded-[28px] overflow-hidden min-h-[360px] flex items-end p-8 bg-[#D9773A]"
     >
       <img
@@ -958,7 +958,7 @@ function ExperienceDetailPage() {
           <div className="mt-6 grid grid-cols-3 gap-3 max-w-[520px]">
             <div className="rounded-[16px] bg-white border border-black/5 p-3"><div className="text-[11px] uppercase tracking-wide font-[700] text-[#8A7D6B]">Rating</div><div className="flex items-center gap-1 mt-1 font-[700]"><Star className="w-4 h-4 fill-[#1A3A2F]"/>{exp.rating} ({exp.reviewsCount})</div></div>
             <div className="rounded-[16px] bg-white border border-black/5 p-3"><div className="text-[11px] uppercase tracking-wide font-[700] text-[#8A7D6B]">Difficulty</div><div className="mt-1 font-[700] text-[14px]">{exp.difficulty}</div></div>
-            <div className="rounded-[16px] bg-[#F5EBDC] border border-black/5 p-3"><div className="text-[11px] uppercase tracking-wide font-[700] text-[#8A7D6B]">Price</div><div className="mt-1 font-display font-[750] text-[18px]">€{exp.price}/PGR</div></div>
+            <div className="rounded-[16px] bg-[#F5EBDC] border border-black/5 p-3"><div className="text-[11px] uppercase tracking-wide font-[700] text-[#8A7D6B]">Price</div><div className="mt-1 font-display font-[750] text-[15px]">€{exp.price}/PGR</div></div>
           </div>
 
           <div className="mt-8 grid grid-cols-3 gap-3">

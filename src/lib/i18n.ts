@@ -89,7 +89,7 @@ export const dict: Record<Lang, any> = {
       bookNow: 'Book Now',
       viewAll: 'View All Experiences',
       from: 'from',
-      perPerson: '/person',
+      perPerson: '/group',
       duration: 'Duration',
       group: 'Group',
       diff: 'Level',
@@ -132,7 +132,7 @@ export const dict: Record<Lang, any> = {
   destination: 'Sahara Desert, Ourika valley & Atlas Mountains',
   location: 'From Marrakech',
   phone: '+212 6 06 12 50 22',
-  email: 'hola@atlas-desierto.com',
+  email: 'contat@ourikavalleytours.com',
 
   paymentInfo: 'Payments processed securely through Stripe and PayPal. Free cancellation up to 24 hours before your experience. 100% of profits go directly to local families, with no intermediaries.',
 
@@ -296,7 +296,7 @@ formehead:{
       bookNow: 'Réserver',
       viewAll: 'Toutes les expériences',
       from: 'dès',
-      perPerson: '/pers',
+      perPerson: '/groupe',
       duration: 'Durée',
       group: 'Groupe',
       diff: 'Niveau',
@@ -339,7 +339,7 @@ formehead:{
   destination: 'Désert du Sahara, Ourika Valley  & Montagnes de l’Atlas',
   location: 'Au départ de Marrakech',
   phone: '+212 6 06 12 50 22',
-  email: 'hola@atlas-desierto.com',
+  email: 'contat@ourikavalleytours.com',
 
   paymentInfo: 'Paiements sécurisés via Stripe et PayPal. Annulation gratuite jusqu’à 24 heures avant l’expérience. 100 % des bénéfices sont directement reversés aux familles locales, sans intermédiaires.',
 
@@ -378,7 +378,7 @@ contact: {
   title: 'Salam ! Comment pouvons-nous vous aider à découvrir le Maroc ?',
   phoneTitle: 'WhatsApp / Téléphone',
   whatsappBtn: 'Écrivez-nous maintenant',
-  emailTitle: 'E-mail',
+  emailTitle: 'E-mail ',
   emailInfo: 'Nous répondons sous 1 minute, de 8 h à 21 h (heure du Maroc)',
   successTitle: 'Message envoyé ! Shukran !',
   successText: 'Nous vous répondrons très bientôt par e-mail ou WhatsApp.',
@@ -502,7 +502,7 @@ formehead: {
       bookNow: 'Reservar',
       viewAll: 'Ver todo',
       from: 'desde',
-      perPerson: '/persona',
+      perPerson: '/grupo',
       duration: 'Duración',
       group: 'Grupo',
       diff: 'Nivel',
@@ -545,7 +545,7 @@ formehead: {
   destination: 'Desierto del Sáhara y Montañas del Atlas',
   location: 'Desde Marrakech',
   phone: '+212 6 06 12 50 22',
-  email: 'hola@atlas-desierto.com',
+  email: 'contat@ourikavalleytours.com',
 
   paymentInfo: 'Pagos procesados de forma segura a través de Stripe y PayPal. Cancelación gratuita hasta 24 horas antes de la experiencia. El 100 % de los beneficios se destina directamente a las familias locales, sin intermediarios.',
 

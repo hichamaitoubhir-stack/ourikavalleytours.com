@@ -58,7 +58,7 @@ export default function Footer() {
                 {t.footer.halfDayTours}
               </Link>
 
-              <Link to="/full-day-tours" className="hover:text-white">
+              <Link to="/full-day-tours-from-marrakesh" className="hover:text-white">
                 {t.footer.fullDayTours}
               </Link>
 
@@ -66,9 +66,9 @@ export default function Footer() {
                 {t.footer.blog}
               </Link>
 
-              <Link to="/gallery" className="hover:text-white">
+              {/* <Link to="/gallery" className="hover:text-white">
                 {t.footer.gallery}
-              </Link>
+              </Link> */}
             </div>
           </div>
 
@@ -95,12 +95,12 @@ export default function Footer() {
                 </a>
               </div>
 
-              {/* <div className="flex gap-2">
+              <div className="flex gap-2">
                 <Mail className="w-4 h-4 mt-0.5 text-[#D9773A] shrink-0" />
                 <a href={`mailto:${t.footer.email}`} className="hover:text-white">
                   {t.footer.email}
                 </a>
-              </div> */}
+              </div>
             </div>
           </div>
 

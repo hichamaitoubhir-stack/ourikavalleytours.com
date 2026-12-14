@@ -87,10 +87,13 @@ OURIKA VALLEY TOURS  Customer
           <div className="rounded-[18px] bg-white border border-black/5 p-5">
             <div className="text-[12px] font-[800] uppercase tracking-wide text-[#8A7D6B] flex items-center gap-2">
               <Mail className="w-4 h-4 text-[#D9773A]" />
-              {t.contact.emailTitle}
+              {t.contact.emailTitle} 
+              
             </div>
 
-           
+           <div className="font-[600] mt-2">
+              contat@ourikavalleytours.com
+            </div>
 
             <div className="text-[12px] text-[#8A7D6B] mt-1">
               {t.contact.emailInfo}
