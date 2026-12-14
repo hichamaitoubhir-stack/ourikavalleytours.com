@@ -68,4 +68,20 @@
     <loc>https://ourikavalleytours.com/experiences/essaouira-full-day-coastal-trip-from-marrakech</loc>
   </url>
 
+   <!-- blog pages -->
+    <url>
+    <loc>https://ourikavalleytours.com/blog/ourika-valley-travel-guide</loc>
+    </url>
+    <url>
+    <loc>https://ourikavalleytours.com/blog/atlas-mountains-morocco</loc>
+    </url>
+    <url>
+    <loc>https://ourikavalleytours.com/blog/berber-culture-morocco</loc>
+    </url>
+    <url>
+    <loc>https://ourikavalleytours.com/blog/ait-ben-haddou-morocco-travel-guide</loc>
+    </url>
+
+
+
 </urlset>

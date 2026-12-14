@@ -132,7 +132,7 @@ export const dict: Record<Lang, any> = {
   destination: 'Sahara Desert, Ourika valley & Atlas Mountains',
   location: 'From Marrakech',
   phone: '+212 6 06 12 50 22',
-  email: 'contat@ourikavalleytours.com',
+  email: 'booking@ourikavalley.com',
 
   paymentInfo: 'Payments processed securely through Stripe and PayPal. Free cancellation up to 24 hours before your experience. 100% of profits go directly to local families, with no intermediaries.',
 
@@ -339,7 +339,7 @@ formehead:{
   destination: 'Désert du Sahara, Ourika Valley  & Montagnes de l’Atlas',
   location: 'Au départ de Marrakech',
   phone: '+212 6 06 12 50 22',
-  email: 'contat@ourikavalleytours.com',
+  email: 'booking@ourikavalley.com',
 
   paymentInfo: 'Paiements sécurisés via Stripe et PayPal. Annulation gratuite jusqu’à 24 heures avant l’expérience. 100 % des bénéfices sont directement reversés aux familles locales, sans intermédiaires.',
 
@@ -545,7 +545,8 @@ formehead: {
   destination: 'Desierto del Sáhara y Montañas del Atlas',
   location: 'Desde Marrakech',
   phone: '+212 6 06 12 50 22',
-  email: 'contat@ourikavalleytours.com',
+  email: 'booking@ourikavalley.com',
+ 
 
   paymentInfo: 'Pagos procesados de forma segura a través de Stripe y PayPal. Cancelación gratuita hasta 24 horas antes de la experiencia. El 100 % de los beneficios se destina directamente a las familias locales, sin intermediarios.',
 

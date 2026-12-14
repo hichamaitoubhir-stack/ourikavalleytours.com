@@ -92,7 +92,7 @@ OURIKA VALLEY TOURS  Customer
             </div>
 
            <div className="font-[600] mt-2">
-              contat@ourikavalleytours.com
+              booking@ourikavalley.com
             </div>
 
             <div className="text-[12px] text-[#8A7D6B] mt-1">
