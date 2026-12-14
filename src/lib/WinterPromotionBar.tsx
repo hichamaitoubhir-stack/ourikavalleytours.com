@@ -8,7 +8,7 @@ export default function WinterPromotionBar() {
   const [isVisible, setIsVisible] = useState(true);
 
   const messages = {
-    en: { title: "❄️ Winter offer: 30% OFF!", detail: "Our most booked tours from Marrakech.", button: "See offers" },
+    en: { title: " Winter offer: 30% OFF!", detail: "Our most booked tours from Marrakech.", button: "See offers" },
 fr: { title: "❄️ Offre d’hiver : -30 % !", detail: "Nos excursions les plus réservées depuis Marrakech.", button: "Voir les offres" },
 es: { title: "❄️ Oferta de invierno: ¡-30 %!", detail: "Nuestros tours más reservados desde Marrakech.", button: "Ver ofertas" },
   };
