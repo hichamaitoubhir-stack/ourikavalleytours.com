@@ -11,6 +11,11 @@ const pages = [
   'blog/ourika-valley-travel-guide',
   'experiences/setti-fatma-waterfalls-day-trip-from-marrakech',
   'experiences/three-valleys-day-trip-from-marrakech',
+
+  'experiences/3-day-merzouga-sahara-desert-tour-from-marrakech',
+  'experiences/ouarzazate-ait-ben-haddou-day-trip',
+  'experiences/atlas-mountains-day-hike-from-marrakech'
+
 ];
 
 for (const page of pages) {
