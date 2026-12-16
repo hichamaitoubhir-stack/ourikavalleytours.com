@@ -224,7 +224,7 @@ formehead:{
 
     hero: {
       badge: 'À 40 min de Marrakech • Haut Atlas',
-      title: 'Vallée d’Ourika,\nLà où l’Atlas Respire',
+      title: 'Vallée d’Ourika depuis Marrakech,\nLà où l’Atlas Respire',
       subtitle: 'Expériences berbères authentiques avec les familles qui façonnent ces terrasses depuis des siècles. Pas de folklore — de vraies cuisines, vrais sentiers.',
       ctaPrimary: 'Voir les expériences',
       ctaSecondary: 'Voir la vidéo',
@@ -236,7 +236,7 @@ formehead:{
     },
 
     headlines: {
-      travel: 'Voyagez sans vous presser, créez de vraies rencontres.',
+      travel: 'Voyagez sans vous presser,\n créez de vraies rencontres.',
       badge1: 'Excursions dans la vallée de l’Ourika • Randonnée dans le Haut Atlas • Activités près de Marrakech',
       badge2: 'Note moyenne de 4,94/5 sur plus de 2 400 voyageurs • ',
       experience: 'Expériences amazighes authentiques',
@@ -430,7 +430,7 @@ formehead: {
 
     hero: {
       badge: 'Aventura entre montañas y desierto • Marruecos',
-      title: 'Valle de Ourika,\nDonde el Atlas Respira',
+      title: 'Valle de Ourika desde Marrakech,\nDonde el Atlas Respira',
       subtitle: 'Experiencias bereberes auténticas con las familias que han dado forma a estas terrazas durante siglos. Sin montajes — cocinas reales, senderos reales.',
       ctaPrimary: 'Ver experiencias',
       ctaSecondary: 'Ver historia',
@@ -442,7 +442,7 @@ formehead: {
     },
 
     headlines: {
-      travel: 'Viaja sin prisas, crea conexiones reales.',
+      travel: 'Viaja sin prisas, \ncrea conexiones reales.',
       badge1: 'Excursiones al valle de Ourika • Senderismo en las montañas del Atlas • Qué hacer cerca de Marrakech',
       badge2: 'Valoración media de 4,94/5 entre más de 2.400 viajeros •',
       experience: 'Experiencias amazighes auténticas',
