@@ -39,7 +39,7 @@ export default function Logo() {
           <span className="text-[#1A3A2] text-[0.8em]  font-serif  mx-0.7">OURIKA VALLEY TOURS</span>  
         </div> 
         <div className="text-center text-[10px] tracking-[0.28em] uppercase font-[700] text-[#1A3A2] mt-1">
-         EST. 2014
+         EST. 2020
         </div>
       </div>
     </Link>

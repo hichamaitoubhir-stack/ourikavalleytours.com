@@ -17,7 +17,7 @@ const translations = {
           Trade name: OURIKA VALLEY TOURS<br />
           Responsible person: Hicham<br />
           Location: Ourika Valley, Morocco<br />
-          Email: booking@ourikavalley.com<br />
+          Email: booking@ourikavalleytours.com<br />
           Phone / WhatsApp: +212 606125022
         </>
       ],
@@ -50,7 +50,7 @@ const translations = {
           Nom commercial : OURIKA VALLEY TOURS<br />
           Responsable : Hicham<br />
           Localisation : Vallée de l'Ourika, Maroc<br />
-          E-mail : booking@ourikavalley.com<br />
+          E-mail : booking@ourikavalleytours.com<br />
           Téléphone / WhatsApp : +212 606125022
         </>
       ],
@@ -83,7 +83,7 @@ const translations = {
           Nombre comercial: OURIKA VALLEY TOURS<br />
           Responsable: Hicham<br />
           Ubicación: Valle de Ourika, Marruecos<br />
-          Correo electrónico: booking@ourikavalley.com<br />
+          Correo electrónico: booking@ourikavalleytours.com<br />
           Teléfono / WhatsApp: +212 606125022
         </>
       ],

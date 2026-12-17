@@ -181,8 +181,8 @@ export const experiences: Experience[] = [
   },
 
   // RATINGS & VISIBILITY
-  rating: 4.97,
-  reviewsCount: 312,
+  rating: 4.6,
+  reviewsCount: 46,
   featured: true,
   
 },
@@ -360,7 +360,7 @@ export const experiences: Experience[] = [
 
   // RATINGS & VISIBILITY
   rating: 4.46,
-  reviewsCount: 167,
+  reviewsCount: 33,
   featured: true,
 },
 
@@ -526,8 +526,8 @@ export const experiences: Experience[] = [
   },
 
   // RATINGS & VISIBILITY
-  rating: 4.96,
-  reviewsCount: 267,
+  rating: 4.5,
+  reviewsCount: 37,
   featured: true,
 },
 
@@ -694,8 +694,8 @@ export const experiences: Experience[] = [
   },
 
   // RATINGS & VISIBILITY
-  rating: 4.89,
-  reviewsCount: 421,
+  rating: 4.8,
+  reviewsCount: 161,
   featured: true,
 },
 
@@ -993,7 +993,7 @@ export const experiences: Experience[] = [
 
   // RATINGS & VISIBILITY
    rating: 4.80,
-  reviewsCount: 71,
+  reviewsCount: 91,
   featured: false,
 },
 
@@ -1493,7 +1493,7 @@ export const experiences: Experience[] = [
   },
 
   rating: 4.8,
-  reviewsCount: 600,
+  reviewsCount: 65,
   featured: false,
 },
 
@@ -1691,8 +1691,8 @@ export const experiences: Experience[] = [
     ]
   },
 
-  rating: 4.93,
-  reviewsCount: 134,
+  rating: 4.6,
+  reviewsCount: 34,
   featured: false,
 },
 
@@ -1919,8 +1919,8 @@ export const experiences: Experience[] = [
     ]
   },
 
-  rating: 4.93,
-  reviewsCount: 134,
+  rating: 4.83,
+  reviewsCount: 94,
   featured: true,
 },
 
@@ -2156,7 +2156,7 @@ export const experiences: Experience[] = [
  
 
   rating:  4.67, // Add genuine rating when available
-  reviewsCount:112, // Add genuine review count when available
+  reviewsCount:82, // Add genuine review count when available
   featured: true,
 },
 
@@ -2321,7 +2321,7 @@ export const experiences: Experience[] = [
     ]
   },
   rating: 4.7,
-  reviewsCount: 523,
+  reviewsCount: 53,
   featured: true,
 },
 
@@ -2563,8 +2563,8 @@ export const experiences: Experience[] = [
   },
 
   // RATINGS & VISIBILITY
-  rating: 4.66,
-  reviewsCount: 217,
+  rating: 4.69,
+  reviewsCount:17,
   featured: false,
 },
 
@@ -2823,8 +2823,8 @@ export const experiences: Experience[] = [
 
   
 
-  rating: 4.99,
-  reviewsCount:243 ,
+  rating: 4.8,
+  reviewsCount:113 ,
   featured: true,
 },
 
@@ -3074,8 +3074,8 @@ export const experiences: Experience[] = [
 
   
 
-  rating: 4.7,
-  reviewsCount: 743,
+  rating: 4.4,
+  reviewsCount: 23,
   featured: false,
 },
 

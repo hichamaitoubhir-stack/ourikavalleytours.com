@@ -394,7 +394,7 @@ function HomePage() {
   return (
     
     <main>
-      <WinterPromotionBar />
+      {/* <WinterPromotionBar /> */}
       {/* HERO */}
       <section className="relative max-w-[1280px] mx-auto px-6 lg:px-8 pt-2">
         <div className="relative rounded-[28px] md:rounded-[32px] overflow-hidden bg-[#1A3A2F] min-h-[720px] md:min-h-[88vh] flex items-end">
@@ -426,14 +426,14 @@ function HomePage() {
               <p className="text-[16px] lg:text-[18px] leading-[1.5] text-white/75 max-w-[48ch] mt-6">{t.hero.subtitle}</p>
               <div className="flex flex-wrap gap-3 mt-8">
                 <Link to="/experiences" className="h-12 px-7 rounded-full bg-[#FFFBF2] text-[#1A3A2F] font-[700] text-[14px] inline-flex items-center gap-2 hover:bg-white transition">{t.hero.ctaPrimary}<ArrowUpRight className="w-4 h-4"/></Link>
-                <a href="https://www.youtube.com/watch?v=GK8EHEZQlcE" target="_blank" className="h-12 px-6 rounded-full bg-white/10 backdrop-blur text-white border border-white/20 font-[600] text-[14px] inline-flex items-center gap-2 hover:bg-white/15 transition"><span className="w-7 h-7 rounded-full bg-white text-[#1A3A2F] grid place-items-center"><Play className="w-3.5 h-3.5 fill-[#1A3A2F] ml-[1px]"/></span>{t.hero.ctaSecondary}</a>
+                {/* <a href="https://www.youtube.com/watch?v=GK8EHEZQlcE" target="_blank" className="h-12 px-6 rounded-full bg-white/10 backdrop-blur text-white border border-white/20 font-[600] text-[14px] inline-flex items-center gap-2 hover:bg-white/15 transition"><span className="w-7 h-7 rounded-full bg-white text-[#1A3A2F] grid place-items-center"><Play className="w-3.5 h-3.5 fill-[#1A3A2F] ml-[1px]"/></span>{t.hero.ctaSecondary}</a> */}
               </div>
             </div>
             <div className="lg:justify-self-end w-full lg:max-w-[360px]">
               <div className="rounded-[20px] bg-white/10 backdrop-blur-xl border border-white/15 p-5 text-white">
                 <div className="flex items-center gap-3 mb-4">
                   <img src="/images/Setti Fadma -ourika valley - Seven waterfalls/ourika-valley-waterfalls-mountains-hiking-camel-ridingtours.avif" alt="host" className="w-10 h-10 rounded-full object-cover"/>
-                  <div><div className="text-[13px] font-[700] tracking-tight">Organized by local families</div><div className="text-[11px] text-white/60">Local guides • Since 2014</div></div>
+                  <div><div className="text-[13px] font-[700] tracking-tight">Organized by local families</div><div className="text-[11px] text-white/60">Local guides • Since 2020</div></div>
                 </div>
                 <div className="grid grid-cols-3 gap-3">
                   {t.hero.stats.map((s:any,i:number)=>(
@@ -487,11 +487,11 @@ function HomePage() {
           <div className="relative">
             <img src="/images/ourika valley tours and excursions/atlas-mountains-berber-village-landscape.png" alt="Berber village" className="rounded-[28px] aspect-[4/3] object-cover w-full" loading="lazy"/>
             <div className="absolute -bottom-6 -right-6 bg-[#FFFBF2] rounded-[20px] p-4 border border-black/5 shadow-[0_20px_50px_rgba(0,0,0,0.12)] max-w-[240px]">
-              <div className="flex items-center gap-2 text-[11px] font-[800] uppercase tracking-wide text-[#D9773A]"><Heart className="w-4 h-4"/> Community Impact</div>
+              <div className="flex items-center gap-2 text-[11px] font-[800] uppercase tracking-wide text-[#D9773A]"><Heart className="w-4 h-4"/> Book With Confidence</div>
               <div className="grid grid-cols-3 gap-2 mt-3 text-center">
-                <div><div className="font-display text-[20px] font-[700]">27</div><div className="text-[10px] text-[#8A7D6B]">families</div></div>
-                <div><div className="font-display text-[20px] font-[700]">€182k</div><div className="text-[10px] text-[#8A7D6B]">to locals</div></div>
-                <div><div className="font-display text-[20px] font-[700]">100%</div><div className="text-[10px] text-[#8A7D6B]">direct</div></div>
+                <div><div className="font-display text-[20px] font-[700]">2020</div><div className="text-[10px] text-[#8A7D6B]">hosting since</div></div>
+                <div><div className="font-display text-[20px] font-[700]">24h</div><div className="text-[10px] text-[#8A7D6B]">free cancellation</div></div>
+                <div><div className="font-display text-[20px] font-[700]">Pickup</div><div className="text-[10px] text-[#8A7D6B]">Marrakech</div></div>
               </div>
             </div>
           </div>
@@ -635,7 +635,7 @@ function HomePage() {
   {t.section3.fullDay.titleSec.split(',')[0]},<br />
   {t.section3.fullDay.titleSec.split(',')[1]?.trim()}
 </h2>
-            <div className="flex items-center gap-2 text-[13px]"><span className="w-8 h-8 rounded-full bg-[#1A3A2F] text-white grid place-items-center"><Star className="w-4 h-4 fill-white"/></span>4.94/5 from 2,400+ reviews on Google</div>
+            <div className="flex items-center gap-2 text-[13px]"><span className="w-8 h-8 rounded-full bg-[#1A3A2F] text-white grid place-items-center"><Star className="w-4 h-4 fill-white"/></span>4.5 on Google</div>
           </div>
           <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-4 mt-10">
             {reviewsData.map((r,i)=>(

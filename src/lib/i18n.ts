@@ -17,21 +17,21 @@ export const dict: Record<Lang, any> = {
 
     hero: {
       badge: '40 min from Marrakech • Atlas Mountains ',
-     title: 'Ourika Valley from Marrakesh,\nWhere the Atlas Breathes',
+     title: 'Ourika Valley from Marrakech,\nWhere the Atlas Breathes',
       subtitle: 'Authentic Berber experiences with the families who have shaped these terraces for centuries. No staged tours — just real kitchens, real trails, real welcome.',
       ctaPrimary: 'Explore Experiences',
       ctaSecondary: 'Watch Story',
       stats: [
-        { k: '4.9/5', v: '2,400+ reviews' },
+        { k: '4.5',  v: '200+ reviews'},
         { k: '100%', v: 'Local families' },
-        { k: 'Since 2014', v: 'Community-led' },
+        { k: 'Since 2020', v: 'Community-led' },
       ],
     },
 
     headlines: {
       travel: 'Travel at your own pace.\nDiscover the best of Marrakech.',
       badge1: 'Ourika Valley excursions • Atlas Mountains hiking • Things to do near Marrakech',
-      badge2: 'Average rating of 4.94/5 from over 2,400 travelers • ',
+      badge2: 'Average rating of 4.5 from over 500 travelers • ',
       experience: 'Authentic Amazigh Experiences',
       description: "Discover Morocco's authentic Amazigh (Berber) culture through traditional cooking, ancient mountain trails, homemade bread and unforgettable encounters with local families in the Ourika Valley and Atlas Mountains.",
     },
@@ -132,7 +132,7 @@ export const dict: Record<Lang, any> = {
   destination: 'Sahara Desert, Ourika valley & Atlas Mountains',
   location: 'From Marrakech',
   phone: '+212 6 06 12 50 22',
-  email: 'booking@ourikavalley.com',
+  email: 'booking@ourikavalleytours.com',
 
   paymentInfo: 'Payments processed securely through Stripe and PayPal. Free cancellation up to 24 hours before your experience. 100% of profits go directly to local families, with no intermediaries.',
 
@@ -229,16 +229,16 @@ formehead:{
       ctaPrimary: 'Voir les expériences',
       ctaSecondary: 'Voir la vidéo',
       stats: [
-        { k: '4.9/5', v: '2400+ avis' },
+        { k: '4.5', v: '200+ avis' },
         { k: '100%', v: 'Familles locales' },
-        { k: 'Depuis 2014', v: 'Communautaire' },
+        { k: 'Depuis 2020', v: 'Communautaire' },
       ],
     },
 
     headlines: {
       travel: 'Voyagez sans vous presser,\n créez de vraies rencontres.',
       badge1: 'Excursions dans la vallée de l’Ourika • Randonnée dans le Haut Atlas • Activités près de Marrakech',
-      badge2: 'Note moyenne de 4,94/5 sur plus de 2 400 voyageurs • ',
+      badge2: 'Note moyenne de 4,5 sur plus de 500 voyageurs • ',
       experience: 'Expériences amazighes authentiques',
       description: 'Découvrez la culture amazighe (berbère) authentique du Maroc à travers la cuisine traditionnelle, les anciens sentiers de montagne, le pain fait maison et des rencontres inoubliables avec les familles locales de la vallée de l’Ourika et du Haut Atlas.',
     },
@@ -339,7 +339,7 @@ formehead:{
   destination: 'Désert du Sahara, Ourika Valley  & Montagnes de l’Atlas',
   location: 'Au départ de Marrakech',
   phone: '+212 6 06 12 50 22',
-  email: 'booking@ourikavalley.com',
+  email: 'booking@ourikavalleytours.com',
 
   paymentInfo: 'Paiements sécurisés via Stripe et PayPal. Annulation gratuite jusqu’à 24 heures avant l’expérience. 100 % des bénéfices sont directement reversés aux familles locales, sans intermédiaires.',
 
@@ -435,16 +435,16 @@ formehead: {
       ctaPrimary: 'Ver experiencias',
       ctaSecondary: 'Ver historia',
       stats: [
-        { k: '4.9/5', v: '2400+ reseñas' },
+        { k: '4.5', v: '200+ reseñas' },
         { k: '100%', v: 'Familias locales' },
-        { k: 'Desde 2014', v: 'Comunitario' },
+        { k: 'Desde 2020', v: 'Comunitario' },
       ],
     },
 
     headlines: {
       travel: 'Viaja sin prisas, \ncrea conexiones reales.',
       badge1: 'Excursiones al valle de Ourika • Senderismo en las montañas del Atlas • Qué hacer cerca de Marrakech',
-      badge2: 'Valoración media de 4,94/5 entre más de 2.400 viajeros •',
+      badge2: 'Valoración media de 4,5 entre más de 500 viajeros •',
       experience: 'Experiencias amazighes auténticas',
       description: 'Descubre la auténtica cultura amazigh (bereber) de Marruecos a través de la cocina tradicional, antiguos senderos de montaña, pan casero y encuentros inolvidables con familias locales en el valle de Ourika y las montañas del Atlas.',
     },
@@ -545,7 +545,7 @@ formehead: {
   destination: 'Desierto del Sáhara y Montañas del Atlas',
   location: 'Desde Marrakech',
   phone: '+212 6 06 12 50 22',
-  email: 'booking@ourikavalley.com',
+  email: 'booking@ourikavalleytours.com',
  
 
   paymentInfo: 'Pagos procesados de forma segura a través de Stripe y PayPal. Cancelación gratuita hasta 24 horas antes de la experiencia. El 100 % de los beneficios se destina directamente a las familias locales, sin intermediarios.',

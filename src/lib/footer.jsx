@@ -31,7 +31,7 @@ export default function Footer() {
             </p>
 
             <div className="flex gap-2 mt-6">
-              {[Instagram, Facebook, Youtube].map((I, i) => (
+              {[Instagram].map((I, i) => (
                 <a
                   key={i}
                   href="#"
