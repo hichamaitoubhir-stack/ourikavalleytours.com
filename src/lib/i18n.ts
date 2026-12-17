@@ -129,14 +129,14 @@ export const dict: Record<Lang, any> = {
   blog: 'Travel Journal',
   gallery: 'Gallery',
 
-  destination: 'Sahara Desert, Ourika valley & Atlas Mountains',
-  location: 'From Marrakech',
+  destination: 'Ourika valley | Atlas Mountains',
+  location: '',
   phone: '+212 6 06 12 50 22',
   email: 'booking@ourikavalleytours.com',
 
   paymentInfo: 'Payments processed securely through Stripe and PayPal. Free cancellation up to 24 hours before your experience. 100% of profits go directly to local families, with no intermediaries.',
 
-  legal: '© 2026 Ourika Valley Tours.',
+  legal: '© 2026 Ourika Valley Tours. All rights reserved.',
 },
    fullDayPage: {
   badge: 'Full-day tours • 8 hours • Authentic Immersion • All meals',
@@ -336,14 +336,14 @@ formehead:{
   blog: 'Carnet de voyage',
   gallery: 'Galerie',
 
-  destination: 'Désert du Sahara, Ourika Valley  & Montagnes de l’Atlas',
-  location: 'Au départ de Marrakech',
+  destination: ' Ourika Vallée  & Les  Montagnes de l’Atlas',
+  location: '',
   phone: '+212 6 06 12 50 22',
   email: 'booking@ourikavalleytours.com',
 
   paymentInfo: 'Paiements sécurisés via Stripe et PayPal. Annulation gratuite jusqu’à 24 heures avant l’expérience. 100 % des bénéfices sont directement reversés aux familles locales, sans intermédiaires.',
 
-  legal: '© 2026 Ourika Valley Tours.. Créé au cœur de l’Atlas.',
+  llegal: '© 2026 Ourika Valley Tours. Tous droits réservés.',
 },
    fullDayPage: {
         badge: 'Excursions à la journée • 8 heures • Immersion authentique • Tous les repas',
@@ -542,15 +542,15 @@ formehead: {
   blog: 'Diario de viaje',
   gallery: 'Galería',
 
-  destination: 'Desierto del Sáhara y Montañas del Atlas',
-  location: 'Desde Marrakech',
+  destination: 'Ourika valle | Atlas montañas  ',
+  location: '',
   phone: '+212 6 06 12 50 22',
   email: 'booking@ourikavalleytours.com',
  
 
   paymentInfo: 'Pagos procesados de forma segura a través de Stripe y PayPal. Cancelación gratuita hasta 24 horas antes de la experiencia. El 100 % de los beneficios se destina directamente a las familias locales, sin intermediarios.',
 
-  legal: '© 2026 Ourika Valley Tours.. Creado en el corazón del Atlas.',
+  legal: '© 2026 Ourika Valley Tours. Todos los derechos reservados.',
 },
     fullDayPage: {
       badge: 'Excursiones de día completo • 8 horas • Inmersión auténtica • Todas las comidas',
@@ -559,7 +559,7 @@ formehead: {
 },
     saharaPage :{
       badge :'Excursiones • 8 h a 72 h • Inmersión auténtica • Comidas y transporte incluidos',
-      title :'Excursiones al desiertomedio día, día completo y 3 días',
+      title :'Excursiones al desierto medio día, día completo y 3 días',
       description :'Descubre la magia del Sáhara, sus dunas doradas y la auténtica esencia de Marruecos con nuestras inolvidables excursiones por el desierto.',
 },
   halfDaypage :{
