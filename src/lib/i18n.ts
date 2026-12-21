@@ -134,7 +134,7 @@ export const dict: Record<Lang, any> = {
   phone: '+212 6 06 12 50 22',
   email: 'booking@ourikavalleytours.com',
 
-  paymentInfo: 'Payments processed securely through Stripe and PayPal. Free cancellation up to 24 hours before your experience. 100% of profits go directly to local families, with no intermediaries.',
+  paymentInfo: 'Payments processed securely through Stripe and PayPal. Free cancellation up to 24 hours before your experience. Your booking directly supports local families, with no intermediaries.',
 
   legal: '© 2026 Ourika Valley Tours. All rights reserved.',
 },
@@ -341,7 +341,7 @@ formehead:{
   phone: '+212 6 06 12 50 22',
   email: 'booking@ourikavalleytours.com',
 
-  paymentInfo: 'Paiements sécurisés via Stripe et PayPal. Annulation gratuite jusqu’à 24 heures avant l’expérience. 100 % des bénéfices sont directement reversés aux familles locales, sans intermédiaires.',
+  paymentInfo: 'Paiements sécurisés via Stripe et PayPal. Annulation gratuite jusqu’à 24 heures avant l’expérience. Votre réservation soutient directement les familles locales., sans intermédiaires.',
 
   llegal: '© 2026 Ourika Valley Tours. Tous droits réservés.',
 },
@@ -548,7 +548,7 @@ formehead: {
   email: 'booking@ourikavalleytours.com',
  
 
-  paymentInfo: 'Pagos procesados de forma segura a través de Stripe y PayPal. Cancelación gratuita hasta 24 horas antes de la experiencia. El 100 % de los beneficios se destina directamente a las familias locales, sin intermediarios.',
+  paymentInfo: 'Pagos procesados de forma segura a través de Stripe y PayPal. Cancelación gratuita hasta 24 horas antes de la experiencia. Tu reserva apoya directamente a las familias locales., sin intermediarios.',
 
   legal: '© 2026 Ourika Valley Tours. Todos los derechos reservados.',
 },
