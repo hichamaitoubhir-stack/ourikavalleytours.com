@@ -41,7 +41,7 @@ const pages = [
   'blog/atlas-mountains-morocco',
 
   //Contact
-  'https://ourikavalleytours.com/contact'
+  'contact'
 
 ];
 
