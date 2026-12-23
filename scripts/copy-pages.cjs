@@ -46,11 +46,15 @@ const template = fs.readFileSync(path.join(outDir, 'index.html'), 'utf8');
 for (const [slug, name, description] of pages) {
   const url = `${site}/${slug}`;
   const title = `${name} | Ourika Valley Tours`;
+    const file = `${slug.split('/').pop()}.jpg`;
+  const image = fs.existsSync(path.join(outDir, 'share', file)) ? file : 'default.jpg';
 
   const tags = `<link rel="canonical" href="${url}">
 <meta property="og:title" content="${title}">
 <meta property="og:description" content="${description}">
 <meta property="og:url" content="${url}">
+<meta property="og:image" content="${site}/share/${image}">
+<meta name="twitter:card" content="summary_large_image">
 </head>`;
 
   const html = template
