@@ -1,4 +1,3 @@
-
 const fs = require('fs');
 const path = require('path');
 
@@ -46,7 +45,7 @@ const template = fs.readFileSync(path.join(outDir, 'index.html'), 'utf8');
 for (const [slug, name, description] of pages) {
   const url = `${site}/${slug}`;
   const title = `${name} | Ourika Valley Tours`;
-    const file = `${slug.split('/').pop()}.jpg`;
+  const file = `${slug.split('/').pop()}.jpg`;
   const image = fs.existsSync(path.join(outDir, 'share', file)) ? file : 'default.jpg';
 
   const tags = `<link rel="canonical" href="${url}">
@@ -76,3 +75,33 @@ for (const [slug, name, description] of pages) {
 
   console.log('created', target);
 }
+
+// Homepage
+const homeTitle = 'Ourika Valley Tours | Atlas Mountains & Morocco Experiences';
+const homeDescription = 'Authentic Ourika Valley tours 40 min from Marrakech: Berber village visits, cooking classes, Atlas hikes and waterfalls. Book direct with locals.';
+
+const links = pages
+  .map(([slug, name]) => `<li><a href="/${slug}">${name}</a></li>`)
+  .join('\n');
+
+const homeTags = `<link rel="canonical" href="${site}/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="${homeTitle}">
+<meta property="og:description" content="${homeDescription}">
+<meta property="og:url" content="${site}/">
+<meta property="og:image" content="${site}/share/default.jpg">
+<meta name="twitter:card" content="summary_large_image">
+</head>`;
+
+const home = template
+  .replace(/<meta[^>]*name="description"[^>]*>/, () => `<meta name="description" content="${homeDescription}">`)
+  .replace('</head>', () => homeTags)
+  .replace(/<div id="root">\s*<\/div>/, () => `<div id="root">
+<h1>Ourika Valley Tours from Marrakech</h1>
+<p>${homeDescription}</p>
+<h2>Our tours and travel guides</h2>
+<ul>${links}</ul>
+</div>`);
+
+fs.writeFileSync(path.join(outDir, 'index.html'), home);
+console.log('updated homepage');

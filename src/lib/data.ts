@@ -572,13 +572,17 @@ export const experiences: Experience[] = [
     '/images/Setti Fadma -ourika valley - Seven waterfalls/ourika-valley-waterfalls-mountains-hiking-snacks.avif',
       '/images/Setti Fadma -ourika valley - Seven waterfalls/setti-fatma-mountain-hiking-trail-pick-from-marrakesh.png',
     '/images/Setti Fadma -ourika valley - Seven waterfalls/ourika_valley_mountains.png',
+    '/images/Setti Fadma -ourika valley - Seven waterfalls/ourika-valley-road-artisanat-first-waterfall-hike.webp',
     '/images/Setti Fadma -ourika valley - Seven waterfalls/ourika-valley-waterfalls-atlas-mountains.jpg.jpg',
+    '/images/Setti Fadma -ourika valley - Seven waterfalls/ourika-valley-camel-riding-river.webp',
     '/images/Setti Fadma -ourika valley - Seven waterfalls/setti-fatma-seven-waterfalls-ourika-valley.jpg',
     '/images/Setti Fadma -ourika valley - Seven waterfalls/ourika-valley-waterfalls-mountains-hiking-berber-village.jpeg',
     '/images/Setti Fadma -ourika valley - Seven waterfalls/ourika-valley-waterfalls-mountains-hiking-camel-riding.jpeg',
     '/images/Setti Fadma -ourika valley - Seven waterfalls/ourika-valley-waterfalls-mountains-hiking-camel-ridingtours.avif',
       '/images/Setti Fadma -ourika valley - Seven waterfalls/ourika-valley-waterfalls-mountains-hiking-group.avif',       
-      '/images/Setti Fadma -ourika valley - Seven waterfalls/ourika-valley-waterfalls-mountains-hiking-to-waterfalls.avif'
+      '/images/Setti Fadma -ourika valley - Seven waterfalls/ourika-valley-waterfalls-mountains-hiking-to-waterfalls.avif',
+      '/images/Setti Fadma -ourika valley - Seven waterfalls/ourika-valley-road-artisanat-shops-mountains.webp',
+      
   ],
 
   // HIGHLIGHTS
