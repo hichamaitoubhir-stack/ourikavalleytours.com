@@ -461,7 +461,7 @@ function HomePage() {
     <Leaf className="w-4 h-4" /> {t.headlines.experience}
   </div>
 
-  <h2 className="font-display text-[36px] lg:text-[52px] font-[620] leading-[0.95] tracking-[-0.03em] mt-3 whitespace-pre-line">
+  <h2 className="font-display text-[36px] lg:text-[42px] font-[620] leading-[0.95] tracking-[-0.03em] mt-3 whitespace-pre-line">
   {t.headlines.travel}
 </h2>
 </div>

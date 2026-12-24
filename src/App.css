@@ -20,7 +20,7 @@
 /* Homepage, header and internal page containers */
 [class~="max-w-[1280px]"],
 [class~="max-w-[1440px]"] {
-  width: 95%;
+  width: 87%;
   max-width: 1700px;
   margin-left: auto;
   margin-right: auto;
