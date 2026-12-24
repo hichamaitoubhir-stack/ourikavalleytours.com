@@ -1,3 +1,6 @@
+
+
+
 @keyframes shine {
   0% {
     transform: translateX(-150%);
@@ -8,24 +11,33 @@
   }
 }
 
-@media (min-width: 1024px) {
-  #root {
+/* Global website width */
+#root {
+  width: 100%;
+  overflow-x: hidden;
+}
+
+/* Homepage, header and internal page containers */
+[class~="max-w-[1280px]"],
+[class~="max-w-[1440px]"] {
+  width: 95%;
+  max-width: 1700px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* Tablet */
+@media (max-width: 1024px) {
+  [class~="max-w-[1280px]"],
+  [class~="max-w-[1440px]"] {
     width: 90%;
-    margin: 0 auto;
   }
 }
 
-@media (max-width: 1023px) {
-  #root {
-    width: 100%;
-  }
-}
-
-@keyframes shine {
-  0% {
-    left: -50%;
-  }
-  100% {
-    left: 150%;
+/* Mobile */
+@media (max-width: 640px) {
+  [class~="max-w-[1280px]"],
+  [class~="max-w-[1440px]"] {
+    width: 94%;
   }
 }

@@ -29,6 +29,7 @@ import  Footer  from './lib/footer';
 import BookingWidget from "./lib/BookingWidget";
 import  ContactPage from './lib/contactpage';
 import Blog from "./blog/Blog";
+import './app.css';
 
 
 
@@ -421,7 +422,7 @@ function HomePage() {
           
             <div>
               {/* <h1 className="font-display text-[42px] lg:text-[72px] font-[640] leading-[0.9] tracking-[-0.04em] text-white whitespace-pre-line">{t.hero.title}</h1> */}
-               <h1 className="font-display text-[clamp(2.5rem,9vw,4.5rem)] lg:text-[72px] font-[640] leading-[0.98] tracking-[-0.04em] text-white whitespace-pre-line">{t.hero.title}</h1>
+               <h1 className="font-display text-[clamp(2rem,9vw,4.5rem)] lg:text-[55px] font-[640] leading-[0.98] tracking-[-0.04em] text-white whitespace-pre-line">{t.hero.title}</h1>
               
               <p className="text-[16px] lg:text-[18px] leading-[1.5] text-white/75 max-w-[48ch] mt-6">{t.hero.subtitle}</p>
               <div className="flex flex-wrap gap-3 mt-8">

@@ -29,6 +29,7 @@ export type Experience = {
 export const experiences: Experience[] = [
 
   //cooking class
+
 {
   // BASIC INFORMATION
   id: 'cooking-class',
@@ -37,19 +38,21 @@ export const experiences: Experience[] = [
   title: {
     en: 'Traditional Moroccan Cooking Class',
     fr: 'Cours de cuisine marocaine traditionnelle',
-    es: 'Clase de cocina marroquí con Youssef y su madre',
+    es: 'Clase de cocina marroquí tradicional',
   },
 
   shortDesc: {
-    en: 'Learn to cook tagine & couscous with a Berber mama in her mountain home',
-    fr: 'Apprenez à cuisiner le tagine et le couscous chez une maman berbère',
-    es: 'Aprende a cocinar tajine y cuscús con una mamá bereber',
+    en: 'Discover the secrets of Moroccan cuisine and prepare traditional tagine and couscous in a welcoming Amazigh family home.',
+    fr: 'Découvrez les secrets de la cuisine marocaine et préparez un tajine et un couscous traditionnels dans une chaleureuse maison familiale amazighe.',
+    es: 'Descubre los secretos de la cocina marroquí y prepara un tajín y un cuscús tradicionales en un acogedor hogar familiar amazigh.',
   },
 
   longDesc: {
-    en: 'Step into Fatima’s kitchen — stone walls, wood fire, the scent of cumin and preserved lemon. Over 3 hours, you’ll shop the tiny Ourika market, pound spices in a brass mortar, slow-cook a chicken tagine with olives, and roll couscous by hand. It ends around a low table with mint tea, stories, and far too much food.',
-    fr: 'Entrez dans la cuisine de Fatima — murs en pierre, feu de bois, parfum de cumin et citron confit. 3h pour acheter au marché, piler les épices, mijoter un tajine et rouler le couscous à la main.',
-    es: 'Entra en la cocina de Fatima — muros de piedra, fuego de leña, aroma a comino y limón. 3 horas para comprar en el mercado, moler especias y cocinar tajine.',
+    en: 'Discover the authentic flavors of Morocco through a hands-on cooking experience in a traditional Amazigh home in the Ourika Valley. Begin by exploring the local market or a village shop to select fresh seasonal ingredients, aromatic herbs and traditional spices. Then step into a welcoming family kitchen, where you will learn how to prepare classic Moroccan dishes, from slowly cooked tagine to traditional couscous. Discover local cooking techniques, prepare fresh ingredients and enjoy the aromas of Moroccan home cooking. After the class, sit together and enjoy the meal you have prepared, accompanied by freshly brewed Moroccan mint tea. More than just a cooking lesson, this is an opportunity to experience Amazigh hospitality, local traditions and everyday life in the Atlas Mountains.',
+
+    fr: 'Découvrez les saveurs authentiques du Maroc à travers un atelier de cuisine participatif dans une maison amazighe traditionnelle de la vallée de l’Ourika. Commencez par découvrir le marché local ou une petite épicerie du village afin de choisir des produits frais de saison, des herbes aromatiques et des épices traditionnelles. Rejoignez ensuite une cuisine familiale chaleureuse pour apprendre à préparer des plats marocains emblématiques, du tajine mijoté au couscous traditionnel. Découvrez les techniques culinaires locales, préparez les ingrédients et profitez des délicieux parfums de la cuisine marocaine. À la fin de l’atelier, partagez le repas que vous aurez préparé ensemble, accompagné d’un thé à la menthe marocain. Bien plus qu’un simple cours de cuisine, c’est une belle occasion de découvrir l’hospitalité amazighe, les traditions locales et la vie quotidienne dans les montagnes de l’Atlas.',
+
+    es: 'Descubre los auténticos sabores de Marruecos a través de una experiencia práctica de cocina en una casa tradicional amazigh del valle de Ourika. Comienza explorando el mercado local o una pequeña tienda del pueblo para elegir productos frescos de temporada, hierbas aromáticas y especias tradicionales. Después, entra en una acogedora cocina familiar donde aprenderás a preparar algunos de los platos más representativos de Marruecos, desde un tajín cocinado lentamente hasta el tradicional cuscús. Descubre las técnicas culinarias locales, prepara los ingredientes y disfruta de los aromas de la cocina marroquí casera. Al terminar, comparte la comida que habrás preparado, acompañada de un auténtico té marroquí a la menta. Más que una simple clase de cocina, es una oportunidad para descubrir la hospitalidad amazigh, las tradiciones locales y la vida cotidiana en las montañas del Atlas.',
   },
 
   // EXPERIENCE DETAILS
@@ -64,39 +67,44 @@ export const experiences: Experience[] = [
 
   gallery: [
     '/images/Traditional berber cooking class/moroccan-tagine-cooking-over-fire.jpg',
-     
-      '/images/Traditional berber cooking class/amazigh-woman-preparing-moroccan-food.jpg',
-      '/images/Traditional berber cooking class/moroccan-tagine-cooking-over-fire.jpg',
-      '/images/Traditional berber cooking class/fresh-ingredients-traditional-berber-cuisine.jpg',
-      '/images/Traditional berber cooking class/homemade-moroccan-bread-berber-village.jpg',
-      '/images/Traditional berber cooking class/authentic-berber-cooking-experience-ourika.jpg',
-       '/images/Traditional berber cooking class/authentic-berber-cooking-in-berber-house.jpg',
+    '/images/Traditional berber cooking class/amazigh-woman-preparing-moroccan-food.jpg',
+    '/images/Traditional berber cooking class/fresh-ingredients-traditional-berber-cuisine.jpg',
+    '/images/Traditional berber cooking class/homemade-moroccan-bread-berber-village.jpg',
+    '/images/Traditional berber cooking class/authentic-berber-cooking-experience-ourika.jpg',
+    '/images/Traditional berber cooking class/authentic-berber-cooking-in-berber-house.jpg',
+    '/images/Traditional berber cooking class/moroccan-tagine-cooking-over-fire.jpg'
   ],
 
   // HIGHLIGHTS
   highlights: {
     en: [
-      'Local market visit (Mondays & Thursdays)',
-      'Hands-on Moroccan cooking',
-      'Traditional Berber dishes',
-      '20-minute village walk',
+      'Explore a traditional local market (Mondays and Thursdays)',
+      'Hands-on Moroccan cooking experience',
+      'Learn to prepare traditional tagine and couscous',
+      'Discover local ingredients, herbs and spices',
+      'Enjoy a traditional meal with Moroccan mint tea',
       'Meet a local family and discover Amazigh culture',
+      'Enjoy a 20-minute walk through a traditional village',
     ],
 
     fr: [
-      'Visite du marché (lundis et jeudis)',
-      'Atelier de cuisine marocaine',
-      'Plats traditionnels berbères',
-      'Balade de 20 minutes dans le village',
+      'Découverte du marché local (lundis et jeudis)',
+      'Atelier pratique de cuisine marocaine',
+      'Apprentissage de la préparation du tajine et du couscous',
+      'Découverte des ingrédients, herbes et épices locales',
+      'Dégustation du repas préparé avec un thé à la menthe',
       'Rencontre avec une famille locale et découverte de la culture amazighe',
+      'Balade de 20 minutes dans un village traditionnel',
     ],
 
     es: [
-      'Visita al mercado (lunes y jueves)',
-      'Taller práctico de cocina marroquí',
-      'Platos tradicionales bereberes',
-      'Paseo de 20 minutos por el pueblo',
+      'Visita al mercado local (lunes y jueves)',
+      'Experiencia práctica de cocina marroquí',
+      'Aprende a preparar tajín y cuscús tradicionales',
+      'Descubre ingredientes, hierbas y especias locales',
+      'Disfruta de la comida preparada con té marroquí a la menta',
       'Conoce a una familia local y descubre la cultura amazigh',
+      'Paseo de 20 minutos por un pueblo tradicional',
     ],
   },
 
@@ -106,15 +114,15 @@ export const experiences: Experience[] = [
       time: '10:00',
 
       title: {
-        en: 'Market & Garden Visit',
-        fr: 'Marché et jardin',
-        es: 'Mercado y huerto',
+        en: 'Local Market & Fresh Ingredients',
+        fr: 'Marché local et produits frais',
+        es: 'Mercado local e ingredientes frescos',
       },
 
       desc: {
-        en: 'Pick fresh herbs and seasonal vegetables. On Mondays and Thursdays, visit the local weekly market. On other days, shop at a traditional village store.',
-        fr: 'Cueillez des herbes fraîches et des légumes de saison. Les lundis et jeudis, visitez le marché hebdomadaire local. Les autres jours, faites vos achats dans une petite épicerie du village.',
-        es: 'Recoge hierbas frescas y verduras de temporada. Los lunes y jueves visitaremos el mercado semanal. Los demás días, compraremos en una pequeña tienda del pueblo.',
+        en: 'Start your experience by selecting fresh seasonal vegetables, herbs and spices. On Mondays and Thursdays, explore the traditional weekly market. On other days, visit a local village shop and discover the ingredients used in everyday Moroccan cooking.',
+        fr: 'Commencez votre expérience en choisissant des légumes frais de saison, des herbes aromatiques et des épices. Les lundis et jeudis, découvrez le marché hebdomadaire traditionnel. Les autres jours, visitez une petite épicerie locale et découvrez les ingrédients utilisés dans la cuisine marocaine quotidienne.',
+        es: 'Comienza la experiencia seleccionando verduras frescas de temporada, hierbas aromáticas y especias. Los lunes y jueves descubrirás el mercado semanal tradicional. Los demás días visitarás una pequeña tienda local para conocer los ingredientes utilizados en la cocina marroquí.',
       },
     },
 
@@ -122,15 +130,15 @@ export const experiences: Experience[] = [
       time: '11:00',
 
       title: {
-        en: 'Village Walk & Cooking Class',
-        fr: 'Balade au village et atelier cuisine',
-        es: 'Paseo por el pueblo y clase de cocina',
+        en: 'Village Walk & Traditional Cooking Class',
+        fr: 'Promenade dans le village et atelier de cuisine',
+        es: 'Paseo por el pueblo y clase de cocina tradicional',
       },
 
       desc: {
-        en: 'Enjoy a 20-minute walk through the village and discover local traditions and daily life. Then, Youssef and his mother will welcome you into their Berber home for an authentic Moroccan cooking experience.',
-        fr: 'Profitez d’une balade de 20 minutes dans le village pour découvrir les traditions et la vie locale. Ensuite, Youssef et sa mère vous accueilleront dans leur maison berbère pour une authentique expérience de cuisine marocaine.',
-        es: 'Disfruta de un paseo de 20 minutos por el pueblo para descubrir las tradiciones y la vida local. Después, Youssef y su madre te recibirán en su casa bereber para vivir una auténtica experiencia de cocina marroquí.',
+        en: 'Enjoy a relaxing 20-minute walk through the village and discover local architecture, traditions and daily life. Then enter a welcoming Amazigh family home and take part in a hands-on cooking class. Learn to prepare traditional Moroccan dishes, discover local cooking techniques and experience the warmth of family hospitality.',
+        fr: 'Profitez d’une agréable promenade de 20 minutes dans le village pour découvrir l’architecture locale, les traditions et la vie quotidienne. Entrez ensuite dans une maison familiale amazighe chaleureuse et participez à un atelier de cuisine. Apprenez à préparer des plats marocains traditionnels, découvrez les techniques culinaires locales et profitez de l’hospitalité familiale.',
+        es: 'Disfruta de un agradable paseo de 20 minutos por el pueblo para descubrir la arquitectura local, las tradiciones y la vida cotidiana. Después, entra en una acogedora casa familiar amazigh y participa en una clase práctica de cocina. Aprende a preparar platos tradicionales marroquíes, descubre técnicas culinarias locales y disfruta de la hospitalidad familiar.',
       },
     },
 
@@ -138,15 +146,15 @@ export const experiences: Experience[] = [
       time: '13:00',
 
       title: {
-        en: 'Lunch & Mint Tea',
-        fr: 'Déjeuner et thé à la menthe',
-        es: 'Almuerzo y té a la menta',
+        en: 'Traditional Lunch & Moroccan Mint Tea',
+        fr: 'Déjeuner traditionnel et thé à la menthe',
+        es: 'Almuerzo tradicional y té marroquí a la menta',
       },
 
       desc: {
-        en: 'Enjoy the traditional meal you prepared together, followed by Moroccan mint tea. Then take a relaxing walk back through the village.',
-        fr: 'Savourez le repas traditionnel que vous avez préparé ensemble, suivi d’un thé à la menthe marocain. Puis, profitez d’une agréable promenade pour retourner à travers le village.',
-        es: 'Disfruta de la comida tradicional que habéis preparado juntos, seguida de un té a la menta marroquí. Después, regresaremos tranquilamente paseando por el pueblo.',
+        en: 'Sit together and enjoy the traditional Moroccan meal you have prepared during the class. Taste your homemade dishes, share stories with your hosts and finish with a glass of freshly prepared Moroccan mint tea before a relaxing walk back through the village.',
+        fr: 'Partagez le repas marocain traditionnel que vous aurez préparé pendant l’atelier. Dégustez vos plats faits maison, échangez avec vos hôtes et terminez par un verre de thé marocain fraîchement préparé avant une agréable promenade à travers le village.',
+        es: 'Siéntate y disfruta del almuerzo marroquí tradicional que habrás preparado durante la clase. Degusta tus platos caseros, comparte historias con tus anfitriones y termina con un vaso de té marroquí recién preparado antes de dar un agradable paseo de regreso por el pueblo.',
       },
     },
   ],
@@ -154,38 +162,57 @@ export const experiences: Experience[] = [
   // WHAT'S INCLUDED
   included: {
     en: [
-      'All ingredients',
-      'Market tour',
-      'tea',
-      'Recipe PDF',
+      'All cooking ingredients',
+      'Hands-on cooking class',
+      'Local market visit',
+      'Traditional Moroccan lunch',
+      'Moroccan mint tea',
+      'Digital recipe collection (PDF)',
     ],
+
     fr: [
-      'Ingrédients',
-      'Tour du marché',
-      'thé',
-      'Recettes PDF',
+      'Tous les ingrédients nécessaires',
+      'Atelier pratique de cuisine',
+      'Visite du marché local',
+      'Déjeuner marocain traditionnel',
+      'Thé marocain à la menthe',
+      'Recueil de recettes au format PDF',
     ],
+
     es: [
-      'Ingredientes',
-      'Tour del mercado',
-      ' té',
-      'Recetas PDF',
+      'Todos los ingredientes necesarios',
+      'Clase práctica de cocina',
+      'Visita al mercado local',
+      'Almuerzo marroquí tradicional',
+      'Té marroquí a la menta',
+      'Recetario digital en PDF',
     ],
   },
 
   // WHAT'S NOT INCLUDED
-  notIncluded: {  
-     en: [  'Personal expenses'],
-    fr: [ 'Déjeuner', 'Dépenses personnelles'],
-    es: [ 'Almuerzo', 'Gastos personales'],
+  notIncluded: {
+    en: [
+      'Personal expenses',
+      'Transportation to the village',
+    ],
+
+    fr: [
+      'Dépenses personnelles',
+      'Transport jusqu’au village',
+    ],
+
+    es: [
+      'Gastos personales',
+      'Transporte hasta el pueblo',
+    ],
   },
 
   // RATINGS & VISIBILITY
   rating: 4.6,
   reviewsCount: 46,
   featured: true,
-  
 },
+
 
 //1 day Guided Hiking in the Atlas Mountains
 {
