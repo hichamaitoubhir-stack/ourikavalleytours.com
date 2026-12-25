@@ -38,7 +38,14 @@ const pages = [
   ['experiences/marrakech-medina-souks-palaces-cultural-tour', 'Marrakech Medina, Souks and Palaces Tour', 'Explore the medina, souks and palaces of Marrakech.'],
 
   // Contact
-  ['contact', 'Contact Ourika Valley Tours', 'Contact Ourika Valley Tours to plan your private Morocco experience.']
+  ['contact', 'Contact Ourika Valley Tours', 'Contact Ourika Valley Tours to plan your private Morocco experience.'],
+ 
+  //imprint
+      ['imprint', 'Imprint | Ourika Valley Tours', 'Legal notice and company information for Ourika Valley Tours.'],
+      ['terms', 'Terms and Conditions | Ourika Valley Tours', 'Read the terms and conditions for booking tours with Ourika Valley Tours.'],
+      ['privacy', 'Privacy Policy | Ourika Valley Tours', 'Learn how Ourika Valley Tours collects, uses and protects your personal data.']
+
+
 ];
 
 const template = fs.readFileSync(path.join(outDir, 'index.html'), 'utf8');
