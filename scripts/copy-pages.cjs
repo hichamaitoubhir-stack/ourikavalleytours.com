@@ -46,6 +46,16 @@ const pages = [
   ['privacy', 'Privacy Policy', 'Learn how Ourika Valley Tours collects, uses, stores and protects your personal data when you visit our website or contact us.']
 ];
 
+// Menu added to every page
+const nav = `<nav>
+<a href="/">Home</a>
+<a href="/experiences">Experiences</a>
+<a href="/full-day-tours-from-marrakesh">Full Day</a>
+<a href="/desert-tours-from-marrakesh">Desert Tours</a>
+<a href="/blog">Blog</a>
+<a href="/contact">Contact</a>
+</nav>`;
+
 const template = fs.readFileSync(path.join(outDir, 'index.html'), 'utf8');
 
 for (const [slug, name, description] of pages) {
@@ -55,12 +65,21 @@ for (const [slug, name, description] of pages) {
   const image = fs.existsSync(path.join(outDir, 'share', file)) ? file : 'default.jpg';
 
   const tags = `<link rel="canonical" href="${url}">
+<meta property="og:type" content="website">
 <meta property="og:title" content="${title}">
 <meta property="og:description" content="${description}">
 <meta property="og:url" content="${url}">
 <meta property="og:image" content="${site}/share/${image}">
 <meta name="twitter:card" content="summary_large_image">
 </head>`;
+
+  // Links to child pages (used by /blog and /experiences)
+  const children = pages
+    .filter(([s]) => s.startsWith(`${slug}/`))
+    .map(([s, n]) => `<li><a href="/${s}">${n}</a></li>`)
+    .join('\n');
+
+  const list = children ? `<ul>${children}</ul>` : '';
 
   const html = template
     .replace(/<title>[\s\S]*?<\/title>/, () => `<title>${title}</title>`)
@@ -71,7 +90,7 @@ for (const [slug, name, description] of pages) {
     .replace('</head>', () => tags)
     .replace(
       /<div id="root">\s*<\/div>/,
-      () => `<div id="root"><h1>${name}</h1><p>${description}</p></div>`
+      () => `<div id="root">${nav}<h1>${name}</h1><p>${description}</p>${list}</div>`
     );
 
   const target = path.join(outDir, `${slug}.html`);
