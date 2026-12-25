@@ -15,6 +15,7 @@ const pages = [
   ['blog/berber-culture-morocco', 'Berber Culture in Morocco', 'An introduction to Berber culture in Morocco.'],
   ['blog/ait-ben-haddou-morocco-travel-guide', 'Ait Ben Haddou Travel Guide', 'Plan your visit to Ait Ben Haddou.'],
   ['blog/atlas-mountains-morocco', 'Atlas Mountains Morocco Travel Guide', 'Discover the Atlas Mountains in Morocco with our travel guide.'],
+  ['blog/full-guide-to-atlas-desert-tours-and-experiences', 'Atlas Mountains and desert Travel Guide', 'Discover Desert experienceson our travel guide.'],
 
   // Ourika Valley experiences
   ['experiences/setti-fatma-waterfalls-day-trip-from-marrakech', 'Setti Fatma Waterfalls Day Trip', 'Visit the Setti Fatma waterfalls on a day trip from Marrakech.'],

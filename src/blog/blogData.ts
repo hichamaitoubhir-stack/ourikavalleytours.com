@@ -806,4 +806,203 @@ export const blogArticles: BlogArticle[] = [
   ]
 },
 
+{
+  slug: "full-guide-to-atlas-desert-tours-and-experiences",
+  title: "Atlas Desert Tours and Experiences: Discover Morocco's Mountains, Valleys and Sahara",
+  category: "Destinations",
+  excerpt:
+    "Discover Morocco through unforgettable Atlas Mountain and desert tours. Explore Berber villages, dramatic valleys, traditional kasbahs and the golden dunes of the Sahara on experiences from Marrakech.",
+  image: "/images/ourika valley tours and excursions/merzouga-sahara-sunset-over-sand-dunes.avif",
+  date: "December 2026",
+  readTime: "12 min read",
+  introduction:
+    "Morocco offers an extraordinary variety of landscapes, from the impressive peaks of the High Atlas Mountains to the vast golden dunes of the Sahara Desert. Travelling through these regions is an opportunity to discover traditional Berber villages, historic kasbahs, beautiful valleys and authentic Moroccan culture. Whether you are looking for a mountain adventure, a desert excursion, a cultural discovery or a multi-day journey, Atlas and desert tours offer unforgettable experiences for travellers visiting Marrakech and beyond.",
+
+  sections: [
+    {
+      heading: "Discover the Atlas Mountains and the Moroccan Desert",
+      paragraphs: [
+        "The Atlas Mountains stretch across Morocco and offer some of the country's most spectacular natural landscapes. Traditional villages, mountain passes, green valleys and dramatic peaks create an unforgettable setting for exploration.",
+        "Further south, the landscapes gradually change into rocky plains, palm groves and the impressive Sahara Desert. This contrast makes travelling through Morocco particularly rewarding.",
+        "Atlas and desert tours allow visitors to experience different sides of Morocco, combining nature, adventure, history and local traditions."
+      ]
+    },
+    {
+      heading: "The High Atlas Mountains: A World of Natural Beauty",
+      paragraphs: [
+        "The High Atlas Mountains are among the most impressive destinations in Morocco. Located south of Marrakech, this mountain range offers spectacular scenery, traditional Amazigh villages and opportunities for outdoor activities.",
+        "Visitors can enjoy mountain walks, panoramic viewpoints, traditional markets and encounters with local families.",
+        "The region is particularly attractive for travellers who want to escape the busy atmosphere of Marrakech and discover a more peaceful side of Morocco."
+      ]
+    },
+    {
+      heading: "Explore the Ourika Valley",
+      paragraphs: [
+        "The Ourika Valley is one of the most popular mountain destinations near Marrakech. Located approximately 40 kilometres from the city, it offers a beautiful combination of rivers, green landscapes, mountain villages and traditional Amazigh culture.",
+        "The valley is famous for Setti Fatma and its waterfalls, where visitors can enjoy a mountain walk surrounded by impressive scenery.",
+        "You can also discover traditional Berber houses, local markets, handmade crafts and Moroccan food served in restaurants overlooking the river.",
+        "An Ourika Valley excursion is an excellent choice for travellers looking for a mountain experience without travelling too far from Marrakech."
+      ]
+    },
+    {
+      heading: "Discover the Three Valleys and Atlas Mountain Villages",
+      paragraphs: [
+        "The Three Valleys region offers another beautiful way to explore the High Atlas Mountains. The landscapes include green valleys, terraced fields, traditional villages and mountain roads.",
+        "Travellers can discover different communities, admire traditional architecture and enjoy panoramic views of the surrounding mountains.",
+        "These excursions are ideal for visitors interested in local culture, nature and photography."
+      ]
+    },
+    {
+      heading: "Visit Imlil and the Toubkal National Park",
+      paragraphs: [
+        "Imlil is a mountain village located in the High Atlas Mountains and serves as an important starting point for hiking adventures.",
+        "The village is surrounded by impressive peaks, traditional settlements and beautiful mountain scenery.",
+        "Visitors can enjoy guided walks, discover local villages and experience traditional Amazigh hospitality.",
+        "For hiking enthusiasts, the region is also the gateway to Mount Toubkal, the highest mountain in North Africa."
+      ]
+    },
+    {
+      heading: "Experience the Sahara Desert of Merzouga",
+      paragraphs: [
+        "Merzouga is one of Morocco's most famous desert destinations, known for the spectacular dunes of Erg Chebbi.",
+        "The golden sand dunes create an extraordinary landscape, especially during sunrise and sunset when the colours of the desert change with the light.",
+        "A desert experience can include a camel ride, an overnight stay in a desert camp, traditional Moroccan meals and evenings around a campfire.",
+        "Spending a night in the Sahara is one of the most memorable experiences for travellers visiting Morocco."
+      ]
+    },
+    {
+      heading: "Discover Zagora and the Desert Landscapes",
+      paragraphs: [
+        "Zagora offers a different desert experience, with rocky landscapes, palm groves and traditional villages along the Draa Valley.",
+        "The region is known for its historic caravan routes and beautiful desert scenery.",
+        "Visitors can explore the palm groves, discover traditional kasbahs and experience the atmosphere of southern Morocco.",
+        "Zagora is an interesting option for travellers looking for a desert journey from Marrakech with a different landscape from the large dunes of Merzouga."
+      ]
+    },
+    {
+      heading: "Visit Aït Ben Haddou and Ouarzazate",
+      paragraphs: [
+        "A journey towards the desert often includes a visit to Aït Ben Haddou, one of Morocco's most remarkable historical sites.",
+        "This traditional fortified village is recognised as a UNESCO World Heritage Site and is famous for its earthen architecture, narrow streets and impressive towers.",
+        "Nearby Ouarzazate is known for its kasbahs, desert landscapes and film studios.",
+        "Combining these destinations with a Sahara tour offers an opportunity to discover the history and cultural heritage of southern Morocco."
+      ]
+    },
+    {
+      heading: "The Best Desert and Mountain Experiences in Morocco",
+      paragraphs: [
+        "Morocco offers a wide range of activities for travellers interested in nature, adventure and cultural discovery.",
+        "Mountain hiking is one of the best ways to explore the Atlas region. Guided walks allow visitors to discover traditional villages, mountain trails and beautiful viewpoints.",
+        "Camel rides provide a traditional way to experience the Sahara, while overnight desert camps offer the opportunity to enjoy the peaceful atmosphere of the dunes.",
+        "Other activities include quad biking, traditional cooking classes, visits to local artisan workshops and exploring historic kasbahs.",
+        "Choosing the right experience depends on your interests, available time and preferred style of travel."
+      ]
+    },
+    {
+      heading: "Experience Amazigh Culture and Traditional Villages",
+      paragraphs: [
+        "The Atlas Mountains are home to Amazigh communities with rich cultural traditions and a strong connection to the surrounding landscape.",
+        "Visiting traditional villages offers an opportunity to discover local architecture, agriculture, food and everyday life.",
+        "Travellers may enjoy homemade Moroccan meals, mint tea and conversations with local families.",
+        "Traditional crafts, including handmade carpets and textiles, are also an important part of the region's cultural heritage.",
+        "Respectful cultural visits help visitors understand the traditions and hospitality of mountain communities."
+      ]
+    },
+    {
+      heading: "The Best Time for Atlas Mountain and Desert Tours",
+      paragraphs: [
+        "Morocco can be explored throughout the year, but the best time depends on the destination and activities you have planned.",
+        "Spring, from March to May, is an excellent period for exploring the Atlas Mountains. Temperatures are generally comfortable and the valleys can be particularly green.",
+        "Summer, from June to August, is suitable for mountain excursions, especially when starting early. However, desert destinations can become extremely hot during the day.",
+        "Autumn, from September to November, offers pleasant conditions for mountain walks and desert journeys.",
+        "Winter, from December to February, can bring snow and cold temperatures to the High Atlas Mountains. The Sahara can also become cold at night.",
+        "Spring and autumn are particularly good choices for combining mountain and desert experiences."
+      ]
+    },
+    {
+      heading: "How to Choose the Right Tour from Marrakech",
+      paragraphs: [
+        "Marrakech is an excellent starting point for exploring the Atlas Mountains and southern Morocco.",
+        "For a short mountain escape, the Ourika Valley is a convenient destination for a day excursion.",
+        "Travellers interested in hiking and mountain scenery can choose Imlil or the Three Valleys.",
+        "For a longer adventure, Merzouga and Zagora offer opportunities to discover the desert and southern Moroccan landscapes.",
+        "Aït Ben Haddou and Ouarzazate are also excellent destinations for travellers interested in history and traditional architecture.",
+        "Before choosing your excursion, consider the distance, driving time, activities and number of days available."
+      ]
+    },
+    {
+      heading: "Suggested One-Day Atlas Mountain Itinerary",
+      paragraphs: [
+        "If you have one day available from Marrakech, the Ourika Valley is an excellent destination for discovering the Atlas Mountains.",
+        "A suggested itinerary includes:"
+      ]
+    },
+    {
+      heading: "09:00 – Departure from Marrakech",
+      paragraphs: [
+        "Leave Marrakech and travel towards the High Atlas Mountains, enjoying the changing landscapes along the road."
+      ]
+    },
+    {
+      heading: "10:00 – Discover the Ourika Valley",
+      paragraphs: [
+        "Explore the valley, enjoy panoramic viewpoints and discover traditional villages along the river."
+      ]
+    },
+    {
+      heading: "11:30 – Visit Setti Fatma Waterfalls",
+      paragraphs: [
+        "Enjoy a guided mountain walk to discover the waterfalls and surrounding mountain scenery."
+      ]
+    },
+    {
+      heading: "13:30 – Traditional Moroccan Lunch",
+      paragraphs: [
+        "Relax at a local restaurant and enjoy traditional Moroccan dishes while overlooking the river and mountains."
+      ]
+    },
+    {
+      heading: "15:00 – Discover Local Culture",
+      paragraphs: [
+        "Visit a traditional Berber house or discover local crafts and products, depending on availability."
+      ]
+    },
+    {
+      heading: "16:00 – Return to Marrakech",
+      paragraphs: [
+        "Enjoy the final mountain views before travelling back to Marrakech."
+      ]
+    },
+    {
+      heading: "Multi-Day Desert Tours from Marrakech",
+      paragraphs: [
+        "If you have more time, a multi-day journey towards the Sahara offers an opportunity to discover the landscapes and cultural heritage of southern Morocco.",
+        "A typical itinerary can include the High Atlas Mountains, Aït Ben Haddou, Ouarzazate, the Draa Valley and the Sahara Desert.",
+        "Depending on the route, travellers can visit traditional kasbahs, palm groves, mountain villages and desert camps.",
+        "Merzouga journeys generally require more travel time than short excursions, so planning an overnight stay or a multi-day tour is recommended."
+      ]
+    },
+    {
+      heading: "What to Bring for Your Atlas and Desert Adventure",
+      paragraphs: [
+        "Comfortable walking shoes are essential for mountain trails and village visits.",
+        "Bring sunglasses, sunscreen and a hat to protect yourself from the sun.",
+        "Carry a reusable water bottle, especially during hiking and desert excursions.",
+        "A light jacket is useful in the mountains, while warmer clothing is recommended for desert nights.",
+        "A camera or phone will help you capture the beautiful landscapes and cultural experiences.",
+        "For overnight desert tours, pack comfortable clothing and personal essentials."
+      ]
+    },
+    {
+      heading: "Discover Morocco with OURIKA VALLEY TOURS",
+      paragraphs: [
+        "At OURIKA VALLEY TOURS, we believe that discovering Morocco is about more than visiting famous destinations. It is about experiencing its landscapes, meeting local communities and learning about traditional culture.",
+        "From the green landscapes of the Ourika Valley to the impressive Atlas Mountains and the golden dunes of the Sahara, we help travellers discover different sides of Morocco.",
+        "Whether you are looking for a private mountain excursion, a cultural experience, a hiking adventure or a multi-day desert journey, explore our experiences and find the right adventure for your stay in Morocco.",
+        "Ready to discover Morocco? Contact OURIKA VALLEY TOURS and start planning your next adventure."
+      ]
+    }
+  ]
+},
+
 ];

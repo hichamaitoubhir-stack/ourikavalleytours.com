@@ -142,9 +142,8 @@ export default function Blog() {
 </h1>
 
       <p>
-        Discover the beauty of Morocco through Ourika Valley Tours . <br/>
-        From breathtaking mountain landscapes and hidden valleys to authentic cultural encounters, explore the country's most remarkable destinations through unforgettable local experiences.
-      </p>
+  Discover Morocco with Ourika Valley Tours. Explore stunning landscapes, hidden valleys, and authentic local culture.
+</p>
 
       <div className="blog-hero-bottom">
   

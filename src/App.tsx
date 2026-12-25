@@ -399,8 +399,9 @@ function HomePage() {
       {/* HERO */}
       <section className="relative max-w-[1280px] mx-auto px-6 lg:px-8 pt-2">
         <div className="relative rounded-[28px] md:rounded-[32px] overflow-hidden bg-[#1A3A2F] min-h-[720px] md:min-h-[88vh] flex items-end">
-          <img src="/images/ourika valley tours and excursions/cooking_class_experience_berber_house.webp" alt="Atlas Mountains Ourika Valley" fetchPriority="high" decoding="async" className="absolute inset-0 
-          w-full h-full object-cover opacity-[0.72]" loading="eager"/>
+          <img src="/images/ourika valley tours and excursions/merzouga-sahara-sunset-over-sand-dunes.avif" alt="Atlas Mountains Ourika Valley" fetchPriority="high" decoding="async" 
+          className="absolute inset-0 w-full h-full object-cover object-[85%_center] sm:object-center opacity-[0.72]" loading="eager"/>
+          
 
           <div className="absolute inset-0 bg-gradient-to-t from-[oklch(75% 0.183 55.934)] via-[oklch(93.8% 0.127 124.321)]/30 to-transparent" />
           
