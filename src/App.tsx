@@ -13,6 +13,9 @@ Home,
   Sun,
   CalendarDays,
   BookOpen,
+    
+  ChevronLeft,
+ 
  
 } from 'lucide-react';
 import { experiences, reviews as reviewsData } from './lib/data';
@@ -939,76 +942,369 @@ function SaharaDesertPage() {
 
 //sahara desert card
 
+
 function ExperienceDetailPage() {
   const { slug } = useParams();
   const { lang } = useContext(LangContext);
-  const l = lang as 'en'|'fr'|'es';
-  const exp = experiences.find(e=>e.slug===slug);
+  const l = lang as 'en' | 'fr' | 'es';
+
+  const exp = experiences.find(e => e.slug === slug);
   const navigate = useNavigate();
-  if (!exp) return <div className="p-20 text-center">Experience not found. <Link to="/experiences" className="underline">Back to experiences</Link></div>;
+
+  const [activeImage, setActiveImage] = useState<number | null>(null);
+
+  const nextImage = () => {
+    if (!exp) return;
+
+    setActiveImage(current =>
+      current === null
+        ? 0
+        : (current + 1) % exp.gallery.length
+    );
+  };
+
+  const prevImage = () => {
+    if (!exp) return;
+
+    setActiveImage(current =>
+      current === null
+        ? 0
+        : (current - 1 + exp.gallery.length) % exp.gallery.length
+    );
+  };
+
+  // Keyboard navigation and prevent background scrolling
+  useEffect(() => {
+    if (activeImage === null) return;
+
+    const handleKeyDown = (e: KeyboardEvent) => {
+      if (e.key === 'Escape') {
+        setActiveImage(null);
+      }
+
+      if (e.key === 'ArrowRight') {
+        nextImage();
+      }
+
+      if (e.key === 'ArrowLeft') {
+        prevImage();
+      }
+    };
+
+    document.addEventListener('keydown', handleKeyDown);
+    document.body.style.overflow = 'hidden';
+
+    return () => {
+      document.removeEventListener('keydown', handleKeyDown);
+      document.body.style.overflow = '';
+    };
+  }, [activeImage]);
+
+  if (!exp) {
+    return (
+      <div className="p-20 text-center">
+        Experience not found.{' '}
+        <Link to="/experiences" className="underline">
+          Back to experiences
+        </Link>
+      </div>
+    );
+  }
 
   return (
     <main className="max-w-[1280px] mx-auto px-6 lg:px-8 py-8">
-      <button onClick={()=>navigate(-1)} className="mb-6 inline-flex items-center gap-2 text-[13px] font-[600] text-[#8A7D6B] hover:text-[#1A3A2F]"><ChevronRight className="w-4 h-4 rotate-180"/>Back</button>
+
+      {/* Back button */}
+      <button
+        onClick={() => navigate(-1)}
+        className="mb-6 inline-flex items-center gap-2 text-[13px] font-[600] text-[#8A7D6B] hover:text-[#1A3A2F]"
+      >
+        <ChevronRight className="w-4 h-4 rotate-180" />
+        Back
+      </button>
 
       <div className="grid lg:grid-cols-[1.45fr_0.9fr] gap-8 items-start">
+
+        {/* LEFT CONTENT */}
         <div>
-          <div className="flex flex-wrap gap-2 mb-4"><Badge>{exp.category}</Badge><Badge><Clock className="w-3 h-3"/>{exp.duration}</Badge><Badge><Users className="w-3 h-3"/>{exp.groupSize}</Badge></div>
-          <h1 className="font-display text-[36px] lg:text-[52px] font-[680] leading-[0.92] tracking-[-0.04em]">{exp.title[l]}</h1>
-          <p className="text-[16px] leading-[1.6] text-[#5A5348] mt-4 max-w-[60ch]">{exp.longDesc[l]}</p>
 
+          {/* Category badges */}
+          <div className="flex flex-wrap gap-2 mb-4">
+            <Badge>{exp.category}</Badge>
+
+            <Badge>
+              <Clock className="w-3 h-3" />
+              {exp.duration}
+            </Badge>
+
+            <Badge>
+              <Users className="w-3 h-3" />
+              {exp.groupSize}
+            </Badge>
+          </div>
+
+          {/* Title */}
+          <h1 className="font-display text-[36px] lg:text-[52px] font-[680] leading-[0.92] tracking-[-0.04em]">
+            {exp.title[l]}
+          </h1>
+
+          {/* Description */}
+          <p className="text-[16px] leading-[1.6] text-[#5A5348] mt-4 max-w-[60ch]">
+            {exp.longDesc[l]}
+          </p>
+
+          {/* Rating / Difficulty / Price */}
           <div className="mt-6 grid grid-cols-3 gap-3 max-w-[520px]">
-            <div className="rounded-[16px] bg-white border border-black/5 p-3"><div className="text-[11px] uppercase tracking-wide font-[700] text-[#8A7D6B]">Rating</div><div className="flex items-center gap-1 mt-1 font-[700]"><Star className="w-4 h-4 fill-[#1A3A2F]"/>{exp.rating} ({exp.reviewsCount})</div></div>
-            <div className="rounded-[16px] bg-white border border-black/5 p-3"><div className="text-[11px] uppercase tracking-wide font-[700] text-[#8A7D6B]">Difficulty</div><div className="mt-1 font-[700] text-[14px]">{exp.difficulty}</div></div>
-            <div className="rounded-[16px] bg-[#F5EBDC] border border-black/5 p-3"><div className="text-[11px] uppercase tracking-wide font-[700] text-[#8A7D6B]">Price</div><div className="mt-1 font-display font-[750] text-[15px]">€{exp.price}/PGR</div></div>
+
+            <div className="rounded-[16px] bg-white border border-black/5 p-3">
+              <div className="text-[11px] uppercase tracking-wide font-[700] text-[#8A7D6B]">
+                Rating
+              </div>
+
+              <div className="flex items-center gap-1 mt-1 font-[700]">
+                <Star className="w-4 h-4 fill-[#1A3A2F]" />
+                {exp.rating} ({exp.reviewsCount})
+              </div>
+            </div>
+
+            <div className="rounded-[16px] bg-white border border-black/5 p-3">
+              <div className="text-[11px] uppercase tracking-wide font-[700] text-[#8A7D6B]">
+                Difficulty
+              </div>
+
+              <div className="mt-1 font-[700] text-[14px]">
+                {exp.difficulty}
+              </div>
+            </div>
+
+            <div className="rounded-[16px] bg-[#F5EBDC] border border-black/5 p-3">
+              <div className="text-[11px] uppercase tracking-wide font-[700] text-[#8A7D6B]">
+                Price
+              </div>
+
+              <div className="mt-1 font-display font-[750] text-[15px]">
+                €{exp.price}/PGR
+              </div>
+            </div>
+
           </div>
 
+          {/* IMAGE GALLERY */}
           <div className="mt-8 grid grid-cols-3 gap-3">
-            {exp.gallery.map((img,i)=>(
-              <img key={i} src={img} alt={`${exp.title[l]} ${i}`} loading="lazy" className={`rounded-[18px] object-cover w-full ${i===0?'col-span-3 aspect-[16/9]':'aspect-[4/3]'}`}/>
+
+            {exp.gallery.map((img, i) => (
+              <img
+                key={i}
+                src={img}
+                alt={`${exp.title[l]} ${i + 1}`}
+                loading="lazy"
+                onClick={() => setActiveImage(i)}
+                className={`
+                  rounded-[18px]
+                  object-cover
+                  w-full
+                  cursor-pointer
+                  hover:opacity-90
+                  hover:scale-[1.01]
+                  transition duration-300
+                  ${i === 0
+                    ? 'col-span-3 aspect-[16/9]'
+                    : 'aspect-[4/3]'
+                  }
+                `}
+              />
             ))}
+
           </div>
 
+          {/* HIGHLIGHTS */}
           <div className="mt-10">
-            <h3 className="font-display text-[22px] font-[650] flex items-center gap-2"><Sparkles className="w-5 h-5 text-[#D9773A]"/>Highlights</h3>
-            <div className="mt-4 flex flex-wrap gap-2">{exp.highlights[l].map((h,i)=><span key={i} className="px-3 py-1.5 rounded-full bg-white border border-black/10 text-[13px]">{h}</span>)}</div>
+
+            <h3 className="font-display text-[22px] font-[650] flex items-center gap-2">
+              <Sparkles className="w-5 h-5 text-[#D9773A]" />
+              Highlights
+            </h3>
+
+            <div className="mt-4 flex flex-wrap gap-2">
+              {exp.highlights[l].map((h, i) => (
+                <span
+                  key={i}
+                  className="px-3 py-1.5 rounded-full bg-white border border-black/10 text-[13px]"
+                >
+                  {h}
+                </span>
+              ))}
+            </div>
+
           </div>
 
+          {/* ITINERARY */}
           <div className="mt-10">
-            <h3 className="font-display text-[22px] font-[650]">Itinerary</h3>
+
+            <h3 className="font-display text-[22px] font-[650]">
+              Itinerary
+            </h3>
+
             <div className="mt-4 grid gap-3">
-              {exp.itinerary.map((it,i)=>(
-                <div key={i} className="flex gap-4 bg-white rounded-[16px] border border-black/5 p-4">
-                  <div className="shrink-0 w-16 text-[12px] font-[800] tracking-wide uppercase text-[#D9773A]">{it.time}</div>
-                  <div><div className="font-[700] text-[14px]">{it.title[l]}</div><div className="text-[13px] text-[#8A7D6B] mt-1">{it.desc[l]}</div></div>
+
+              {exp.itinerary.map((it, i) => (
+                <div
+                  key={i}
+                  className="flex gap-4 bg-white rounded-[16px] border border-black/5 p-4"
+                >
+                  <div className="shrink-0 w-16 text-[12px] font-[800] tracking-wide uppercase text-[#D9773A]">
+                    {it.time}
+                  </div>
+
+                  <div>
+                    <div className="font-[700] text-[14px]">
+                      {it.title[l]}
+                    </div>
+
+                    <div className="text-[13px] text-[#8A7D6B] mt-1">
+                      {it.desc[l]}
+                    </div>
+                  </div>
                 </div>
               ))}
+
             </div>
           </div>
 
+          {/* INCLUDED / NOT INCLUDED */}
           <div className="mt-10 grid md:grid-cols-2 gap-6">
-            <div className="rounded-[18px] bg-[#F5EBDC] border border-black/5 p-5"><h4 className="font-[750] text-[13px] uppercase tracking-wide flex items-center gap-2"><Check className="w-4 h-4 text-[#1A3A2F]"/>Included</h4><ul className="mt-3 grid gap-1.5 text-[13px] text-[#5A5348]">{exp.included[l].map((x,i)=><li key={i} className="flex gap-2"><span className="text-[#1A3A2F]">•</span>{x}</li>)}</ul></div>
-            <div className="rounded-[18px] bg-white border border-black/10 p-5"><h4 className="font-[750] text-[13px] uppercase tracking-wide text-[#8A7D6B]">Not included</h4><ul className="mt-3 grid gap-1.5 text-[13px] text-[#8A7D6B]">{exp.notIncluded[l].map((x,i)=><li key={i}>• {x}</li>)}</ul></div>
+
+            <div className="rounded-[18px] bg-[#F5EBDC] border border-black/5 p-5">
+
+              <h4 className="font-[750] text-[13px] uppercase tracking-wide flex items-center gap-2">
+                <Check className="w-4 h-4 text-[#1A3A2F]" />
+                Included
+              </h4>
+
+              <ul className="mt-3 grid gap-1.5 text-[13px] text-[#5A5348]">
+                {exp.included[l].map((x, i) => (
+                  <li key={i} className="flex gap-2">
+                    <span className="text-[#1A3A2F]">•</span>
+                    {x}
+                  </li>
+                ))}
+              </ul>
+
+            </div>
+
+            <div className="rounded-[18px] bg-white border border-black/10 p-5">
+
+              <h4 className="font-[750] text-[13px] uppercase tracking-wide text-[#8A7D6B]">
+                Not included
+              </h4>
+
+              <ul className="mt-3 grid gap-1.5 text-[13px] text-[#8A7D6B]">
+                {exp.notIncluded[l].map((x, i) => (
+                  <li key={i}>• {x}</li>
+                ))}
+              </ul>
+
+            </div>
+
           </div>
 
-          
         </div>
 
+        {/* RIGHT BOOKING SIDEBAR */}
         <div className="lg:sticky top-[90px]">
-          <BookingWidget exp={exp}/>
-          <div className="mt-4 rounded-[18px] bg-[#1A3A2F] text-white p-4 flex gap-3 text-[12px] leading-[1.5]"><Quote className="w-5 h-5 shrink-0 text-[#D9773A]"/>“{exp.shortDesc[l]} — small groups, direct support to families, free cancellation 24h before.”</div>
+
+          <BookingWidget exp={exp} />
+
+          <div className="mt-4 rounded-[18px] bg-[#1A3A2F] text-white p-4 flex gap-3 text-[12px] leading-[1.5]">
+            <Quote className="w-5 h-5 shrink-0 text-[#D9773A]" />
+
+            “{exp.shortDesc[l]} — small groups, direct support to families, free cancellation 24h before.”
+          </div>
+
         </div>
-        <div className="mt-12">
-             <h3 className="font-display text-[20px] font-[600]">You may also like</h3>
-             <div className="mt-4 grid md:grid-cols-2 gap-4">{experiences.filter(e=>e.id!==exp.id).slice(0,2).map(e=><ExperienceCard key={e.id} exp={e}/>)}</div>
-           </div> 
+
+        {/* YOU MAY ALSO LIKE */}
+        <div className="lg:col-span-2 mt-4">
+
+          <h3 className="font-display text-[20px] font-[600]">
+            You may also like
+          </h3>
+
+          <div className="mt-4 grid md:grid-cols-2 gap-4">
+            {experiences
+              .filter(e => e.id !== exp.id)
+              .slice(0, 2)
+              .map(e => (
+                <ExperienceCard key={e.id} exp={e} />
+              ))}
+          </div>
+
+        </div>
+
       </div>
-   
+
+      {/* FULLSCREEN IMAGE LIGHTBOX */}
+      {activeImage !== null && (
+
+        <div
+          className="fixed inset-0 z-[9999] bg-black/95 flex items-center justify-center p-4"
+          onClick={() => setActiveImage(null)}
+        >
+
+          {/* CLOSE BUTTON */}
+          <button
+            onClick={() => setActiveImage(null)}
+            className="absolute top-5 right-5 z-50 text-white bg-white/10 hover:bg-white/20 rounded-full p-3 transition"
+            aria-label="Close gallery"
+          >
+            <X className="w-6 h-6" />
+          </button>
+
+          {/* PREVIOUS BUTTON */}
+          <button
+            onClick={(e) => {
+              e.stopPropagation();
+              prevImage();
+            }}
+            className="absolute left-3 md:left-8 z-50 text-white bg-white/10 hover:bg-white/25 rounded-full p-3 transition"
+            aria-label="Previous image"
+          >
+            <ChevronLeft className="w-7 h-7" />
+          </button>
+
+          {/* LARGE IMAGE */}
+          <img
+            src={exp.gallery[activeImage]}
+            alt={`${exp.title[l]} - ${activeImage + 1}`}
+            onClick={(e) => e.stopPropagation()}
+            className="max-w-full max-h-[85vh] object-contain rounded-lg select-none"
+          />
+
+          {/* NEXT BUTTON */}
+          <button
+            onClick={(e) => {
+              e.stopPropagation();
+              nextImage();
+            }}
+            className="absolute right-3 md:right-8 z-50 text-white bg-white/10 hover:bg-white/25 rounded-full p-3 transition"
+            aria-label="Next image"
+          >
+            <ChevronRight className="w-7 h-7" />
+          </button>
+
+          {/* IMAGE COUNTER */}
+          <div className="absolute bottom-5 left-1/2 -translate-x-1/2 text-white text-sm bg-white/10 px-4 py-2 rounded-full">
+            {activeImage + 1} / {exp.gallery.length}
+          </div>
+
+        </div>
+
+      )}
+
     </main>
-   
   );
-  
-} 
+}
+
 
    <ContactPage/>
 

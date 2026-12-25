@@ -138,7 +138,7 @@ export default function Blog() {
       </span>
 
       <h1>
-  Stories from <span>Morocco</span> of {new Date().getFullYear()}
+  Stories from <span>Morocco</span> of  {new Date().getFullYear()}
 </h1>
 
       <p>
