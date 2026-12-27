@@ -40,10 +40,39 @@ const pages = [
   // Contact
   ['contact', 'Contact Us', 'Contact Ourika Valley Tours to plan your private Morocco experience. Send us your travel dates, group size and the places you want to see.'],
 
-  // Imprint, terms and privacy
+  // Imprint terms and privacy
+  
   ['imprint', 'Imprint', 'Find the legal notice for Ourika Valley Tours, including company information and contact details for the operator of this website.'],
   ['terms', 'Terms and Conditions', 'Read the terms and conditions for booking tours and experiences with Ourika Valley Tours before you confirm your trip.'],
-  ['privacy', 'Privacy Policy', 'Learn how Ourika Valley Tours collects, uses, stores and protects your personal data when you visit our website or contact us.']
+  ['privacy', 'Privacy Policy', 'Learn how Ourika Valley Tours collects, uses, stores and protects your personal data when you visit our website or contact us.'],
+
+ // Half-day experiences
+ [
+  'half-day-tours',
+  'Half-Day Experiences in Marrakech & Ourika Valley',
+  'Discover our half-day experiences near Marrakech, from cycling through the Ourika Valley to camel riding and quad biking in the Agafay Desert. Enjoy memorable adventures and authentic local experiences in a few hours.'
+],
+
+[
+  'experiences/cycling-experience-ourika-valley',
+  'Ourika Valley Cycling Experience',
+  'Discover the beautiful Ourika Valley by bike, cycling through mountain landscapes, traditional Berber villages, and scenic countryside with a local guide.'
+],
+[
+  'experiences/marrakech-hot-air-balloon-experience',
+  'Marrakech Hot Air Balloon Experience',
+  'Enjoy a breathtaking hot air balloon flight near Marrakech, taking in panoramic views of the Atlas Mountains and surrounding countryside from above.'
+],
+[
+  'experiences/agafay-desert-camel-riding-experience',
+  'Agafay Desert Camel Riding Experience',
+  'Experience the rocky landscapes of the Agafay Desert on a traditional camel ride, enjoying beautiful desert views and an unforgettable escape from Marrakech.'
+],
+[
+  'experiences/agafay-desert-quad-biking-experience',
+  'Agafay Desert Quad Biking Experience',
+  'Explore the rugged landscapes of the Agafay Desert on an exciting quad biking adventure, riding across rocky trails and enjoying panoramic views near Marrakech.'
+],
 ];
 
 // Menu added to every page
