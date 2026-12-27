@@ -1,6 +1,6 @@
 import React, { useState, useContext, useEffect, useMemo } from 'react';
 
-import { BrowserRouter, Routes, Route, Link, useParams, useNavigate, useLocation } from 'react-router-dom';
+import { BrowserRouter, Routes, Route, Link, useParams, useNavigate,useSearchParams , useLocation } from 'react-router-dom';
 import { motion, AnimatePresence } from 'framer-motion';
 import { 
   Clock, Users, MapPin, ArrowUpRight, Menu, X, Timer,CalendarClock,
@@ -18,6 +18,7 @@ Home,
  
  
 } from 'lucide-react';
+
 import { experiences, reviews as reviewsData } from './lib/data';
 import { LangContext, dict, type Lang } from './lib/i18n';
 import WinterPromotionBar from "./lib/WinterPromotionBar";
@@ -693,9 +694,10 @@ function ExperiencesPage() {
   const { lang } = useContext(LangContext);
   const l = lang as 'en' | 'fr' | 'es';
 
-  const [filter, setFilter] = useState<
-    'all' | 'half-day' | 'full-day' | 'cultural' |'Sahara-Desert'
-  >('all');
+  type Filter = 'all' | 'half-day' | 'full-day' | 'cultural' | 'Sahara-Desert';
+  const [params, setParams] = useSearchParams();
+  const filter = (params.get('filter') ?? 'all') as Filter;
+  const setFilter = (f: Filter) => setParams({ filter: f }, { replace: true });
 
   const filtered = useMemo(
     () =>
@@ -729,7 +731,7 @@ function ExperiencesPage() {
             [
               'all',
               'Sahara-Desert',
-              
+              'half-day',
               'full-day',
               'cultural',
            

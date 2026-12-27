@@ -1,5 +1,8 @@
 
-
+import { cyclingExperiences , ballonExperiences , 
+  parashutExperiences , camelExperiences ,
+  quadExperiences , understartdinnerExperiences
+ } from './data by category/halfday-experience.ts';
  
 
 export type Experience = {
@@ -3110,7 +3113,17 @@ export const experiences: Experience[] = [
   featured: false,
 },
 
+...cyclingExperiences, 
+// ...rugExperiences,
+// ...warzazatExperiences,
+// ...motoExperiences,
+...ballonExperiences,
+...camelExperiences,
+...quadExperiences,
+// ...understartdinnerExperiences,
+// ...parashutExperiences
 
+// 
 ];
 
 export const reviews = [
