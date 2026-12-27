@@ -34,6 +34,8 @@ import BookingWidget from "./lib/BookingWidget";
 import  ContactPage from './lib/contactpage';
 import Blog from "./blog/Blog";
 import './app.css';
+import { FAQ } from './components/FAQ';
+import { FAQS } from './components/datafaqs';
 
 
 
@@ -1012,6 +1014,7 @@ function ExperienceDetailPage() {
       </div>
     );
   }
+  const faqItems = FAQS[exp.slug] ?? [];
 
   return (
     <main className="max-w-[1280px] mx-auto px-6 lg:px-8 py-8">
@@ -1224,7 +1227,16 @@ function ExperienceDetailPage() {
           </div>
 
         </div>
-
+                {/* FREQUENTLY ASKED QUESTIONS */}
+{faqItems.length > 0 && (
+  <div className="lg:col-span-2 mt-10">
+    <FAQ
+      title="Frequently Asked Questions"
+      subtitle={`Everything you need to know about ${exp.title[l]} before booking your experience.`}
+      items={faqItems}
+    />
+  </div>
+)}
         {/* YOU MAY ALSO LIKE */}
         <div className="lg:col-span-2 mt-4">
 
