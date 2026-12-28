@@ -31,6 +31,900 @@ export type Experience = {
 
 export const experiences: Experience[] = [
 
+ //setti fadma waterfall
+{
+  // BASIC INFORMATION
+  id: 'waterfalls',
+  slug: 'setti-fatma-waterfalls-day-trip-from-marrakech',
+
+  title: {
+    en: 'Setti Fatma Waterfalls & Ourika Valley Hike',
+    fr: 'Randonnée aux Cascades de Setti Fatma et dans la Vallée de l’Ourika',
+    es: 'Senderismo a las Cascadas de Setti Fatma en el Valle de Ourika',
+  },
+
+  shortDesc: {
+    en: 'Discover the famous seven waterfalls, cross mountain streams and explore the beautiful landscapes of the Atlas Mountains',
+    fr: 'Découvrez les sept cascades, traversez les ruisseaux de montagne et explorez les paysages du Haut Atlas',
+    es: 'Descubre las siete cascadas, cruza arroyos de montaña y explora los paisajes del Alto Atlas',
+  },
+
+  longDesc: {
+    en: 'Discover one of the most beautiful natural attractions in Ourika Valley with a guided hike to the famous seven waterfalls of Setti Fatma. Follow mountain trails, cross flowing streams and climb rocky paths surrounded by traditional Berber villages and spectacular Atlas Mountain scenery. Accompanied by a local mountain guide, discover hidden viewpoints, small waterfalls and the natural beauty of the valley. Take a break at a traditional mountain café overlooking the river, enjoy Moroccan mint tea and experience the welcoming atmosphere of this popular mountain village. A perfect adventure for nature lovers and travellers looking to explore the Atlas Mountains near Marrakech.',
+
+    fr: 'Découvrez l’un des plus beaux sites naturels de la vallée de l’Ourika avec une randonnée guidée vers les célèbres sept cascades de Setti Fatma. Suivez les sentiers de montagne, traversez les ruisseaux et empruntez des chemins rocheux entourés de villages berbères et de magnifiques paysages du Haut Atlas. Accompagné d’un guide local, découvrez les cascades et les points de vue de la vallée. Profitez d’une pause dans un café traditionnel avec un thé à la menthe face à la rivière.',
+
+    es: 'Descubre uno de los lugares naturales más bonitos del valle de Ourika con una caminata guiada hasta las famosas siete cascadas de Setti Fatma. Sigue senderos de montaña, cruza pequeños arroyos y sube por caminos rocosos rodeados de pueblos bereberes y espectaculares paisajes del Atlas. Acompañado por un guía local, descubre cascadas y miradores naturales. Disfruta de una pausa en un café tradicional junto al río con un té marroquí.',
+  },
+
+  // EXPERIENCE DETAILS
+  category: 'full-day',
+  duration: '8 hours',
+  price: 150,
+  difficulty: 'Moderate',
+  groupSize: '2-15 guests',
+
+  // IMAGES
+  image: '/images/Setti Fadma -ourika valley - Seven waterfalls/setti-fatma-seven-waterfalls-ourika-valley.jpg',
+
+  gallery: [
+    '/images/Setti Fadma -ourika valley - Seven waterfalls/ourika-valley-waterfalls-mountains-hiking-snacks.avif',
+      '/images/Setti Fadma -ourika valley - Seven waterfalls/setti-fatma-mountain-hiking-trail-pick-from-marrakesh.png',
+    '/images/Setti Fadma -ourika valley - Seven waterfalls/ourika_valley_mountains.png',
+    '/images/Setti Fadma -ourika valley - Seven waterfalls/ourika-valley-road-artisanat-first-waterfall-hike.webp',
+    '/images/Setti Fadma -ourika valley - Seven waterfalls/ourika-valley-waterfalls-atlas-mountains.jpg.jpg',
+    '/images/Setti Fadma -ourika valley - Seven waterfalls/ourika-valley-camel-riding-river.webp',
+    '/images/Setti Fadma -ourika valley - Seven waterfalls/setti-fatma-seven-waterfalls-ourika-valley.jpg',
+    '/images/Setti Fadma -ourika valley - Seven waterfalls/ourika-valley-waterfalls-mountains-hiking-berber-village.jpeg',
+    '/images/Setti Fadma -ourika valley - Seven waterfalls/ourika-valley-waterfalls-mountains-hiking-camel-riding.jpeg',
+    '/images/Setti Fadma -ourika valley - Seven waterfalls/ourika-valley-waterfalls-mountains-hiking-camel-ridingtours.avif',
+      '/images/Setti Fadma -ourika valley - Seven waterfalls/ourika-valley-waterfalls-mountains-hiking-group.avif',       
+      '/images/Setti Fadma -ourika valley - Seven waterfalls/ourika-valley-waterfalls-mountains-hiking-to-waterfalls.avif',
+      '/images/Setti Fadma -ourika valley - Seven waterfalls/ourika-valley-road-artisanat-shops-mountains.webp',
+      
+  ],
+
+  // HIGHLIGHTS
+  highlights: {
+    en: [
+      'Guided hike to the famous seven waterfalls of Setti Fatma',
+      'Explore rocky mountain trails and natural river crossings',
+      'Discover beautiful waterfalls and hidden valley viewpoints',
+      'Experience traditional Berber village life and mountain scenery',
+      'Enjoy Moroccan mint tea at a riverside mountain café',
+    ],
+
+    fr: [
+      'Randonnée guidée vers les célèbres sept cascades de Setti Fatma',
+      'Exploration des sentiers rocheux et traversées de rivière',
+      'Découverte des cascades et des magnifiques panoramas',
+      'Découverte des villages berbères et des paysages montagnards',
+      'Thé à la menthe dans un café traditionnel au bord de la rivière',
+    ],
+
+    es: [
+      'Excursión guiada a las famosas siete cascadas de Setti Fatma',
+      'Explora senderos rocosos y cruza pequeños ríos de montaña',
+      'Descubre cascadas y miradores naturales del valle',
+      'Conoce los pueblos bereberes y los paisajes del Atlas',
+      'Disfruta de té marroquí en un café tradicional junto al río',
+    ],
+  },
+
+  // ITINERARY
+  itinerary: [
+    {
+      time: '10:00',
+
+      title: {
+        en: 'Setti Fatma Village & River Walk',
+        fr: 'Village de Setti Fatma et promenade au bord de la rivière',
+        es: 'Pueblo de Setti Fatma y paseo junto al río',
+      },
+
+      desc: {
+        en: 'Explore the lively mountain village of Setti Fatma, discover its traditional atmosphere and walk along the Ourika River. Meet your local guide and prepare for the waterfall hike through the surrounding mountains.',
+        fr: 'Découvrez le village animé de Setti Fatma, son ambiance traditionnelle et les paysages de la rivière Ourika. Rencontrez votre guide local avant de commencer la randonnée vers les cascades.',
+        es: 'Descubre el animado pueblo de Setti Fatma, su ambiente tradicional y los paisajes del río Ourika. Conoce a tu guía local antes de comenzar la caminata hacia las cascadas.',
+      },
+    },
+
+    {
+      time: '10:45',
+
+      title: {
+        en: 'Hiking to the Seven Waterfalls',
+        fr: 'Randonnée vers les sept cascades',
+        es: 'Senderismo hacia las siete cascadas',
+      },
+
+      desc: {
+        en: 'Follow mountain paths, climb rocky sections and cross small streams as you discover the beautiful waterfalls of Setti Fatma. Enjoy spectacular views, natural pools and photo opportunities along the way.',
+        fr: 'Suivez les sentiers de montagne, traversez les passages rocheux et les petits ruisseaux pour découvrir les magnifiques cascades de Setti Fatma. Profitez des panoramas et des pauses photo.',
+        es: 'Sigue senderos de montaña, sube por zonas rocosas y cruza pequeños arroyos para descubrir las hermosas cascadas de Setti Fatma. Disfruta de los paisajes y las oportunidades para hacer fotos.',
+      },
+    },
+
+    {
+      time: '12:30',
+
+      title: {
+        en: 'Mountain Tea & Return to the Village',
+        fr: 'Thé en montagne et retour au village',
+        es: 'Té en la montaña y regreso al pueblo',
+      },
+
+      desc: {
+        en: 'Relax at a traditional mountain café overlooking the river and enjoy Moroccan mint tea. Descend towards Setti Fatma at a comfortable pace, with the option to enjoy a traditional Moroccan lunch at a local riverside restaurant.',
+        fr: 'Détendez-vous dans un café traditionnel avec vue sur la rivière et dégustez un thé à la menthe. Redescendez tranquillement vers Setti Fatma avec la possibilité de déjeuner dans un restaurant local au bord de l’eau.',
+        es: 'Relájate en un café tradicional con vistas al río y disfruta de un té marroquí. Regresa tranquilamente a Setti Fatma con la opción de almorzar en un restaurante local junto al río.',
+      },
+    },
+  ],
+
+  // WHAT'S INCLUDED
+  included: {
+    en: [
+      'Experienced local waterfall guide',
+      'Guided hiking experience',
+      'Moroccan mint tea',
+      'Assistance during the waterfall hike',
+      'transportation '
+    ],
+
+    fr: [
+      'Guide local expérimenté',
+      'Randonnée guidée',
+      'Thé à la menthe marocain',
+      'Accompagnement pendant la randonnée',
+      'transportation '
+    ],
+
+    es: [
+      'Guía local experimentado',
+      'Excursión de senderismo guiada',
+      'Té marroquí a la menta',
+      'Asistencia durante la caminata',
+      'Transporte privado'
+    ],
+  },
+
+  // WHAT'S NOT INCLUDED
+  notIncluded: {
+     en: [ 'Lunch', 'Personal expenses'],
+    fr: [ 'Déjeuner', 'Dépenses personnelles'],
+    es: [ 'Almuerzo', 'Gastos personales'],
+  },
+
+  // RATINGS & VISIBILITY
+  rating: 4.8,
+  reviewsCount: 161,
+  featured: true,
+}, 
+  
+  
+// trois vallee sans diner
+
+{
+  // BASIC INFORMATION
+  id: 'three-valleys-agafay',
+  slug: 'atlas-mountains-agafay-desert-day-trip-from-marrakech',
+
+  title: {
+    en: 'Three Valleys, Imlil & Ourika Waterfalls with Agafay Desert',
+    fr: 'Trois Vallées, Imlil et Cascades de l’Ourika avec le désert d’Agafay',
+    es: 'Tres Valles, Imlil y Cascadas de Ourika con el Desierto de Agafay',
+  },
+
+  shortDesc: {
+    en: 'Discover the spectacular Three Valleys of the Atlas Mountains, explore the famous Ourika waterfalls, visit traditional Berber villages and enjoy the breathtaking landscapes and sunset of the Agafay Desert.',
+    fr: 'Découvrez les magnifiques Trois Vallées de l’Atlas, explorez les célèbres cascades de l’Ourika, visitez des villages berbères traditionnels et admirez les paysages spectaculaires et le coucher de soleil dans le désert d’Agafay.',
+    es: 'Descubre los espectaculares Tres Valles del Atlas, explora las famosas cascadas de Ourika, visita pueblos bereberes tradicionales y disfruta de los impresionantes paisajes y del atardecer en el desierto de Agafay.',
+  },
+
+  longDesc: {
+    en: 'Discover the incredible diversity of Morocco on an unforgettable full-day journey from Marrakech through the Three Valleys of the Atlas Mountains, the famous Ourika waterfalls and the beautiful Agafay Desert. Your adventure begins with a scenic drive into the Atlas Mountains, exploring the green landscapes of the Ourika and Asni valleys before reaching Imlil, a traditional mountain village surrounded by impressive peaks and spectacular views of Mount Toubkal, North Africa’s highest mountain. Continue your journey through authentic Amazigh villages, terraced fields, mountain roads and beautiful natural scenery. In the Ourika Valley, discover the famous Setti Fatma waterfalls and enjoy a guided walk through the mountain landscape, with opportunities to experience the local atmosphere and photograph the waterfalls. Along the way, learn about traditional Berber architecture, mountain farming and the everyday life of local communities. In the afternoon, leave the mountains behind and travel towards the extraordinary rocky landscapes of the Agafay Desert. Arrive at a beautiful desert camp surrounded by spectacular hills and open landscapes. Relax, explore the surroundings, take memorable photographs and enjoy the peaceful atmosphere of the desert as the sun sets over the horizon. From green mountain valleys and cascading waterfalls to the unique rocky landscapes of Agafay, this experience combines nature, culture, adventure and authentic Moroccan hospitality in one remarkable day.',
+
+    fr: 'Découvrez la diversité exceptionnelle du Maroc lors d’une journée inoubliable au départ de Marrakech, à travers les trois vallées de l’Atlas, les célèbres cascades de l’Ourika et les magnifiques paysages du désert d’Agafay. Votre aventure commence par une route panoramique dans les montagnes de l’Atlas, à la découverte des paysages verdoyants des vallées de l’Ourika et d’Asni, avant de rejoindre Imlil, un village de montagne traditionnel entouré de sommets impressionnants et offrant de superbes vues sur le mont Toubkal, le plus haut sommet d’Afrique du Nord. Continuez à travers les villages amazighs, les terrasses agricoles, les routes de montagne et les magnifiques paysages naturels. Dans la vallée de l’Ourika, découvrez les célèbres cascades de Setti Fatma et profitez d’une randonnée accompagnée au cœur des montagnes. Découvrez l’architecture berbère traditionnelle, l’agriculture de montagne et la vie quotidienne des communautés locales. Dans l’après-midi, quittez les montagnes pour rejoindre les paysages rocheux extraordinaires du désert d’Agafay. Arrivez dans un magnifique campement entouré de collines désertiques et de grands espaces. Détendez-vous, explorez les environs, prenez de belles photos et admirez les couleurs spectaculaires du coucher de soleil dans une atmosphère paisible. Entre vallées verdoyantes, cascades et paysages désertiques, cette expérience réunit nature, culture, aventure et hospitalité marocaine.',
+
+    es: 'Descubre la increíble diversidad de Marruecos en una inolvidable excursión de día completo desde Marrakech a través de los Tres Valles del Atlas, las famosas cascadas de Ourika y los impresionantes paisajes del desierto de Agafay. La aventura comienza con un recorrido panorámico por las montañas del Atlas, descubriendo los paisajes verdes de los valles de Ourika y Asni antes de llegar a Imlil, un pueblo tradicional de montaña rodeado de impresionantes cumbres y con espectaculares vistas del monte Toubkal, la montaña más alta del norte de África. Continúa el viaje por pueblos amazigh tradicionales, campos en terrazas, carreteras de montaña y paisajes naturales. En el valle de Ourika descubrirás las famosas cascadas de Setti Fatma y disfrutarás de una caminata guiada por las montañas, con tiempo para conocer el entorno local y fotografiar las cascadas. Durante el recorrido aprenderás sobre la arquitectura bereber, la agricultura de montaña y la vida cotidiana de las comunidades locales. Por la tarde, deja atrás las montañas y dirígete hacia los extraordinarios paisajes rocosos del desierto de Agafay. Llegarás a un hermoso campamento rodeado de colinas desérticas y amplios paisajes. Relájate, explora los alrededores, toma fotografías inolvidables y contempla los espectaculares colores del atardecer en un ambiente tranquilo. Desde los verdes valles de montaña y las cascadas hasta los paisajes rocosos de Agafay, esta experiencia combina naturaleza, cultura, aventura y auténtica hospitalidad marroquí.',
+  },
+
+  // EXPERIENCE DETAILS
+  category: 'full-day',
+  duration: '12-13 hours',
+  price: 200,
+  difficulty: 'Moderate',
+  groupSize: '2-7 guests',
+
+  // IMAGES
+  image: '/images/three valleys -Ourika- Imlil - Agafay desert/imlil-berber-village-mountain-view.jpg',
+
+  gallery: [
+    '/images/three valleys -Ourika- Imlil - Agafay desert/setti-fatma-seven-waterfalls-ourika-valley.jpg',
+    '/images/three valleys -Ourika- Imlil - Agafay desert/setti-fatma-mountain-hiking-trail-pick-from-marrakesh.png',
+    '/images/three valleys -Ourika- Imlil - Agafay desert/ourika-valley-waterfalls-mountains-hiking-snacks.avif',
+    '/images/three valleys -Ourika- Imlil - Agafay desert/ourika-valley-seven-waterfalls-morocco.webp',
+    '/images/three valleys -Ourika- Imlil - Agafay desert/imlil-valley-river-and-mountain-landscape.webp',
+    '/images/three valleys -Ourika- Imlil - Agafay desert/imlil-berber-village-mountain-view.jpg',
+    '/images/three valleys -Ourika- Imlil - Agafay desert/imlil-atlas-mountains-hiking-trails.jpg',
+  ],
+
+  // HIGHLIGHTS
+  highlights: {
+    en: [
+      'Discover the Three Valleys of the Atlas Mountains',
+      'Explore traditional villages and mountain landscapes around Imlil',
+      'Enjoy a guided walk to the famous Ourika waterfalls',
+      'Discover Amazigh culture and traditional mountain life',
+      'Travel through spectacular Atlas Mountain roads and viewpoints',
+      'Explore the unique rocky landscapes of the Agafay Desert',
+      'Admire the beautiful sunset over the Agafay hills',
+      'Relax and enjoy the peaceful atmosphere of a desert camp',
+      'Comfortable round-trip transport from Marrakech',
+    ],
+
+    fr: [
+      'Découvrez les trois vallées des montagnes de l’Atlas',
+      'Explorez les villages traditionnels et les paysages de montagne autour d’Imlil',
+      'Profitez d’une randonnée vers les célèbres cascades de l’Ourika',
+      'Découvrez la culture amazighe et la vie traditionnelle en montagne',
+      'Traversez les magnifiques routes et points de vue de l’Atlas',
+      'Explorez les paysages rocheux uniques du désert d’Agafay',
+      'Admirez le magnifique coucher de soleil sur les collines d’Agafay',
+      'Détendez-vous dans l’atmosphère paisible d’un campement du désert',
+      'Transport confortable aller-retour depuis Marrakech',
+    ],
+
+    es: [
+      'Descubre los Tres Valles de las montañas del Atlas',
+      'Explora pueblos tradicionales y paisajes de montaña alrededor de Imlil',
+      'Disfruta de una caminata hasta las famosas cascadas de Ourika',
+      'Descubre la cultura amazigh y la vida tradicional de montaña',
+      'Recorre las espectaculares carreteras y miradores del Atlas',
+      'Explora los paisajes rocosos del desierto de Agafay',
+      'Contempla el hermoso atardecer sobre las colinas de Agafay',
+      'Relájate y disfruta del ambiente tranquilo de un campamento en el desierto',
+      'Transporte cómodo de ida y vuelta desde Marrakech',
+    ],
+  },
+
+  // ITINERARY
+  itinerary: [
+    {
+      time: '07:30',
+      title: {
+        en: 'Departure from Marrakech',
+        fr: 'Départ de Marrakech',
+        es: 'Salida desde Marrakech',
+      },
+      desc: {
+        en: 'Meet your driver and local guide in Marrakech and begin your full-day Atlas and desert adventure. Enjoy a comfortable journey towards the mountains, passing beautiful landscapes and traditional villages.',
+        fr: 'Retrouvez votre chauffeur et votre guide local à Marrakech et commencez votre journée à travers l’Atlas et le désert. Profitez d’un trajet confortable vers les montagnes en traversant de magnifiques paysages et des villages traditionnels.',
+        es: 'Reúnete con tu conductor y guía local en Marrakech y comienza tu aventura por el Atlas y el desierto. Disfruta de un cómodo recorrido hacia las montañas, atravesando paisajes espectaculares y pueblos tradicionales.',
+      },
+    },
+
+    {
+      time: '08:30',
+      title: {
+        en: 'Ourika Valley & Traditional Villages',
+        fr: 'Vallée de l’Ourika et villages traditionnels',
+        es: 'Valle de Ourika y pueblos tradicionales',
+      },
+      desc: {
+        en: 'Discover the beautiful Ourika Valley, known for its green landscapes, traditional Amazigh villages and mountain scenery. Learn about local agriculture, traditional architecture and everyday life in the Atlas Mountains.',
+        fr: 'Découvrez la magnifique vallée de l’Ourika, connue pour ses paysages verdoyants, ses villages amazighs et ses montagnes. Découvrez l’agriculture locale, l’architecture traditionnelle et la vie quotidienne dans l’Atlas.',
+        es: 'Descubre el hermoso valle de Ourika, conocido por sus paisajes verdes, pueblos amazigh tradicionales y montañas. Aprende sobre la agricultura local, la arquitectura tradicional y la vida cotidiana del Atlas.',
+      },
+    },
+
+    {
+      time: '09:30',
+      title: {
+        en: 'Setti Fatma Waterfalls & Mountain Walk',
+        fr: 'Cascades de Setti Fatma et randonnée en montagne',
+        es: 'Cascadas de Setti Fatma y caminata por la montaña',
+      },
+      desc: {
+        en: 'Explore the famous Setti Fatma waterfalls with a local mountain guide. Follow the mountain paths, discover the natural beauty of the river and enjoy spectacular views of the surrounding valley. The walk includes uneven and sometimes steep terrain, so comfortable walking shoes are recommended.',
+        fr: 'Découvrez les célèbres cascades de Setti Fatma avec un guide local de montagne. Suivez les sentiers, admirez la beauté naturelle de la rivière et profitez des magnifiques vues sur la vallée. Le parcours comprend des terrains irréguliers et parfois escarpés. Des chaussures de marche confortables sont recommandées.',
+        es: 'Descubre las famosas cascadas de Setti Fatma acompañado por un guía local de montaña. Recorre los senderos, contempla la belleza natural del río y disfruta de las vistas del valle. El camino incluye terrenos irregulares y algunos tramos empinados, por lo que se recomienda llevar calzado cómodo.',
+      },
+    },
+
+    {
+      time: '11:30',
+      title: {
+        en: 'Asni Valley & Scenic Mountain Roads',
+        fr: 'Vallée d’Asni et routes panoramiques de montagne',
+        es: 'Valle de Asni y carreteras panorámicas de montaña',
+      },
+      desc: {
+        en: 'Continue towards the beautiful Asni Valley, enjoying panoramic views of the High Atlas Mountains, traditional settlements and terraced agricultural fields. Discover another side of mountain life and stop at scenic viewpoints along the route.',
+        fr: 'Continuez vers la magnifique vallée d’Asni et profitez des panoramas sur le Haut Atlas, les villages traditionnels et les terrasses agricoles. Découvrez une autre facette de la vie montagnarde et arrêtez-vous aux plus beaux points de vue.',
+        es: 'Continúa hacia el hermoso valle de Asni y disfruta de vistas panorámicas del Alto Atlas, pueblos tradicionales y campos agrícolas en terrazas. Descubre otra forma de vida en las montañas y haz paradas en miradores panorámicos.',
+      },
+    },
+
+    {
+      time: '13:00',
+      title: {
+        en: 'Imlil Mountain Village & Local Culture',
+        fr: 'Village de montagne d’Imlil et culture locale',
+        es: 'Pueblo de montaña de Imlil y cultura local',
+      },
+      desc: {
+        en: 'Reach Imlil, a beautiful mountain village at the foot of Mount Toubkal. Discover its traditional Amazigh architecture, mountain scenery and local lifestyle. Enjoy time to explore the village and admire the spectacular High Atlas surroundings.',
+        fr: 'Rejoignez Imlil, un magnifique village de montagne au pied du mont Toubkal. Découvrez son architecture amazighe traditionnelle, ses paysages de montagne et le mode de vie local. Profitez d’un moment pour explorer le village et admirer les paysages du Haut Atlas.',
+        es: 'Llega a Imlil, un hermoso pueblo de montaña situado a los pies del monte Toubkal. Descubre su arquitectura amazigh tradicional, sus paisajes montañosos y el estilo de vida local. Disfruta de tiempo para explorar el pueblo y admirar el Alto Atlas.',
+      },
+    },
+
+    {
+      time: '15:00',
+      title: {
+        en: 'Journey Towards the Agafay Desert',
+        fr: 'Route vers le désert d’Agafay',
+        es: 'Viaje hacia el desierto de Agafay',
+      },
+      desc: {
+        en: 'Leave the mountain landscapes behind and travel towards the unique rocky desert of Agafay. Enjoy the changing scenery as green valleys give way to dry hills and open desert landscapes.',
+        fr: 'Quittez les paysages montagneux et prenez la route vers le désert rocheux d’Agafay. Admirez les changements de paysages, des vallées verdoyantes aux collines arides et aux grands espaces désertiques.',
+        es: 'Deja atrás los paisajes de montaña y dirígete hacia el singular desierto rocoso de Agafay. Disfruta del cambio de paisajes, desde los valles verdes hasta las colinas áridas y los espacios abiertos del desierto.',
+      },
+    },
+
+    {
+      time: '17:00',
+      title: {
+        en: 'Agafay Desert Camp & Sunset',
+        fr: 'Campement dans le désert d’Agafay et coucher du soleil',
+        es: 'Campamento en el desierto de Agafay y atardecer',
+      },
+      desc: {
+        en: 'Arrive at a beautiful desert camp surrounded by the rocky hills of Agafay. Relax, explore the surroundings and admire the changing colours of the desert as the sun sets over the landscape. Take photographs and experience the unique atmosphere of the Moroccan desert.',
+        fr: 'Arrivez dans un magnifique campement entouré des collines rocheuses d’Agafay. Détendez-vous, explorez les environs et admirez les couleurs changeantes du désert au coucher du soleil. Prenez des photos et découvrez l’atmosphère unique du désert marocain.',
+        es: 'Llega a un hermoso campamento rodeado de las colinas rocosas de Agafay. Relájate, explora los alrededores y contempla cómo cambian los colores del desierto durante la puesta de sol. Haz fotografías y vive el ambiente único del desierto marroquí.',
+      },
+    },
+
+    {
+      time: '19:00',
+      title: {
+        en: 'Return to Marrakech',
+        fr: 'Retour à Marrakech',
+        es: 'Regreso a Marrakech',
+      },
+      desc: {
+        en: 'After an unforgettable day exploring the Atlas Mountains, traditional villages, waterfalls and Agafay Desert, enjoy a comfortable drive back to Marrakech.',
+        fr: 'Après une journée inoubliable à explorer les montagnes de l’Atlas, les villages traditionnels, les cascades et le désert d’Agafay, profitez d’un trajet confortable pour retourner à Marrakech.',
+        es: 'Después de un día inolvidable explorando las montañas del Atlas, los pueblos tradicionales, las cascadas y el desierto de Agafay, disfruta de un cómodo regreso a Marrakech.',
+      },
+    },
+  ],
+
+  // WHAT'S INCLUDED
+  included: {
+    en: [
+      'Comfortable round-trip transport from Marrakech',
+      'Professional local driver',
+      'Local mountain guide for the Ourika waterfalls walk',
+      'Guided cultural discoveries along the route',
+      'Visit to the Three Valleys and Imlil',
+      'Agafay Desert camp visit',
+    ],
+
+    fr: [
+      'Transport confortable aller-retour depuis Marrakech',
+      'Chauffeur professionnel local',
+      'Guide local de montagne pour la randonnée aux cascades de l’Ourika',
+      'Découvertes culturelles accompagnées pendant le parcours',
+      'Visite des trois vallées et d’Imlil',
+      'Visite d’un campement dans le désert d’Agafay',
+    ],
+
+    es: [
+      'Transporte cómodo de ida y vuelta desde Marrakech',
+      'Conductor profesional local',
+      'Guía local de montaña para la caminata a las cascadas de Ourika',
+      'Descubrimientos culturales guiados durante el recorrido',
+      'Visita a los Tres Valles e Imlil',
+      'Visita a un campamento en el desierto de Agafay',
+    ],
+  },
+
+  // WHAT'S NOT INCLUDED
+  notIncluded: {
+    en: [
+      'Personal expenses and souvenirs',
+      'Optional activities at the Agafay camp',
+      'Tips and gratuities',
+    ],
+
+    fr: [
+      'Dépenses personnelles et souvenirs',
+      'Activités facultatives au campement d’Agafay',
+      'Pourboires',
+    ],
+
+    es: [
+      'Gastos personales y recuerdos',
+      'Actividades opcionales en el campamento de Agafay',
+      'Propinas',
+    ],
+  },
+
+  // RATINGS & VISIBILITY
+  rating: 4.80,
+  reviewsCount: 71,
+  featured: true,
+}, 
+
+//merzouga
+{
+  id: 'merzouga-desert',
+  slug: '3-day-merzouga-sahara-desert-tour-from-marrakech',
+  title: {
+    en: '3-Day Merzouga Sahara Desert Adventure',
+    fr: 'Circuit de 3 jours dans le désert du Sahara à Merzouga',
+    es: 'Aventura de 3 días en el desierto del Sahara de Merzouga'
+  },
+  shortDesc: {
+    en: 'Cross the Atlas Mountains, discover ancient kasbahs and experience a magical night among the Sahara dunes.',
+    fr: 'Traversez les montagnes de l’Atlas, découvrez d’anciennes kasbahs et vivez une nuit magique au cœur des dunes du Sahara.',
+    es: 'Cruza las montañas del Atlas, descubre antiguas kasbahs y vive una noche mágica entre las dunas del Sahara.'
+  },
+  longDesc: {
+    en: 'Set off from Marrakech on an unforgettable three-day journey to the Merzouga Desert. Travel across the spectacular High Atlas Mountains, visit traditional Berber villages and explore the historic Kasbah of Aït Ben Haddou. Continue through the dramatic landscapes of southern Morocco, passing through the Dades Valley and the impressive Todra Gorges. In Merzouga, enjoy a camel trek across the golden Erg Chebbi dunes, watch the sunset over the Sahara and spend the night in a desert camp under a sky full of stars. Experience the hospitality, landscapes and traditions of southern Morocco before returning to Marrakech.',
+    fr: 'Partez de Marrakech pour un voyage inoubliable de trois jours vers le désert de Merzouga. Traversez les magnifiques montagnes du Haut Atlas, découvrez des villages berbères traditionnels et explorez la célèbre kasbah d’Aït Ben Haddou. Continuez à travers les paysages du sud marocain, la vallée du Dadès et les impressionnantes gorges du Todra. À Merzouga, profitez d’une balade à dos de chameau dans les dunes dorées de l’Erg Chebbi, admirez le coucher du soleil et passez une nuit dans un campement saharien sous un magnifique ciel étoilé. Découvrez l’hospitalité et les traditions du sud du Maroc avant de retourner à Marrakech.',
+    es: 'Sal de Marrakech para vivir un viaje inolvidable de tres días hacia el desierto de Merzouga. Cruza las espectaculares montañas del Alto Atlas, descubre pueblos bereberes tradicionales y visita la famosa kasbah de Ait Ben Haddou. Continúa por los impresionantes paisajes del sur de Marruecos, el valle del Dades y las gargantas del Todra. Al llegar a Merzouga, disfruta de un paseo en camello por las dunas doradas de Erg Chebbi, contempla la puesta de sol y pasa la noche en un campamento del desierto bajo un cielo lleno de estrellas. Descubre la hospitalidad y las tradiciones del sur de Marruecos antes de regresar a Marrakech.'
+  },
+  category: 'Sahara-Desert',
+  duration: '3 days',
+  price: 400,
+  originalPrice: 475,
+  difficulty: 'Easy',
+  groupSize: '2-16 guests',
+  image: '/images/Merzouga Sahara Desert Tour/merzouga-sahara-desert-golden-sand-dunes.avif',
+  gallery: [
+    '/images/Merzouga Sahara Desert Tour/merzouga-sahara-desert-golden-sand-dunes.avif',
+    '/images/Merzouga Sahara Desert Tour/merzouga-camel-trekking-sahara-desert.avif',
+    '/images/Merzouga Sahara Desert Tour/kasbah-ait-ben-hadou.avif',
+    '/images/Merzouga Sahara Desert Tour/merzouga-sahara-desert-berber-village.avif',
+    '/images/Merzouga Sahara Desert Tour/merzouga-sahara-desert-berber-villages.avif',
+    '/images/Merzouga Sahara Desert Tour/merzouga-desert-camp-traditional-tents.avif',
+    '/images/Merzouga Sahara Desert Tour/merzouga-sahara-sunset-over-sand-dunes.avif',
+    '/images/Merzouga Sahara Desert Tour/merzouga-4x4-desert-adventure-morocco.avif',
+    '/images/Merzouga Sahara Desert Tour/merzouga-sahara-desert-starry-night-sky.avif',
+    '/images/Merzouga Sahara Desert Tour/erg-chebbi-dunes-merzouga-morocco.avif',
+  ],
+  highlights: {
+    en: [
+      'Journey across the High Atlas Mountains',
+      'Visit the UNESCO-listed Aït Ben Haddou Kasbah',
+      'Discover the Dades Valley and Todra Gorges',
+      'Explore the golden Erg Chebbi dunes',
+      'Camel trek at sunset in the Sahara',
+      'Overnight stay in a desert camp',
+      'Traditional Moroccan dinner and breakfast',
+      'Stargazing in the Sahara Desert'
+    ],
+    fr: [
+      'Traversée des montagnes du Haut Atlas',
+      'Visite de la kasbah d’Aït Ben Haddou, classée à l’UNESCO',
+      'Découverte de la vallée du Dadès et des gorges du Todra',
+      'Exploration des dunes dorées de l’Erg Chebbi',
+      'Balade à dos de chameau au coucher du soleil',
+      'Nuit dans un campement saharien',
+      'Dîner traditionnel marocain et petit-déjeuner',
+      'Observation des étoiles dans le désert'
+    ],
+    es: [
+      'Ruta por las montañas del Alto Atlas',
+      'Visita a la kasbah de Ait Ben Haddou, Patrimonio de la UNESCO',
+      'Descubre el valle del Dades y las gargantas del Todra',
+      'Explora las dunas doradas de Erg Chebbi',
+      'Paseo en camello al atardecer',
+      'Noche en un campamento del desierto',
+      'Cena tradicional marroquí y desayuno',
+      'Observación de estrellas en el Sahara'
+    ]
+  },
+  itinerary: [
+    {
+      time: 'Day 1',
+      title: {
+        en: 'Marrakech – Aït Ben Haddou – Dades Valley',
+        fr: 'Marrakech – Aït Ben Haddou – Vallée du Dadès',
+        es: 'Marrakech – Ait Ben Haddou – Valle del Dades'
+      },
+      desc: {
+        en: 'Depart from Marrakech, cross the High Atlas Mountains through the Tizi n’Tichka Pass and visit the historic Aït Ben Haddou Kasbah. Continue through Ouarzazate and the Valley of Roses before reaching the Dades Valley for the night.',
+        fr: 'Départ de Marrakech, traversée du Haut Atlas par le col de Tizi n’Tichka et visite de la kasbah historique d’Aït Ben Haddou. Continuation vers Ouarzazate et la vallée des Roses avant de rejoindre la vallée du Dadès pour la nuit.',
+        es: 'Salida de Marrakech, travesía del Alto Atlas por el puerto de Tizi n’Tichka y visita de la histórica kasbah de Ait Ben Haddou. Continuación hacia Ouarzazate y el Valle de las Rosas antes de llegar al valle del Dades para pasar la noche.'
+      }
+    },
+    {
+      time: 'Day 2',
+      title: {
+        en: 'Dades Valley – Todra Gorges – Merzouga Desert',
+        fr: 'Vallée du Dadès – Gorges du Todra – Désert de Merzouga',
+        es: 'Valle del Dades – Gargantas del Todra – Desierto de Merzouga'
+      },
+      desc: {
+        en: 'Explore the spectacular Todra Gorges before travelling through traditional desert villages towards Merzouga. Enjoy a camel trek across the Erg Chebbi dunes at sunset and spend the night in a Sahara desert camp.',
+        fr: 'Explorez les impressionnantes gorges du Todra avant de traverser des villages traditionnels en direction de Merzouga. Profitez d’une balade à dos de chameau dans les dunes de l’Erg Chebbi au coucher du soleil et passez la nuit dans un campement saharien.',
+        es: 'Explora las impresionantes gargantas del Todra antes de atravesar pueblos tradicionales hacia Merzouga. Disfruta de un paseo en camello por las dunas de Erg Chebbi al atardecer y pasa la noche en un campamento del Sahara.'
+      }
+    },
+    {
+      time: 'Day 3',
+      title: {
+        en: 'Merzouga – Return to Marrakech',
+        fr: 'Merzouga – Retour à Marrakech',
+        es: 'Merzouga – Regreso a Marrakech'
+      },
+      desc: {
+        en: 'Wake up early to admire the sunrise over the dunes. After breakfast, begin the return journey to Marrakech, enjoying scenic stops along the way.',
+        fr: 'Réveillez-vous tôt pour admirer le lever du soleil sur les dunes. Après le petit-déjeuner, commencez le retour vers Marrakech avec des arrêts panoramiques en chemin.',
+        es: 'Despiértate temprano para admirar el amanecer sobre las dunas. Después del desayuno, comienza el viaje de regreso a Marrakech con paradas panorámicas durante el recorrido.'
+      }
+    }
+  ],
+  included: {
+    en: [
+      'Transport from Marrakech in an air-conditioned vehicle',
+      'Driver and transport expenses',
+      'Accommodation during the tour',
+      'Desert camp overnight stay',
+      'Camel trek in Merzouga',
+      'Breakfasts and dinners as specified in the package'
+    ],
+    fr: [
+      'Transport depuis Marrakech en véhicule climatisé',
+      'Chauffeur et frais de transport',
+      'Hébergement pendant le circuit',
+      'Nuit dans un campement saharien',
+      'Balade à dos de chameau à Merzouga',
+      'Petits-déjeuners et dîners selon le forfait'
+    ],
+    es: [
+      'Transporte desde Marrakech en vehículo climatizado',
+      'Conductor y gastos de transporte',
+      'Alojamiento durante el circuito',
+      'Noche en un campamento del desierto',
+      'Paseo en camello en Merzouga',
+      'Desayunos y cenas según el paquete'
+    ]
+  },
+  notIncluded: {
+    en: [
+      'Lunches',
+      'Drinks',
+      'Optional activities',
+      'Personal expenses',
+      'Tips'
+    ],
+    fr: [
+      'Déjeuners',
+      'Boissons',
+      'Activités optionnelles',
+      'Dépenses personnelles',
+      'Pourboires'
+    ],
+    es: [
+      'Almuerzos',
+      'Bebidas',
+      'Actividades opcionales',
+      'Gastos personales',
+      'Propinas'
+    ]
+  },
+  rating: 4.7,
+  reviewsCount: 53,
+  featured: true,
+},
+
+
+// trois vallee avec diner a agafay
+{
+  // BASIC INFORMATION
+  id: 'three-valleys-agafay Dinner',
+  slug: 'three-valleys-day-trip-from-marrakech',
+
+  title: {
+    en: 'Three Valleys, Imlil & Ourika Waterfalls with Agafay Desert Dinner',
+    fr: 'Trois Vallées, Imlil et Cascades de l’Ourika avec dîner dans le désert d’Agafay',
+    es: 'Tres Valles, Imlil y Cascadas de Ourika con Cena en el Desierto de Agafay',
+  },
+
+  shortDesc: {
+    en: 'Explore three spectacular Atlas Mountain landscapes, discover the Ourika waterfalls, visit traditional Berber villages and finish with a magical Moroccan dinner in the Agafay Desert.',
+    fr: 'Explorez trois magnifiques paysages de l’Atlas, découvrez les cascades de l’Ourika, visitez des villages berbères traditionnels et terminez par un dîner marocain magique dans le désert d’Agafay.',
+    es: 'Explora tres espectaculares paisajes del Atlas, descubre las cascadas de Ourika, visita pueblos bereberes tradicionales y termina con una cena marroquí mágica en el desierto de Agafay.',
+  },
+
+  longDesc: {
+    en: 'Discover the incredible diversity of Morocco on an unforgettable full-day journey from Marrakech through the Three Valleys of the Atlas Mountains, the famous Ourika waterfalls and the beautiful Agafay Desert. Your adventure begins with a scenic drive into the Atlas Mountains, exploring the green landscapes of the Ourika and Asni valleys before reaching Imlil, a traditional mountain village surrounded by impressive peaks and spectacular views of Mount Toubkal, North Africa’s highest mountain. Continue your journey through authentic Amazigh villages, terraced fields, mountain roads and beautiful natural scenery. In the Ourika Valley, discover the famous Setti Fatma waterfalls and enjoy a guided walk through the mountain landscape, with opportunities to experience the local atmosphere and photograph the waterfalls. Along the way, learn about traditional Berber architecture, mountain farming and the everyday life of local communities. In the afternoon, leave the mountains behind and travel towards the extraordinary rocky landscapes of the Agafay Desert. As the sun begins to set, arrive at a traditional desert camp and enjoy a memorable Moroccan dinner in a beautiful setting surrounded by desert hills. Experience the flavours of Moroccan cuisine, relax under the open sky and enjoy the peaceful atmosphere of Agafay before returning to Marrakech. From green mountain valleys and cascading waterfalls to the desert landscapes of Agafay, this experience combines nature, culture, adventure and Moroccan hospitality in one remarkable day.',
+
+    fr: 'Découvrez la diversité exceptionnelle du Maroc lors d’une journée inoubliable au départ de Marrakech, à travers les trois vallées de l’Atlas, les célèbres cascades de l’Ourika et les magnifiques paysages du désert d’Agafay. Votre aventure commence par une route panoramique dans les montagnes de l’Atlas, à la découverte des paysages verdoyants des vallées de l’Ourika et d’Asni, avant de rejoindre Imlil, un village de montagne traditionnel entouré de sommets impressionnants et offrant de superbes vues sur le mont Toubkal, le plus haut sommet d’Afrique du Nord. Continuez à travers les villages amazighs, les terrasses agricoles, les routes de montagne et les magnifiques paysages naturels. Dans la vallée de l’Ourika, découvrez les célèbres cascades de Setti Fatma et profitez d’une randonnée accompagnée au cœur des montagnes. Découvrez l’architecture berbère traditionnelle, l’agriculture de montagne et la vie quotidienne des communautés locales. Dans l’après-midi, quittez les montagnes pour rejoindre les paysages rocheux extraordinaires du désert d’Agafay. Au coucher du soleil, arrivez dans un camp traditionnel et profitez d’un dîner marocain mémorable dans un cadre magnifique entouré de collines désertiques. Découvrez les saveurs de la cuisine marocaine et profitez de l’atmosphère paisible du désert avant de retourner à Marrakech. Entre vallées verdoyantes, cascades et paysages désertiques, cette expérience réunit nature, culture, aventure et hospitalité marocaine.',
+
+    es: 'Descubre la increíble diversidad de Marruecos en una inolvidable excursión de día completo desde Marrakech a través de los Tres Valles del Atlas, las famosas cascadas de Ourika y los impresionantes paisajes del desierto de Agafay. La aventura comienza con un recorrido panorámico por las montañas del Atlas, descubriendo los paisajes verdes de los valles de Ourika y Asni antes de llegar a Imlil, un pueblo tradicional de montaña rodeado de impresionantes cumbres y con espectaculares vistas del monte Toubkal, la montaña más alta del norte de África. Continúa el viaje por pueblos amazigh tradicionales, campos en terrazas, carreteras de montaña y paisajes naturales. En el valle de Ourika descubrirás las famosas cascadas de Setti Fatma y disfrutarás de una caminata guiada por las montañas, con tiempo para conocer el entorno local y fotografiar las cascadas. Durante el recorrido aprenderás sobre la arquitectura bereber, la agricultura de montaña y la vida cotidiana de las comunidades locales. Por la tarde, deja atrás las montañas y dirígete hacia los extraordinarios paisajes rocosos del desierto de Agafay. Cuando comienza a ponerse el sol, llegarás a un campamento tradicional donde disfrutarás de una memorable cena marroquí rodeado de colinas desérticas. Descubre los sabores de la gastronomía marroquí, relájate bajo el cielo abierto y disfruta de la tranquilidad de Agafay antes de regresar a Marrakech. Desde los verdes valles de montaña y las cascadas hasta los paisajes desérticos de Agafay, esta experiencia combina naturaleza, cultura, aventura y hospitalidad marroquí en un solo día.',
+  },
+
+  // EXPERIENCE DETAILS
+  category: 'full-day',
+  duration: '12-13 hours',
+  price: 300, 
+  difficulty: 'Moderate',
+  groupSize: '2-7 guests',
+
+  // IMAGES
+  image: '/images/three valleys -Ourika- Imlil - Agafay desert/three-valleys-atlas-mountains-morocco.jpg',
+
+  gallery: [
+    '/images/three valleys -Ourika- Imlil - Agafay desert/setti-fatma-seven-waterfalls-ourika-valley.jpg',
+    '/images/three valleys -Ourika- Imlil - Agafay desert/setti-fatma-mountain-hiking-trail-pick-from-marrakesh.png',
+    '/images/three valleys -Ourika- Imlil - Agafay desert/ourika-valley-waterfalls-mountains-hiking-snacks.avif',
+   ' /images/three valleys -Ourika- Imlil - Agafay desert/ourika-valley-seven-waterfalls-morocco.webp',
+    '/images/three valleys -Ourika- Imlil - Agafay desert/imlil-valley-river-and-mountain-landscape.webp',
+    '/images/three valleys -Ourika- Imlil - Agafay desert/imlil-berber-village-mountain-view.jpg',
+    '/images/three valleys -Ourika- Imlil - Agafay desert/imlil-atlas-mountains-hiking-trails.jpg',
+    '/images/three valleys -Ourika- Imlil - Agafay desert/gafay-desert-moroccan-dinner-under-stars.jpg',
+    
+   
+  ],
+
+  // HIGHLIGHTS
+  highlights: {
+    en: [
+      'Discover the Three Valleys of the Atlas Mountains',
+      'Explore traditional villages and mountain landscapes around Imlil',
+      'Enjoy a guided walk to the famous Ourika waterfalls',
+      'Discover Amazigh culture and traditional mountain life',
+      'Travel through spectacular Atlas Mountain roads and viewpoints',
+      'Experience the unique rocky landscapes of the Agafay Desert',
+      'Watch the sunset over the Agafay hills',
+      'Enjoy a traditional Moroccan dinner at a desert camp',
+      'Comfortable round-trip transport from Marrakech',
+    ],
+
+    fr: [
+      'Découvrez les trois vallées des montagnes de l’Atlas',
+      'Explorez les villages traditionnels et les paysages de montagne autour d’Imlil',
+      'Profitez d’une randonnée vers les célèbres cascades de l’Ourika',
+      'Découvrez la culture amazighe et la vie traditionnelle en montagne',
+      'Traversez les magnifiques routes et points de vue de l’Atlas',
+      'Explorez les paysages rocheux uniques du désert d’Agafay',
+      'Admirez le coucher du soleil sur les collines d’Agafay',
+      'Savourez un dîner marocain traditionnel dans un camp du désert',
+      'Transport confortable aller-retour depuis Marrakech',
+    ],
+
+    es: [
+      'Descubre los Tres Valles de las montañas del Atlas',
+      'Explora pueblos tradicionales y paisajes de montaña alrededor de Imlil',
+      'Disfruta de una caminata hasta las famosas cascadas de Ourika',
+      'Descubre la cultura amazigh y la vida tradicional de montaña',
+      'Recorre las espectaculares carreteras y miradores del Atlas',
+      'Explora los paisajes rocosos del desierto de Agafay',
+      'Contempla la puesta de sol sobre las colinas de Agafay',
+      'Disfruta de una cena marroquí tradicional en un campamento del desierto',
+      'Transporte cómodo de ida y vuelta desde Marrakech',
+    ],
+  },
+
+  // ITINERARY
+  itinerary: [
+    {
+      time: '07:30',
+
+      title: {
+        en: 'Departure from Marrakech',
+        fr: 'Départ de Marrakech',
+        es: 'Salida desde Marrakech',
+      },
+
+      desc: {
+        en: 'Meet your driver and local guide in Marrakech and begin your full-day Atlas and desert adventure. Enjoy a comfortable journey towards the mountains, passing beautiful landscapes and traditional villages.',
+        fr: 'Retrouvez votre chauffeur et votre guide local à Marrakech et commencez votre journée à travers l’Atlas et le désert. Profitez d’un trajet confortable vers les montagnes en traversant de magnifiques paysages et des villages traditionnels.',
+        es: 'Reúnete con tu conductor y guía local en Marrakech y comienza tu aventura por el Atlas y el desierto. Disfruta de un cómodo recorrido hacia las montañas, atravesando paisajes espectaculares y pueblos tradicionales.',
+      },
+    },
+
+    {
+      time: '08:30',
+
+      title: {
+        en: 'Ourika Valley & Traditional Villages',
+        fr: 'Vallée de l’Ourika et villages traditionnels',
+        es: 'Valle de Ourika y pueblos tradicionales',
+      },
+
+      desc: {
+        en: 'Discover the beautiful Ourika Valley, known for its green landscapes, traditional Amazigh villages and mountain scenery. Learn about local agriculture, traditional architecture and everyday life in the Atlas Mountains.',
+        fr: 'Découvrez la magnifique vallée de l’Ourika, connue pour ses paysages verdoyants, ses villages amazighs et ses montagnes. Découvrez l’agriculture locale, l’architecture traditionnelle et la vie quotidienne dans l’Atlas.',
+        es: 'Descubre el hermoso valle de Ourika, conocido por sus paisajes verdes, pueblos amazigh tradicionales y montañas. Aprende sobre la agricultura local, la arquitectura tradicional y la vida cotidiana del Atlas.',
+      },
+    },
+
+    {
+      time: '09:30',
+
+      title: {
+        en: 'Setti Fatma Waterfalls & Mountain Walk',
+        fr: 'Cascades de Setti Fatma et randonnée en montagne',
+        es: 'Cascadas de Setti Fatma y caminata por la montaña',
+      },
+
+      desc: {
+        en: 'Explore the famous Setti Fatma waterfalls with a local mountain guide. Follow the mountain paths, discover the natural beauty of the river and enjoy spectacular views of the surrounding valley. The walk includes uneven and sometimes steep terrain, so comfortable walking shoes are recommended.',
+        fr: 'Découvrez les célèbres cascades de Setti Fatma avec un guide local de montagne. Suivez les sentiers, admirez la beauté naturelle de la rivière et profitez des magnifiques vues sur la vallée. Le parcours comprend des terrains irréguliers et parfois escarpés. Des chaussures de marche confortables sont recommandées.',
+        es: 'Descubre las famosas cascadas de Setti Fatma acompañado por un guía local de montaña. Recorre los senderos, contempla la belleza natural del río y disfruta de las vistas del valle. El camino incluye terrenos irregulares y algunos tramos empinados, por lo que se recomienda llevar calzado cómodo.',
+      },
+    },
+
+    {
+      time: '11:30',
+
+      title: {
+        en: 'Asni Valley & Scenic Mountain Roads',
+        fr: 'Vallée d’Asni et routes panoramiques de montagne',
+        es: 'Valle de Asni y carreteras panorámicas de montaña',
+      },
+
+      desc: {
+        en: 'Continue towards the beautiful Asni Valley, enjoying panoramic views of the High Atlas Mountains, traditional settlements and terraced agricultural fields. Discover another side of mountain life and stop at scenic viewpoints along the route.',
+        fr: 'Continuez vers la magnifique vallée d’Asni et profitez des panoramas sur le Haut Atlas, les villages traditionnels et les terrasses agricoles. Découvrez une autre facette de la vie montagnarde et arrêtez-vous aux plus beaux points de vue.',
+        es: 'Continúa hacia el hermoso valle de Asni y disfruta de vistas panorámicas del Alto Atlas, pueblos tradicionales y campos agrícolas en terrazas. Descubre otra forma de vida en las montañas y haz paradas en miradores panorámicos.',
+      },
+    },
+
+    {
+      time: '13:00',
+
+      title: {
+        en: 'Imlil Mountain Village & Local Culture',
+        fr: 'Village de montagne d’Imlil et culture locale',
+        es: 'Pueblo de montaña de Imlil y cultura local',
+      },
+
+      desc: {
+        en: 'Reach Imlil, a beautiful mountain village at the foot of Mount Toubkal. Discover its traditional Amazigh architecture, mountain scenery and local lifestyle. Enjoy time to explore the village and admire the spectacular High Atlas surroundings.',
+        fr: 'Rejoignez Imlil, un magnifique village de montagne au pied du mont Toubkal. Découvrez son architecture amazighe traditionnelle, ses paysages de montagne et le mode de vie local. Profitez d’un moment pour explorer le village et admirer les paysages du Haut Atlas.',
+        es: 'Llega a Imlil, un hermoso pueblo de montaña situado a los pies del monte Toubkal. Descubre su arquitectura amazigh tradicional, sus paisajes montañosos y el estilo de vida local. Disfruta de tiempo para explorar el pueblo y admirar el Alto Atlas.',
+      },
+    },
+
+    {
+      time: '14:30',
+
+      title: {
+        en: 'Journey Towards the Agafay Desert',
+        fr: 'Route vers le désert d’Agafay',
+        es: 'Viaje hacia el desierto de Agafay',
+      },
+
+      desc: {
+        en: 'Leave the mountain landscapes behind and travel towards the unique rocky desert of Agafay. Enjoy the changing scenery as green valleys give way to dry hills and open desert landscapes.',
+        fr: 'Quittez les paysages montagneux et prenez la route vers le désert rocheux d’Agafay. Admirez les changements de paysages, des vallées verdoyantes aux collines arides et aux grands espaces désertiques.',
+        es: 'Deja atrás los paisajes de montaña y dirígete hacia el singular desierto rocoso de Agafay. Disfruta del cambio de paisajes, desde los valles verdes hasta las colinas áridas y los espacios abiertos del desierto.',
+      },
+    },
+
+    {
+      time: '17:00',
+
+      title: {
+        en: 'Agafay Desert Camp & Sunset',
+        fr: 'Campement dans le désert d’Agafay et coucher du soleil',
+        es: 'Campamento en el desierto de Agafay y atardecer',
+      },
+
+      desc: {
+        en: 'Arrive at a beautiful desert camp surrounded by the rocky hills of Agafay. Relax, enjoy the peaceful atmosphere and admire the changing colours of the desert as the sun sets over the landscape. Take photographs and experience the unique atmosphere of the Moroccan desert.',
+        fr: 'Arrivez dans un magnifique campement entouré des collines rocheuses d’Agafay. Détendez-vous, profitez du calme et admirez les couleurs changeantes du désert au coucher du soleil. Prenez des photos et découvrez l’atmosphère unique du désert marocain.',
+        es: 'Llega a un hermoso campamento rodeado de las colinas rocosas de Agafay. Relájate, disfruta de la tranquilidad y contempla cómo cambian los colores del desierto durante la puesta de sol. Haz fotografías y vive el ambiente único del desierto marroquí.',
+      },
+    },
+
+    {
+      time: '19:00',
+
+      title: {
+        en: 'Traditional Moroccan Dinner in Agafay',
+        fr: 'Dîner marocain traditionnel à Agafay',
+        es: 'Cena marroquí tradicional en Agafay',
+      },
+
+      desc: {
+        en: 'Enjoy a delicious Moroccan dinner at the desert camp, featuring traditional local dishes and authentic Moroccan flavours. Share a memorable evening surrounded by the peaceful desert landscape and enjoy the warm hospitality of your hosts.',
+        fr: 'Savourez un délicieux dîner marocain dans le campement, composé de plats traditionnels et de saveurs authentiques. Partagez une soirée mémorable au cœur du paysage désertique et profitez de l’hospitalité chaleureuse de vos hôtes.',
+        es: 'Disfruta de una deliciosa cena marroquí en el campamento, con platos tradicionales y auténticos sabores locales. Comparte una velada inolvidable rodeado del tranquilo paisaje desértico y disfruta de la cálida hospitalidad de tus anfitriones.',
+      },
+    },
+
+    {
+      time: '20:30',
+
+      title: {
+        en: 'Return to Marrakech',
+        fr: 'Retour à Marrakech',
+        es: 'Regreso a Marrakech',
+      },
+
+      desc: {
+        en: 'After an unforgettable day exploring the Atlas Mountains, waterfalls and Agafay Desert, enjoy a comfortable drive back to Marrakech.',
+        fr: 'Après une journée inoubliable à explorer les montagnes de l’Atlas, les cascades et le désert d’Agafay, profitez d’un trajet confortable pour retourner à Marrakech.',
+        es: 'Después de un día inolvidable explorando las montañas del Atlas, las cascadas y el desierto de Agafay, disfruta de un cómodo regreso a Marrakech.',
+      },
+    },
+  ],
+
+  // WHAT'S INCLUDED
+  included: {
+    en: [
+      'Comfortable round-trip transport from Marrakech',
+      'Professional local driver',
+      'Local mountain guide for the Ourika waterfalls walk',
+      'Guided cultural discoveries along the route',
+      'Visit to the Three Valleys and Imlil',
+      'Traditional Moroccan dinner in Agafay',
+      'Desert camp experience',
+    ],
+
+    fr: [
+      'Transport confortable aller-retour depuis Marrakech',
+      'Chauffeur professionnel local',
+      'Guide local de montagne pour la randonnée aux cascades de l’Ourika',
+      'Découvertes culturelles accompagnées pendant le parcours',
+      'Visite des trois vallées et d’Imlil',
+      'Dîner marocain traditionnel à Agafay',
+      'Expérience dans un campement du désert',
+    ],
+
+    es: [
+      'Transporte cómodo de ida y vuelta desde Marrakech',
+      'Conductor profesional local',
+      'Guía local de montaña para la caminata a las cascadas de Ourika',
+      'Descubrimientos culturales guiados durante el recorrido',
+      'Visita a los Tres Valles e Imlil',
+      'Cena marroquí tradicional en Agafay',
+      'Experiencia en un campamento del desierto',
+    ],
+  },
+
+  // WHAT'S NOT INCLUDED
+  notIncluded: {
+    en: [
+      'Drinks during dinner unless specified',
+      'Personal expenses and souvenirs',
+      'Optional activities at the Agafay camp',
+      'Tips and gratuities',
+    ],
+
+    fr: [
+      'Boissons pendant le dîner, sauf indication contraire',
+      'Dépenses personnelles et souvenirs',
+      'Activités facultatives au campement d’Agafay',
+      'Pourboires',
+    ],
+
+    es: [
+      'Bebidas durante la cena, salvo que se indique lo contrario',
+      'Gastos personales y recuerdos',
+      'Actividades opcionales en el campamento de Agafay',
+      'Propinas',
+    ],
+  },
+
+  // RATINGS & VISIBILITY
+   rating: 4.80,
+  reviewsCount: 91,
+  featured: false,
+},
+
   //cooking class
 
 {
@@ -216,6 +1110,8 @@ export const experiences: Experience[] = [
   featured: true,
 },
 
+...ballonExperiences,
+...camelExperiences,
 
 //1 day Guided Hiking in the Atlas Mountains
 {
@@ -558,737 +1454,13 @@ export const experiences: Experience[] = [
   // RATINGS & VISIBILITY
   rating: 4.5,
   reviewsCount: 37,
-  featured: true,
-},
-
-
-//setti fadma waterfall
-{
-  // BASIC INFORMATION
-  id: 'waterfalls',
-  slug: 'setti-fatma-waterfalls-day-trip-from-marrakech',
-
-  title: {
-    en: 'Setti Fatma Waterfalls & Ourika Valley Hike',
-    fr: 'Randonnée aux Cascades de Setti Fatma et dans la Vallée de l’Ourika',
-    es: 'Senderismo a las Cascadas de Setti Fatma en el Valle de Ourika',
-  },
-
-  shortDesc: {
-    en: 'Discover the famous seven waterfalls, cross mountain streams and explore the beautiful landscapes of the Atlas Mountains',
-    fr: 'Découvrez les sept cascades, traversez les ruisseaux de montagne et explorez les paysages du Haut Atlas',
-    es: 'Descubre las siete cascadas, cruza arroyos de montaña y explora los paisajes del Alto Atlas',
-  },
-
-  longDesc: {
-    en: 'Discover one of the most beautiful natural attractions in Ourika Valley with a guided hike to the famous seven waterfalls of Setti Fatma. Follow mountain trails, cross flowing streams and climb rocky paths surrounded by traditional Berber villages and spectacular Atlas Mountain scenery. Accompanied by a local mountain guide, discover hidden viewpoints, small waterfalls and the natural beauty of the valley. Take a break at a traditional mountain café overlooking the river, enjoy Moroccan mint tea and experience the welcoming atmosphere of this popular mountain village. A perfect adventure for nature lovers and travellers looking to explore the Atlas Mountains near Marrakech.',
-
-    fr: 'Découvrez l’un des plus beaux sites naturels de la vallée de l’Ourika avec une randonnée guidée vers les célèbres sept cascades de Setti Fatma. Suivez les sentiers de montagne, traversez les ruisseaux et empruntez des chemins rocheux entourés de villages berbères et de magnifiques paysages du Haut Atlas. Accompagné d’un guide local, découvrez les cascades et les points de vue de la vallée. Profitez d’une pause dans un café traditionnel avec un thé à la menthe face à la rivière.',
-
-    es: 'Descubre uno de los lugares naturales más bonitos del valle de Ourika con una caminata guiada hasta las famosas siete cascadas de Setti Fatma. Sigue senderos de montaña, cruza pequeños arroyos y sube por caminos rocosos rodeados de pueblos bereberes y espectaculares paisajes del Atlas. Acompañado por un guía local, descubre cascadas y miradores naturales. Disfruta de una pausa en un café tradicional junto al río con un té marroquí.',
-  },
-
-  // EXPERIENCE DETAILS
-  category: 'full-day',
-  duration: '8 hours',
-  price: 150,
-  difficulty: 'Moderate',
-  groupSize: '2-15 guests',
-
-  // IMAGES
-  image: '/images/Setti Fadma -ourika valley - Seven waterfalls/setti-fatma-seven-waterfalls-ourika-valley.jpg',
-
-  gallery: [
-    '/images/Setti Fadma -ourika valley - Seven waterfalls/ourika-valley-waterfalls-mountains-hiking-snacks.avif',
-      '/images/Setti Fadma -ourika valley - Seven waterfalls/setti-fatma-mountain-hiking-trail-pick-from-marrakesh.png',
-    '/images/Setti Fadma -ourika valley - Seven waterfalls/ourika_valley_mountains.png',
-    '/images/Setti Fadma -ourika valley - Seven waterfalls/ourika-valley-road-artisanat-first-waterfall-hike.webp',
-    '/images/Setti Fadma -ourika valley - Seven waterfalls/ourika-valley-waterfalls-atlas-mountains.jpg.jpg',
-    '/images/Setti Fadma -ourika valley - Seven waterfalls/ourika-valley-camel-riding-river.webp',
-    '/images/Setti Fadma -ourika valley - Seven waterfalls/setti-fatma-seven-waterfalls-ourika-valley.jpg',
-    '/images/Setti Fadma -ourika valley - Seven waterfalls/ourika-valley-waterfalls-mountains-hiking-berber-village.jpeg',
-    '/images/Setti Fadma -ourika valley - Seven waterfalls/ourika-valley-waterfalls-mountains-hiking-camel-riding.jpeg',
-    '/images/Setti Fadma -ourika valley - Seven waterfalls/ourika-valley-waterfalls-mountains-hiking-camel-ridingtours.avif',
-      '/images/Setti Fadma -ourika valley - Seven waterfalls/ourika-valley-waterfalls-mountains-hiking-group.avif',       
-      '/images/Setti Fadma -ourika valley - Seven waterfalls/ourika-valley-waterfalls-mountains-hiking-to-waterfalls.avif',
-      '/images/Setti Fadma -ourika valley - Seven waterfalls/ourika-valley-road-artisanat-shops-mountains.webp',
-      
-  ],
-
-  // HIGHLIGHTS
-  highlights: {
-    en: [
-      'Guided hike to the famous seven waterfalls of Setti Fatma',
-      'Explore rocky mountain trails and natural river crossings',
-      'Discover beautiful waterfalls and hidden valley viewpoints',
-      'Experience traditional Berber village life and mountain scenery',
-      'Enjoy Moroccan mint tea at a riverside mountain café',
-    ],
-
-    fr: [
-      'Randonnée guidée vers les célèbres sept cascades de Setti Fatma',
-      'Exploration des sentiers rocheux et traversées de rivière',
-      'Découverte des cascades et des magnifiques panoramas',
-      'Découverte des villages berbères et des paysages montagnards',
-      'Thé à la menthe dans un café traditionnel au bord de la rivière',
-    ],
-
-    es: [
-      'Excursión guiada a las famosas siete cascadas de Setti Fatma',
-      'Explora senderos rocosos y cruza pequeños ríos de montaña',
-      'Descubre cascadas y miradores naturales del valle',
-      'Conoce los pueblos bereberes y los paisajes del Atlas',
-      'Disfruta de té marroquí en un café tradicional junto al río',
-    ],
-  },
-
-  // ITINERARY
-  itinerary: [
-    {
-      time: '10:00',
-
-      title: {
-        en: 'Setti Fatma Village & River Walk',
-        fr: 'Village de Setti Fatma et promenade au bord de la rivière',
-        es: 'Pueblo de Setti Fatma y paseo junto al río',
-      },
-
-      desc: {
-        en: 'Explore the lively mountain village of Setti Fatma, discover its traditional atmosphere and walk along the Ourika River. Meet your local guide and prepare for the waterfall hike through the surrounding mountains.',
-        fr: 'Découvrez le village animé de Setti Fatma, son ambiance traditionnelle et les paysages de la rivière Ourika. Rencontrez votre guide local avant de commencer la randonnée vers les cascades.',
-        es: 'Descubre el animado pueblo de Setti Fatma, su ambiente tradicional y los paisajes del río Ourika. Conoce a tu guía local antes de comenzar la caminata hacia las cascadas.',
-      },
-    },
-
-    {
-      time: '10:45',
-
-      title: {
-        en: 'Hiking to the Seven Waterfalls',
-        fr: 'Randonnée vers les sept cascades',
-        es: 'Senderismo hacia las siete cascadas',
-      },
-
-      desc: {
-        en: 'Follow mountain paths, climb rocky sections and cross small streams as you discover the beautiful waterfalls of Setti Fatma. Enjoy spectacular views, natural pools and photo opportunities along the way.',
-        fr: 'Suivez les sentiers de montagne, traversez les passages rocheux et les petits ruisseaux pour découvrir les magnifiques cascades de Setti Fatma. Profitez des panoramas et des pauses photo.',
-        es: 'Sigue senderos de montaña, sube por zonas rocosas y cruza pequeños arroyos para descubrir las hermosas cascadas de Setti Fatma. Disfruta de los paisajes y las oportunidades para hacer fotos.',
-      },
-    },
-
-    {
-      time: '12:30',
-
-      title: {
-        en: 'Mountain Tea & Return to the Village',
-        fr: 'Thé en montagne et retour au village',
-        es: 'Té en la montaña y regreso al pueblo',
-      },
-
-      desc: {
-        en: 'Relax at a traditional mountain café overlooking the river and enjoy Moroccan mint tea. Descend towards Setti Fatma at a comfortable pace, with the option to enjoy a traditional Moroccan lunch at a local riverside restaurant.',
-        fr: 'Détendez-vous dans un café traditionnel avec vue sur la rivière et dégustez un thé à la menthe. Redescendez tranquillement vers Setti Fatma avec la possibilité de déjeuner dans un restaurant local au bord de l’eau.',
-        es: 'Relájate en un café tradicional con vistas al río y disfruta de un té marroquí. Regresa tranquilamente a Setti Fatma con la opción de almorzar en un restaurante local junto al río.',
-      },
-    },
-  ],
-
-  // WHAT'S INCLUDED
-  included: {
-    en: [
-      'Experienced local waterfall guide',
-      'Guided hiking experience',
-      'Moroccan mint tea',
-      'Assistance during the waterfall hike',
-      'transportation '
-    ],
-
-    fr: [
-      'Guide local expérimenté',
-      'Randonnée guidée',
-      'Thé à la menthe marocain',
-      'Accompagnement pendant la randonnée',
-      'transportation '
-    ],
-
-    es: [
-      'Guía local experimentado',
-      'Excursión de senderismo guiada',
-      'Té marroquí a la menta',
-      'Asistencia durante la caminata',
-      'Transporte privado'
-    ],
-  },
-
-  // WHAT'S NOT INCLUDED
-  notIncluded: {
-     en: [ 'Lunch', 'Personal expenses'],
-    fr: [ 'Déjeuner', 'Dépenses personnelles'],
-    es: [ 'Almuerzo', 'Gastos personales'],
-  },
-
-  // RATINGS & VISIBILITY
-  rating: 4.8,
-  reviewsCount: 161,
-  featured: true,
-},
-
-// trois vallee avec diner a agafay
-{
-  // BASIC INFORMATION
-  id: 'three-valleys-agafay Dinner',
-  slug: 'three-valleys-day-trip-from-marrakech',
-
-  title: {
-    en: 'Three Valleys, Imlil & Ourika Waterfalls with Agafay Desert Dinner',
-    fr: 'Trois Vallées, Imlil et Cascades de l’Ourika avec dîner dans le désert d’Agafay',
-    es: 'Tres Valles, Imlil y Cascadas de Ourika con Cena en el Desierto de Agafay',
-  },
-
-  shortDesc: {
-    en: 'Explore three spectacular Atlas Mountain landscapes, discover the Ourika waterfalls, visit traditional Berber villages and finish with a magical Moroccan dinner in the Agafay Desert.',
-    fr: 'Explorez trois magnifiques paysages de l’Atlas, découvrez les cascades de l’Ourika, visitez des villages berbères traditionnels et terminez par un dîner marocain magique dans le désert d’Agafay.',
-    es: 'Explora tres espectaculares paisajes del Atlas, descubre las cascadas de Ourika, visita pueblos bereberes tradicionales y termina con una cena marroquí mágica en el desierto de Agafay.',
-  },
-
-  longDesc: {
-    en: 'Discover the incredible diversity of Morocco on an unforgettable full-day journey from Marrakech through the Three Valleys of the Atlas Mountains, the famous Ourika waterfalls and the beautiful Agafay Desert. Your adventure begins with a scenic drive into the Atlas Mountains, exploring the green landscapes of the Ourika and Asni valleys before reaching Imlil, a traditional mountain village surrounded by impressive peaks and spectacular views of Mount Toubkal, North Africa’s highest mountain. Continue your journey through authentic Amazigh villages, terraced fields, mountain roads and beautiful natural scenery. In the Ourika Valley, discover the famous Setti Fatma waterfalls and enjoy a guided walk through the mountain landscape, with opportunities to experience the local atmosphere and photograph the waterfalls. Along the way, learn about traditional Berber architecture, mountain farming and the everyday life of local communities. In the afternoon, leave the mountains behind and travel towards the extraordinary rocky landscapes of the Agafay Desert. As the sun begins to set, arrive at a traditional desert camp and enjoy a memorable Moroccan dinner in a beautiful setting surrounded by desert hills. Experience the flavours of Moroccan cuisine, relax under the open sky and enjoy the peaceful atmosphere of Agafay before returning to Marrakech. From green mountain valleys and cascading waterfalls to the desert landscapes of Agafay, this experience combines nature, culture, adventure and Moroccan hospitality in one remarkable day.',
-
-    fr: 'Découvrez la diversité exceptionnelle du Maroc lors d’une journée inoubliable au départ de Marrakech, à travers les trois vallées de l’Atlas, les célèbres cascades de l’Ourika et les magnifiques paysages du désert d’Agafay. Votre aventure commence par une route panoramique dans les montagnes de l’Atlas, à la découverte des paysages verdoyants des vallées de l’Ourika et d’Asni, avant de rejoindre Imlil, un village de montagne traditionnel entouré de sommets impressionnants et offrant de superbes vues sur le mont Toubkal, le plus haut sommet d’Afrique du Nord. Continuez à travers les villages amazighs, les terrasses agricoles, les routes de montagne et les magnifiques paysages naturels. Dans la vallée de l’Ourika, découvrez les célèbres cascades de Setti Fatma et profitez d’une randonnée accompagnée au cœur des montagnes. Découvrez l’architecture berbère traditionnelle, l’agriculture de montagne et la vie quotidienne des communautés locales. Dans l’après-midi, quittez les montagnes pour rejoindre les paysages rocheux extraordinaires du désert d’Agafay. Au coucher du soleil, arrivez dans un camp traditionnel et profitez d’un dîner marocain mémorable dans un cadre magnifique entouré de collines désertiques. Découvrez les saveurs de la cuisine marocaine et profitez de l’atmosphère paisible du désert avant de retourner à Marrakech. Entre vallées verdoyantes, cascades et paysages désertiques, cette expérience réunit nature, culture, aventure et hospitalité marocaine.',
-
-    es: 'Descubre la increíble diversidad de Marruecos en una inolvidable excursión de día completo desde Marrakech a través de los Tres Valles del Atlas, las famosas cascadas de Ourika y los impresionantes paisajes del desierto de Agafay. La aventura comienza con un recorrido panorámico por las montañas del Atlas, descubriendo los paisajes verdes de los valles de Ourika y Asni antes de llegar a Imlil, un pueblo tradicional de montaña rodeado de impresionantes cumbres y con espectaculares vistas del monte Toubkal, la montaña más alta del norte de África. Continúa el viaje por pueblos amazigh tradicionales, campos en terrazas, carreteras de montaña y paisajes naturales. En el valle de Ourika descubrirás las famosas cascadas de Setti Fatma y disfrutarás de una caminata guiada por las montañas, con tiempo para conocer el entorno local y fotografiar las cascadas. Durante el recorrido aprenderás sobre la arquitectura bereber, la agricultura de montaña y la vida cotidiana de las comunidades locales. Por la tarde, deja atrás las montañas y dirígete hacia los extraordinarios paisajes rocosos del desierto de Agafay. Cuando comienza a ponerse el sol, llegarás a un campamento tradicional donde disfrutarás de una memorable cena marroquí rodeado de colinas desérticas. Descubre los sabores de la gastronomía marroquí, relájate bajo el cielo abierto y disfruta de la tranquilidad de Agafay antes de regresar a Marrakech. Desde los verdes valles de montaña y las cascadas hasta los paisajes desérticos de Agafay, esta experiencia combina naturaleza, cultura, aventura y hospitalidad marroquí en un solo día.',
-  },
-
-  // EXPERIENCE DETAILS
-  category: 'full-day',
-  duration: '12-13 hours',
-  price: 300, 
-  difficulty: 'Moderate',
-  groupSize: '2-7 guests',
-
-  // IMAGES
-  image: '/images/three valleys -Ourika- Imlil - Agafay desert/three-valleys-atlas-mountains-morocco.jpg',
-
-  gallery: [
-    '/images/three valleys -Ourika- Imlil - Agafay desert/setti-fatma-seven-waterfalls-ourika-valley.jpg',
-    '/images/three valleys -Ourika- Imlil - Agafay desert/setti-fatma-mountain-hiking-trail-pick-from-marrakesh.png',
-    '/images/three valleys -Ourika- Imlil - Agafay desert/ourika-valley-waterfalls-mountains-hiking-snacks.avif',
-   ' /images/three valleys -Ourika- Imlil - Agafay desert/ourika-valley-seven-waterfalls-morocco.webp',
-    '/images/three valleys -Ourika- Imlil - Agafay desert/imlil-valley-river-and-mountain-landscape.webp',
-    '/images/three valleys -Ourika- Imlil - Agafay desert/imlil-berber-village-mountain-view.jpg',
-    '/images/three valleys -Ourika- Imlil - Agafay desert/imlil-atlas-mountains-hiking-trails.jpg',
-    '/images/three valleys -Ourika- Imlil - Agafay desert/gafay-desert-moroccan-dinner-under-stars.jpg',
-    
-   
-  ],
-
-  // HIGHLIGHTS
-  highlights: {
-    en: [
-      'Discover the Three Valleys of the Atlas Mountains',
-      'Explore traditional villages and mountain landscapes around Imlil',
-      'Enjoy a guided walk to the famous Ourika waterfalls',
-      'Discover Amazigh culture and traditional mountain life',
-      'Travel through spectacular Atlas Mountain roads and viewpoints',
-      'Experience the unique rocky landscapes of the Agafay Desert',
-      'Watch the sunset over the Agafay hills',
-      'Enjoy a traditional Moroccan dinner at a desert camp',
-      'Comfortable round-trip transport from Marrakech',
-    ],
-
-    fr: [
-      'Découvrez les trois vallées des montagnes de l’Atlas',
-      'Explorez les villages traditionnels et les paysages de montagne autour d’Imlil',
-      'Profitez d’une randonnée vers les célèbres cascades de l’Ourika',
-      'Découvrez la culture amazighe et la vie traditionnelle en montagne',
-      'Traversez les magnifiques routes et points de vue de l’Atlas',
-      'Explorez les paysages rocheux uniques du désert d’Agafay',
-      'Admirez le coucher du soleil sur les collines d’Agafay',
-      'Savourez un dîner marocain traditionnel dans un camp du désert',
-      'Transport confortable aller-retour depuis Marrakech',
-    ],
-
-    es: [
-      'Descubre los Tres Valles de las montañas del Atlas',
-      'Explora pueblos tradicionales y paisajes de montaña alrededor de Imlil',
-      'Disfruta de una caminata hasta las famosas cascadas de Ourika',
-      'Descubre la cultura amazigh y la vida tradicional de montaña',
-      'Recorre las espectaculares carreteras y miradores del Atlas',
-      'Explora los paisajes rocosos del desierto de Agafay',
-      'Contempla la puesta de sol sobre las colinas de Agafay',
-      'Disfruta de una cena marroquí tradicional en un campamento del desierto',
-      'Transporte cómodo de ida y vuelta desde Marrakech',
-    ],
-  },
-
-  // ITINERARY
-  itinerary: [
-    {
-      time: '07:30',
-
-      title: {
-        en: 'Departure from Marrakech',
-        fr: 'Départ de Marrakech',
-        es: 'Salida desde Marrakech',
-      },
-
-      desc: {
-        en: 'Meet your driver and local guide in Marrakech and begin your full-day Atlas and desert adventure. Enjoy a comfortable journey towards the mountains, passing beautiful landscapes and traditional villages.',
-        fr: 'Retrouvez votre chauffeur et votre guide local à Marrakech et commencez votre journée à travers l’Atlas et le désert. Profitez d’un trajet confortable vers les montagnes en traversant de magnifiques paysages et des villages traditionnels.',
-        es: 'Reúnete con tu conductor y guía local en Marrakech y comienza tu aventura por el Atlas y el desierto. Disfruta de un cómodo recorrido hacia las montañas, atravesando paisajes espectaculares y pueblos tradicionales.',
-      },
-    },
-
-    {
-      time: '08:30',
-
-      title: {
-        en: 'Ourika Valley & Traditional Villages',
-        fr: 'Vallée de l’Ourika et villages traditionnels',
-        es: 'Valle de Ourika y pueblos tradicionales',
-      },
-
-      desc: {
-        en: 'Discover the beautiful Ourika Valley, known for its green landscapes, traditional Amazigh villages and mountain scenery. Learn about local agriculture, traditional architecture and everyday life in the Atlas Mountains.',
-        fr: 'Découvrez la magnifique vallée de l’Ourika, connue pour ses paysages verdoyants, ses villages amazighs et ses montagnes. Découvrez l’agriculture locale, l’architecture traditionnelle et la vie quotidienne dans l’Atlas.',
-        es: 'Descubre el hermoso valle de Ourika, conocido por sus paisajes verdes, pueblos amazigh tradicionales y montañas. Aprende sobre la agricultura local, la arquitectura tradicional y la vida cotidiana del Atlas.',
-      },
-    },
-
-    {
-      time: '09:30',
-
-      title: {
-        en: 'Setti Fatma Waterfalls & Mountain Walk',
-        fr: 'Cascades de Setti Fatma et randonnée en montagne',
-        es: 'Cascadas de Setti Fatma y caminata por la montaña',
-      },
-
-      desc: {
-        en: 'Explore the famous Setti Fatma waterfalls with a local mountain guide. Follow the mountain paths, discover the natural beauty of the river and enjoy spectacular views of the surrounding valley. The walk includes uneven and sometimes steep terrain, so comfortable walking shoes are recommended.',
-        fr: 'Découvrez les célèbres cascades de Setti Fatma avec un guide local de montagne. Suivez les sentiers, admirez la beauté naturelle de la rivière et profitez des magnifiques vues sur la vallée. Le parcours comprend des terrains irréguliers et parfois escarpés. Des chaussures de marche confortables sont recommandées.',
-        es: 'Descubre las famosas cascadas de Setti Fatma acompañado por un guía local de montaña. Recorre los senderos, contempla la belleza natural del río y disfruta de las vistas del valle. El camino incluye terrenos irregulares y algunos tramos empinados, por lo que se recomienda llevar calzado cómodo.',
-      },
-    },
-
-    {
-      time: '11:30',
-
-      title: {
-        en: 'Asni Valley & Scenic Mountain Roads',
-        fr: 'Vallée d’Asni et routes panoramiques de montagne',
-        es: 'Valle de Asni y carreteras panorámicas de montaña',
-      },
-
-      desc: {
-        en: 'Continue towards the beautiful Asni Valley, enjoying panoramic views of the High Atlas Mountains, traditional settlements and terraced agricultural fields. Discover another side of mountain life and stop at scenic viewpoints along the route.',
-        fr: 'Continuez vers la magnifique vallée d’Asni et profitez des panoramas sur le Haut Atlas, les villages traditionnels et les terrasses agricoles. Découvrez une autre facette de la vie montagnarde et arrêtez-vous aux plus beaux points de vue.',
-        es: 'Continúa hacia el hermoso valle de Asni y disfruta de vistas panorámicas del Alto Atlas, pueblos tradicionales y campos agrícolas en terrazas. Descubre otra forma de vida en las montañas y haz paradas en miradores panorámicos.',
-      },
-    },
-
-    {
-      time: '13:00',
-
-      title: {
-        en: 'Imlil Mountain Village & Local Culture',
-        fr: 'Village de montagne d’Imlil et culture locale',
-        es: 'Pueblo de montaña de Imlil y cultura local',
-      },
-
-      desc: {
-        en: 'Reach Imlil, a beautiful mountain village at the foot of Mount Toubkal. Discover its traditional Amazigh architecture, mountain scenery and local lifestyle. Enjoy time to explore the village and admire the spectacular High Atlas surroundings.',
-        fr: 'Rejoignez Imlil, un magnifique village de montagne au pied du mont Toubkal. Découvrez son architecture amazighe traditionnelle, ses paysages de montagne et le mode de vie local. Profitez d’un moment pour explorer le village et admirer les paysages du Haut Atlas.',
-        es: 'Llega a Imlil, un hermoso pueblo de montaña situado a los pies del monte Toubkal. Descubre su arquitectura amazigh tradicional, sus paisajes montañosos y el estilo de vida local. Disfruta de tiempo para explorar el pueblo y admirar el Alto Atlas.',
-      },
-    },
-
-    {
-      time: '14:30',
-
-      title: {
-        en: 'Journey Towards the Agafay Desert',
-        fr: 'Route vers le désert d’Agafay',
-        es: 'Viaje hacia el desierto de Agafay',
-      },
-
-      desc: {
-        en: 'Leave the mountain landscapes behind and travel towards the unique rocky desert of Agafay. Enjoy the changing scenery as green valleys give way to dry hills and open desert landscapes.',
-        fr: 'Quittez les paysages montagneux et prenez la route vers le désert rocheux d’Agafay. Admirez les changements de paysages, des vallées verdoyantes aux collines arides et aux grands espaces désertiques.',
-        es: 'Deja atrás los paisajes de montaña y dirígete hacia el singular desierto rocoso de Agafay. Disfruta del cambio de paisajes, desde los valles verdes hasta las colinas áridas y los espacios abiertos del desierto.',
-      },
-    },
-
-    {
-      time: '17:00',
-
-      title: {
-        en: 'Agafay Desert Camp & Sunset',
-        fr: 'Campement dans le désert d’Agafay et coucher du soleil',
-        es: 'Campamento en el desierto de Agafay y atardecer',
-      },
-
-      desc: {
-        en: 'Arrive at a beautiful desert camp surrounded by the rocky hills of Agafay. Relax, enjoy the peaceful atmosphere and admire the changing colours of the desert as the sun sets over the landscape. Take photographs and experience the unique atmosphere of the Moroccan desert.',
-        fr: 'Arrivez dans un magnifique campement entouré des collines rocheuses d’Agafay. Détendez-vous, profitez du calme et admirez les couleurs changeantes du désert au coucher du soleil. Prenez des photos et découvrez l’atmosphère unique du désert marocain.',
-        es: 'Llega a un hermoso campamento rodeado de las colinas rocosas de Agafay. Relájate, disfruta de la tranquilidad y contempla cómo cambian los colores del desierto durante la puesta de sol. Haz fotografías y vive el ambiente único del desierto marroquí.',
-      },
-    },
-
-    {
-      time: '19:00',
-
-      title: {
-        en: 'Traditional Moroccan Dinner in Agafay',
-        fr: 'Dîner marocain traditionnel à Agafay',
-        es: 'Cena marroquí tradicional en Agafay',
-      },
-
-      desc: {
-        en: 'Enjoy a delicious Moroccan dinner at the desert camp, featuring traditional local dishes and authentic Moroccan flavours. Share a memorable evening surrounded by the peaceful desert landscape and enjoy the warm hospitality of your hosts.',
-        fr: 'Savourez un délicieux dîner marocain dans le campement, composé de plats traditionnels et de saveurs authentiques. Partagez une soirée mémorable au cœur du paysage désertique et profitez de l’hospitalité chaleureuse de vos hôtes.',
-        es: 'Disfruta de una deliciosa cena marroquí en el campamento, con platos tradicionales y auténticos sabores locales. Comparte una velada inolvidable rodeado del tranquilo paisaje desértico y disfruta de la cálida hospitalidad de tus anfitriones.',
-      },
-    },
-
-    {
-      time: '20:30',
-
-      title: {
-        en: 'Return to Marrakech',
-        fr: 'Retour à Marrakech',
-        es: 'Regreso a Marrakech',
-      },
-
-      desc: {
-        en: 'After an unforgettable day exploring the Atlas Mountains, waterfalls and Agafay Desert, enjoy a comfortable drive back to Marrakech.',
-        fr: 'Après une journée inoubliable à explorer les montagnes de l’Atlas, les cascades et le désert d’Agafay, profitez d’un trajet confortable pour retourner à Marrakech.',
-        es: 'Después de un día inolvidable explorando las montañas del Atlas, las cascadas y el desierto de Agafay, disfruta de un cómodo regreso a Marrakech.',
-      },
-    },
-  ],
-
-  // WHAT'S INCLUDED
-  included: {
-    en: [
-      'Comfortable round-trip transport from Marrakech',
-      'Professional local driver',
-      'Local mountain guide for the Ourika waterfalls walk',
-      'Guided cultural discoveries along the route',
-      'Visit to the Three Valleys and Imlil',
-      'Traditional Moroccan dinner in Agafay',
-      'Desert camp experience',
-    ],
-
-    fr: [
-      'Transport confortable aller-retour depuis Marrakech',
-      'Chauffeur professionnel local',
-      'Guide local de montagne pour la randonnée aux cascades de l’Ourika',
-      'Découvertes culturelles accompagnées pendant le parcours',
-      'Visite des trois vallées et d’Imlil',
-      'Dîner marocain traditionnel à Agafay',
-      'Expérience dans un campement du désert',
-    ],
-
-    es: [
-      'Transporte cómodo de ida y vuelta desde Marrakech',
-      'Conductor profesional local',
-      'Guía local de montaña para la caminata a las cascadas de Ourika',
-      'Descubrimientos culturales guiados durante el recorrido',
-      'Visita a los Tres Valles e Imlil',
-      'Cena marroquí tradicional en Agafay',
-      'Experiencia en un campamento del desierto',
-    ],
-  },
-
-  // WHAT'S NOT INCLUDED
-  notIncluded: {
-    en: [
-      'Drinks during dinner unless specified',
-      'Personal expenses and souvenirs',
-      'Optional activities at the Agafay camp',
-      'Tips and gratuities',
-    ],
-
-    fr: [
-      'Boissons pendant le dîner, sauf indication contraire',
-      'Dépenses personnelles et souvenirs',
-      'Activités facultatives au campement d’Agafay',
-      'Pourboires',
-    ],
-
-    es: [
-      'Bebidas durante la cena, salvo que se indique lo contrario',
-      'Gastos personales y recuerdos',
-      'Actividades opcionales en el campamento de Agafay',
-      'Propinas',
-    ],
-  },
-
-  // RATINGS & VISIBILITY
-   rating: 4.80,
-  reviewsCount: 91,
   featured: false,
 },
 
 
-// trois vallee sans diner
 
-{
-  // BASIC INFORMATION
-  id: 'three-valleys-agafay',
-  slug: 'atlas-mountains-agafay-desert-day-trip-from-marrakech',
 
-  title: {
-    en: 'Three Valleys, Imlil & Ourika Waterfalls with Agafay Desert',
-    fr: 'Trois Vallées, Imlil et Cascades de l’Ourika avec le désert d’Agafay',
-    es: 'Tres Valles, Imlil y Cascadas de Ourika con el Desierto de Agafay',
-  },
 
-  shortDesc: {
-    en: 'Discover the spectacular Three Valleys of the Atlas Mountains, explore the famous Ourika waterfalls, visit traditional Berber villages and enjoy the breathtaking landscapes and sunset of the Agafay Desert.',
-    fr: 'Découvrez les magnifiques Trois Vallées de l’Atlas, explorez les célèbres cascades de l’Ourika, visitez des villages berbères traditionnels et admirez les paysages spectaculaires et le coucher de soleil dans le désert d’Agafay.',
-    es: 'Descubre los espectaculares Tres Valles del Atlas, explora las famosas cascadas de Ourika, visita pueblos bereberes tradicionales y disfruta de los impresionantes paisajes y del atardecer en el desierto de Agafay.',
-  },
-
-  longDesc: {
-    en: 'Discover the incredible diversity of Morocco on an unforgettable full-day journey from Marrakech through the Three Valleys of the Atlas Mountains, the famous Ourika waterfalls and the beautiful Agafay Desert. Your adventure begins with a scenic drive into the Atlas Mountains, exploring the green landscapes of the Ourika and Asni valleys before reaching Imlil, a traditional mountain village surrounded by impressive peaks and spectacular views of Mount Toubkal, North Africa’s highest mountain. Continue your journey through authentic Amazigh villages, terraced fields, mountain roads and beautiful natural scenery. In the Ourika Valley, discover the famous Setti Fatma waterfalls and enjoy a guided walk through the mountain landscape, with opportunities to experience the local atmosphere and photograph the waterfalls. Along the way, learn about traditional Berber architecture, mountain farming and the everyday life of local communities. In the afternoon, leave the mountains behind and travel towards the extraordinary rocky landscapes of the Agafay Desert. Arrive at a beautiful desert camp surrounded by spectacular hills and open landscapes. Relax, explore the surroundings, take memorable photographs and enjoy the peaceful atmosphere of the desert as the sun sets over the horizon. From green mountain valleys and cascading waterfalls to the unique rocky landscapes of Agafay, this experience combines nature, culture, adventure and authentic Moroccan hospitality in one remarkable day.',
-
-    fr: 'Découvrez la diversité exceptionnelle du Maroc lors d’une journée inoubliable au départ de Marrakech, à travers les trois vallées de l’Atlas, les célèbres cascades de l’Ourika et les magnifiques paysages du désert d’Agafay. Votre aventure commence par une route panoramique dans les montagnes de l’Atlas, à la découverte des paysages verdoyants des vallées de l’Ourika et d’Asni, avant de rejoindre Imlil, un village de montagne traditionnel entouré de sommets impressionnants et offrant de superbes vues sur le mont Toubkal, le plus haut sommet d’Afrique du Nord. Continuez à travers les villages amazighs, les terrasses agricoles, les routes de montagne et les magnifiques paysages naturels. Dans la vallée de l’Ourika, découvrez les célèbres cascades de Setti Fatma et profitez d’une randonnée accompagnée au cœur des montagnes. Découvrez l’architecture berbère traditionnelle, l’agriculture de montagne et la vie quotidienne des communautés locales. Dans l’après-midi, quittez les montagnes pour rejoindre les paysages rocheux extraordinaires du désert d’Agafay. Arrivez dans un magnifique campement entouré de collines désertiques et de grands espaces. Détendez-vous, explorez les environs, prenez de belles photos et admirez les couleurs spectaculaires du coucher de soleil dans une atmosphère paisible. Entre vallées verdoyantes, cascades et paysages désertiques, cette expérience réunit nature, culture, aventure et hospitalité marocaine.',
-
-    es: 'Descubre la increíble diversidad de Marruecos en una inolvidable excursión de día completo desde Marrakech a través de los Tres Valles del Atlas, las famosas cascadas de Ourika y los impresionantes paisajes del desierto de Agafay. La aventura comienza con un recorrido panorámico por las montañas del Atlas, descubriendo los paisajes verdes de los valles de Ourika y Asni antes de llegar a Imlil, un pueblo tradicional de montaña rodeado de impresionantes cumbres y con espectaculares vistas del monte Toubkal, la montaña más alta del norte de África. Continúa el viaje por pueblos amazigh tradicionales, campos en terrazas, carreteras de montaña y paisajes naturales. En el valle de Ourika descubrirás las famosas cascadas de Setti Fatma y disfrutarás de una caminata guiada por las montañas, con tiempo para conocer el entorno local y fotografiar las cascadas. Durante el recorrido aprenderás sobre la arquitectura bereber, la agricultura de montaña y la vida cotidiana de las comunidades locales. Por la tarde, deja atrás las montañas y dirígete hacia los extraordinarios paisajes rocosos del desierto de Agafay. Llegarás a un hermoso campamento rodeado de colinas desérticas y amplios paisajes. Relájate, explora los alrededores, toma fotografías inolvidables y contempla los espectaculares colores del atardecer en un ambiente tranquilo. Desde los verdes valles de montaña y las cascadas hasta los paisajes rocosos de Agafay, esta experiencia combina naturaleza, cultura, aventura y auténtica hospitalidad marroquí.',
-  },
-
-  // EXPERIENCE DETAILS
-  category: 'full-day',
-  duration: '12-13 hours',
-  price: 200,
-  difficulty: 'Moderate',
-  groupSize: '2-7 guests',
-
-  // IMAGES
-  image: '/images/three valleys -Ourika- Imlil - Agafay desert/imlil-berber-village-mountain-view.jpg',
-
-  gallery: [
-    '/images/three valleys -Ourika- Imlil - Agafay desert/setti-fatma-seven-waterfalls-ourika-valley.jpg',
-    '/images/three valleys -Ourika- Imlil - Agafay desert/setti-fatma-mountain-hiking-trail-pick-from-marrakesh.png',
-    '/images/three valleys -Ourika- Imlil - Agafay desert/ourika-valley-waterfalls-mountains-hiking-snacks.avif',
-    '/images/three valleys -Ourika- Imlil - Agafay desert/ourika-valley-seven-waterfalls-morocco.webp',
-    '/images/three valleys -Ourika- Imlil - Agafay desert/imlil-valley-river-and-mountain-landscape.webp',
-    '/images/three valleys -Ourika- Imlil - Agafay desert/imlil-berber-village-mountain-view.jpg',
-    '/images/three valleys -Ourika- Imlil - Agafay desert/imlil-atlas-mountains-hiking-trails.jpg',
-  ],
-
-  // HIGHLIGHTS
-  highlights: {
-    en: [
-      'Discover the Three Valleys of the Atlas Mountains',
-      'Explore traditional villages and mountain landscapes around Imlil',
-      'Enjoy a guided walk to the famous Ourika waterfalls',
-      'Discover Amazigh culture and traditional mountain life',
-      'Travel through spectacular Atlas Mountain roads and viewpoints',
-      'Explore the unique rocky landscapes of the Agafay Desert',
-      'Admire the beautiful sunset over the Agafay hills',
-      'Relax and enjoy the peaceful atmosphere of a desert camp',
-      'Comfortable round-trip transport from Marrakech',
-    ],
-
-    fr: [
-      'Découvrez les trois vallées des montagnes de l’Atlas',
-      'Explorez les villages traditionnels et les paysages de montagne autour d’Imlil',
-      'Profitez d’une randonnée vers les célèbres cascades de l’Ourika',
-      'Découvrez la culture amazighe et la vie traditionnelle en montagne',
-      'Traversez les magnifiques routes et points de vue de l’Atlas',
-      'Explorez les paysages rocheux uniques du désert d’Agafay',
-      'Admirez le magnifique coucher de soleil sur les collines d’Agafay',
-      'Détendez-vous dans l’atmosphère paisible d’un campement du désert',
-      'Transport confortable aller-retour depuis Marrakech',
-    ],
-
-    es: [
-      'Descubre los Tres Valles de las montañas del Atlas',
-      'Explora pueblos tradicionales y paisajes de montaña alrededor de Imlil',
-      'Disfruta de una caminata hasta las famosas cascadas de Ourika',
-      'Descubre la cultura amazigh y la vida tradicional de montaña',
-      'Recorre las espectaculares carreteras y miradores del Atlas',
-      'Explora los paisajes rocosos del desierto de Agafay',
-      'Contempla el hermoso atardecer sobre las colinas de Agafay',
-      'Relájate y disfruta del ambiente tranquilo de un campamento en el desierto',
-      'Transporte cómodo de ida y vuelta desde Marrakech',
-    ],
-  },
-
-  // ITINERARY
-  itinerary: [
-    {
-      time: '07:30',
-      title: {
-        en: 'Departure from Marrakech',
-        fr: 'Départ de Marrakech',
-        es: 'Salida desde Marrakech',
-      },
-      desc: {
-        en: 'Meet your driver and local guide in Marrakech and begin your full-day Atlas and desert adventure. Enjoy a comfortable journey towards the mountains, passing beautiful landscapes and traditional villages.',
-        fr: 'Retrouvez votre chauffeur et votre guide local à Marrakech et commencez votre journée à travers l’Atlas et le désert. Profitez d’un trajet confortable vers les montagnes en traversant de magnifiques paysages et des villages traditionnels.',
-        es: 'Reúnete con tu conductor y guía local en Marrakech y comienza tu aventura por el Atlas y el desierto. Disfruta de un cómodo recorrido hacia las montañas, atravesando paisajes espectaculares y pueblos tradicionales.',
-      },
-    },
-
-    {
-      time: '08:30',
-      title: {
-        en: 'Ourika Valley & Traditional Villages',
-        fr: 'Vallée de l’Ourika et villages traditionnels',
-        es: 'Valle de Ourika y pueblos tradicionales',
-      },
-      desc: {
-        en: 'Discover the beautiful Ourika Valley, known for its green landscapes, traditional Amazigh villages and mountain scenery. Learn about local agriculture, traditional architecture and everyday life in the Atlas Mountains.',
-        fr: 'Découvrez la magnifique vallée de l’Ourika, connue pour ses paysages verdoyants, ses villages amazighs et ses montagnes. Découvrez l’agriculture locale, l’architecture traditionnelle et la vie quotidienne dans l’Atlas.',
-        es: 'Descubre el hermoso valle de Ourika, conocido por sus paisajes verdes, pueblos amazigh tradicionales y montañas. Aprende sobre la agricultura local, la arquitectura tradicional y la vida cotidiana del Atlas.',
-      },
-    },
-
-    {
-      time: '09:30',
-      title: {
-        en: 'Setti Fatma Waterfalls & Mountain Walk',
-        fr: 'Cascades de Setti Fatma et randonnée en montagne',
-        es: 'Cascadas de Setti Fatma y caminata por la montaña',
-      },
-      desc: {
-        en: 'Explore the famous Setti Fatma waterfalls with a local mountain guide. Follow the mountain paths, discover the natural beauty of the river and enjoy spectacular views of the surrounding valley. The walk includes uneven and sometimes steep terrain, so comfortable walking shoes are recommended.',
-        fr: 'Découvrez les célèbres cascades de Setti Fatma avec un guide local de montagne. Suivez les sentiers, admirez la beauté naturelle de la rivière et profitez des magnifiques vues sur la vallée. Le parcours comprend des terrains irréguliers et parfois escarpés. Des chaussures de marche confortables sont recommandées.',
-        es: 'Descubre las famosas cascadas de Setti Fatma acompañado por un guía local de montaña. Recorre los senderos, contempla la belleza natural del río y disfruta de las vistas del valle. El camino incluye terrenos irregulares y algunos tramos empinados, por lo que se recomienda llevar calzado cómodo.',
-      },
-    },
-
-    {
-      time: '11:30',
-      title: {
-        en: 'Asni Valley & Scenic Mountain Roads',
-        fr: 'Vallée d’Asni et routes panoramiques de montagne',
-        es: 'Valle de Asni y carreteras panorámicas de montaña',
-      },
-      desc: {
-        en: 'Continue towards the beautiful Asni Valley, enjoying panoramic views of the High Atlas Mountains, traditional settlements and terraced agricultural fields. Discover another side of mountain life and stop at scenic viewpoints along the route.',
-        fr: 'Continuez vers la magnifique vallée d’Asni et profitez des panoramas sur le Haut Atlas, les villages traditionnels et les terrasses agricoles. Découvrez une autre facette de la vie montagnarde et arrêtez-vous aux plus beaux points de vue.',
-        es: 'Continúa hacia el hermoso valle de Asni y disfruta de vistas panorámicas del Alto Atlas, pueblos tradicionales y campos agrícolas en terrazas. Descubre otra forma de vida en las montañas y haz paradas en miradores panorámicos.',
-      },
-    },
-
-    {
-      time: '13:00',
-      title: {
-        en: 'Imlil Mountain Village & Local Culture',
-        fr: 'Village de montagne d’Imlil et culture locale',
-        es: 'Pueblo de montaña de Imlil y cultura local',
-      },
-      desc: {
-        en: 'Reach Imlil, a beautiful mountain village at the foot of Mount Toubkal. Discover its traditional Amazigh architecture, mountain scenery and local lifestyle. Enjoy time to explore the village and admire the spectacular High Atlas surroundings.',
-        fr: 'Rejoignez Imlil, un magnifique village de montagne au pied du mont Toubkal. Découvrez son architecture amazighe traditionnelle, ses paysages de montagne et le mode de vie local. Profitez d’un moment pour explorer le village et admirer les paysages du Haut Atlas.',
-        es: 'Llega a Imlil, un hermoso pueblo de montaña situado a los pies del monte Toubkal. Descubre su arquitectura amazigh tradicional, sus paisajes montañosos y el estilo de vida local. Disfruta de tiempo para explorar el pueblo y admirar el Alto Atlas.',
-      },
-    },
-
-    {
-      time: '15:00',
-      title: {
-        en: 'Journey Towards the Agafay Desert',
-        fr: 'Route vers le désert d’Agafay',
-        es: 'Viaje hacia el desierto de Agafay',
-      },
-      desc: {
-        en: 'Leave the mountain landscapes behind and travel towards the unique rocky desert of Agafay. Enjoy the changing scenery as green valleys give way to dry hills and open desert landscapes.',
-        fr: 'Quittez les paysages montagneux et prenez la route vers le désert rocheux d’Agafay. Admirez les changements de paysages, des vallées verdoyantes aux collines arides et aux grands espaces désertiques.',
-        es: 'Deja atrás los paisajes de montaña y dirígete hacia el singular desierto rocoso de Agafay. Disfruta del cambio de paisajes, desde los valles verdes hasta las colinas áridas y los espacios abiertos del desierto.',
-      },
-    },
-
-    {
-      time: '17:00',
-      title: {
-        en: 'Agafay Desert Camp & Sunset',
-        fr: 'Campement dans le désert d’Agafay et coucher du soleil',
-        es: 'Campamento en el desierto de Agafay y atardecer',
-      },
-      desc: {
-        en: 'Arrive at a beautiful desert camp surrounded by the rocky hills of Agafay. Relax, explore the surroundings and admire the changing colours of the desert as the sun sets over the landscape. Take photographs and experience the unique atmosphere of the Moroccan desert.',
-        fr: 'Arrivez dans un magnifique campement entouré des collines rocheuses d’Agafay. Détendez-vous, explorez les environs et admirez les couleurs changeantes du désert au coucher du soleil. Prenez des photos et découvrez l’atmosphère unique du désert marocain.',
-        es: 'Llega a un hermoso campamento rodeado de las colinas rocosas de Agafay. Relájate, explora los alrededores y contempla cómo cambian los colores del desierto durante la puesta de sol. Haz fotografías y vive el ambiente único del desierto marroquí.',
-      },
-    },
-
-    {
-      time: '19:00',
-      title: {
-        en: 'Return to Marrakech',
-        fr: 'Retour à Marrakech',
-        es: 'Regreso a Marrakech',
-      },
-      desc: {
-        en: 'After an unforgettable day exploring the Atlas Mountains, traditional villages, waterfalls and Agafay Desert, enjoy a comfortable drive back to Marrakech.',
-        fr: 'Après une journée inoubliable à explorer les montagnes de l’Atlas, les villages traditionnels, les cascades et le désert d’Agafay, profitez d’un trajet confortable pour retourner à Marrakech.',
-        es: 'Después de un día inolvidable explorando las montañas del Atlas, los pueblos tradicionales, las cascadas y el desierto de Agafay, disfruta de un cómodo regreso a Marrakech.',
-      },
-    },
-  ],
-
-  // WHAT'S INCLUDED
-  included: {
-    en: [
-      'Comfortable round-trip transport from Marrakech',
-      'Professional local driver',
-      'Local mountain guide for the Ourika waterfalls walk',
-      'Guided cultural discoveries along the route',
-      'Visit to the Three Valleys and Imlil',
-      'Agafay Desert camp visit',
-    ],
-
-    fr: [
-      'Transport confortable aller-retour depuis Marrakech',
-      'Chauffeur professionnel local',
-      'Guide local de montagne pour la randonnée aux cascades de l’Ourika',
-      'Découvertes culturelles accompagnées pendant le parcours',
-      'Visite des trois vallées et d’Imlil',
-      'Visite d’un campement dans le désert d’Agafay',
-    ],
-
-    es: [
-      'Transporte cómodo de ida y vuelta desde Marrakech',
-      'Conductor profesional local',
-      'Guía local de montaña para la caminata a las cascadas de Ourika',
-      'Descubrimientos culturales guiados durante el recorrido',
-      'Visita a los Tres Valles e Imlil',
-      'Visita a un campamento en el desierto de Agafay',
-    ],
-  },
-
-  // WHAT'S NOT INCLUDED
-  notIncluded: {
-    en: [
-      'Personal expenses and souvenirs',
-      'Optional activities at the Agafay camp',
-      'Tips and gratuities',
-    ],
-
-    fr: [
-      'Dépenses personnelles et souvenirs',
-      'Activités facultatives au campement d’Agafay',
-      'Pourboires',
-    ],
-
-    es: [
-      'Gastos personales y recuerdos',
-      'Actividades opcionales en el campamento de Agafay',
-      'Propinas',
-    ],
-  },
-
-  // RATINGS & VISIBILITY
-  rating: 4.80,
-  reviewsCount: 71,
-  featured: true,
-},
 
 //full day hiking
 {
@@ -1727,7 +1899,7 @@ export const experiences: Experience[] = [
 
   rating: 4.6,
   reviewsCount: 34,
-  featured: false,
+  featured: true,
 },
 
 //ait ben hadou
@@ -2194,170 +2366,7 @@ export const experiences: Experience[] = [
   featured: true,
 },
 
-//merzouga
-{
-  id: 'merzouga-desert',
-  slug: '3-day-merzouga-sahara-desert-tour-from-marrakech',
-  title: {
-    en: '3-Day Merzouga Sahara Desert Adventure',
-    fr: 'Circuit de 3 jours dans le désert du Sahara à Merzouga',
-    es: 'Aventura de 3 días en el desierto del Sahara de Merzouga'
-  },
-  shortDesc: {
-    en: 'Cross the Atlas Mountains, discover ancient kasbahs and experience a magical night among the Sahara dunes.',
-    fr: 'Traversez les montagnes de l’Atlas, découvrez d’anciennes kasbahs et vivez une nuit magique au cœur des dunes du Sahara.',
-    es: 'Cruza las montañas del Atlas, descubre antiguas kasbahs y vive una noche mágica entre las dunas del Sahara.'
-  },
-  longDesc: {
-    en: 'Set off from Marrakech on an unforgettable three-day journey to the Merzouga Desert. Travel across the spectacular High Atlas Mountains, visit traditional Berber villages and explore the historic Kasbah of Aït Ben Haddou. Continue through the dramatic landscapes of southern Morocco, passing through the Dades Valley and the impressive Todra Gorges. In Merzouga, enjoy a camel trek across the golden Erg Chebbi dunes, watch the sunset over the Sahara and spend the night in a desert camp under a sky full of stars. Experience the hospitality, landscapes and traditions of southern Morocco before returning to Marrakech.',
-    fr: 'Partez de Marrakech pour un voyage inoubliable de trois jours vers le désert de Merzouga. Traversez les magnifiques montagnes du Haut Atlas, découvrez des villages berbères traditionnels et explorez la célèbre kasbah d’Aït Ben Haddou. Continuez à travers les paysages du sud marocain, la vallée du Dadès et les impressionnantes gorges du Todra. À Merzouga, profitez d’une balade à dos de chameau dans les dunes dorées de l’Erg Chebbi, admirez le coucher du soleil et passez une nuit dans un campement saharien sous un magnifique ciel étoilé. Découvrez l’hospitalité et les traditions du sud du Maroc avant de retourner à Marrakech.',
-    es: 'Sal de Marrakech para vivir un viaje inolvidable de tres días hacia el desierto de Merzouga. Cruza las espectaculares montañas del Alto Atlas, descubre pueblos bereberes tradicionales y visita la famosa kasbah de Ait Ben Haddou. Continúa por los impresionantes paisajes del sur de Marruecos, el valle del Dades y las gargantas del Todra. Al llegar a Merzouga, disfruta de un paseo en camello por las dunas doradas de Erg Chebbi, contempla la puesta de sol y pasa la noche en un campamento del desierto bajo un cielo lleno de estrellas. Descubre la hospitalidad y las tradiciones del sur de Marruecos antes de regresar a Marrakech.'
-  },
-  category: 'Sahara-Desert',
-  duration: '3 days',
-  price: 400,
-  originalPrice: 475,
-  difficulty: 'Easy',
-  groupSize: '2-16 guests',
-  image: '/images/Merzouga Sahara Desert Tour/merzouga-sahara-desert-golden-sand-dunes.avif',
-  gallery: [
-    '/images/Merzouga Sahara Desert Tour/merzouga-sahara-desert-golden-sand-dunes.avif',
-    '/images/Merzouga Sahara Desert Tour/merzouga-camel-trekking-sahara-desert.avif',
-    '/images/Merzouga Sahara Desert Tour/kasbah-ait-ben-hadou.avif',
-    '/images/Merzouga Sahara Desert Tour/merzouga-sahara-desert-berber-village.avif',
-    '/images/Merzouga Sahara Desert Tour/merzouga-sahara-desert-berber-villages.avif',
-    '/images/Merzouga Sahara Desert Tour/merzouga-desert-camp-traditional-tents.avif',
-    '/images/Merzouga Sahara Desert Tour/merzouga-sahara-sunset-over-sand-dunes.avif',
-    '/images/Merzouga Sahara Desert Tour/merzouga-4x4-desert-adventure-morocco.avif',
-    '/images/Merzouga Sahara Desert Tour/merzouga-sahara-desert-starry-night-sky.avif',
-    '/images/Merzouga Sahara Desert Tour/erg-chebbi-dunes-merzouga-morocco.avif',
-  ],
-  highlights: {
-    en: [
-      'Journey across the High Atlas Mountains',
-      'Visit the UNESCO-listed Aït Ben Haddou Kasbah',
-      'Discover the Dades Valley and Todra Gorges',
-      'Explore the golden Erg Chebbi dunes',
-      'Camel trek at sunset in the Sahara',
-      'Overnight stay in a desert camp',
-      'Traditional Moroccan dinner and breakfast',
-      'Stargazing in the Sahara Desert'
-    ],
-    fr: [
-      'Traversée des montagnes du Haut Atlas',
-      'Visite de la kasbah d’Aït Ben Haddou, classée à l’UNESCO',
-      'Découverte de la vallée du Dadès et des gorges du Todra',
-      'Exploration des dunes dorées de l’Erg Chebbi',
-      'Balade à dos de chameau au coucher du soleil',
-      'Nuit dans un campement saharien',
-      'Dîner traditionnel marocain et petit-déjeuner',
-      'Observation des étoiles dans le désert'
-    ],
-    es: [
-      'Ruta por las montañas del Alto Atlas',
-      'Visita a la kasbah de Ait Ben Haddou, Patrimonio de la UNESCO',
-      'Descubre el valle del Dades y las gargantas del Todra',
-      'Explora las dunas doradas de Erg Chebbi',
-      'Paseo en camello al atardecer',
-      'Noche en un campamento del desierto',
-      'Cena tradicional marroquí y desayuno',
-      'Observación de estrellas en el Sahara'
-    ]
-  },
-  itinerary: [
-    {
-      time: 'Day 1',
-      title: {
-        en: 'Marrakech – Aït Ben Haddou – Dades Valley',
-        fr: 'Marrakech – Aït Ben Haddou – Vallée du Dadès',
-        es: 'Marrakech – Ait Ben Haddou – Valle del Dades'
-      },
-      desc: {
-        en: 'Depart from Marrakech, cross the High Atlas Mountains through the Tizi n’Tichka Pass and visit the historic Aït Ben Haddou Kasbah. Continue through Ouarzazate and the Valley of Roses before reaching the Dades Valley for the night.',
-        fr: 'Départ de Marrakech, traversée du Haut Atlas par le col de Tizi n’Tichka et visite de la kasbah historique d’Aït Ben Haddou. Continuation vers Ouarzazate et la vallée des Roses avant de rejoindre la vallée du Dadès pour la nuit.',
-        es: 'Salida de Marrakech, travesía del Alto Atlas por el puerto de Tizi n’Tichka y visita de la histórica kasbah de Ait Ben Haddou. Continuación hacia Ouarzazate y el Valle de las Rosas antes de llegar al valle del Dades para pasar la noche.'
-      }
-    },
-    {
-      time: 'Day 2',
-      title: {
-        en: 'Dades Valley – Todra Gorges – Merzouga Desert',
-        fr: 'Vallée du Dadès – Gorges du Todra – Désert de Merzouga',
-        es: 'Valle del Dades – Gargantas del Todra – Desierto de Merzouga'
-      },
-      desc: {
-        en: 'Explore the spectacular Todra Gorges before travelling through traditional desert villages towards Merzouga. Enjoy a camel trek across the Erg Chebbi dunes at sunset and spend the night in a Sahara desert camp.',
-        fr: 'Explorez les impressionnantes gorges du Todra avant de traverser des villages traditionnels en direction de Merzouga. Profitez d’une balade à dos de chameau dans les dunes de l’Erg Chebbi au coucher du soleil et passez la nuit dans un campement saharien.',
-        es: 'Explora las impresionantes gargantas del Todra antes de atravesar pueblos tradicionales hacia Merzouga. Disfruta de un paseo en camello por las dunas de Erg Chebbi al atardecer y pasa la noche en un campamento del Sahara.'
-      }
-    },
-    {
-      time: 'Day 3',
-      title: {
-        en: 'Merzouga – Return to Marrakech',
-        fr: 'Merzouga – Retour à Marrakech',
-        es: 'Merzouga – Regreso a Marrakech'
-      },
-      desc: {
-        en: 'Wake up early to admire the sunrise over the dunes. After breakfast, begin the return journey to Marrakech, enjoying scenic stops along the way.',
-        fr: 'Réveillez-vous tôt pour admirer le lever du soleil sur les dunes. Après le petit-déjeuner, commencez le retour vers Marrakech avec des arrêts panoramiques en chemin.',
-        es: 'Despiértate temprano para admirar el amanecer sobre las dunas. Después del desayuno, comienza el viaje de regreso a Marrakech con paradas panorámicas durante el recorrido.'
-      }
-    }
-  ],
-  included: {
-    en: [
-      'Transport from Marrakech in an air-conditioned vehicle',
-      'Driver and transport expenses',
-      'Accommodation during the tour',
-      'Desert camp overnight stay',
-      'Camel trek in Merzouga',
-      'Breakfasts and dinners as specified in the package'
-    ],
-    fr: [
-      'Transport depuis Marrakech en véhicule climatisé',
-      'Chauffeur et frais de transport',
-      'Hébergement pendant le circuit',
-      'Nuit dans un campement saharien',
-      'Balade à dos de chameau à Merzouga',
-      'Petits-déjeuners et dîners selon le forfait'
-    ],
-    es: [
-      'Transporte desde Marrakech en vehículo climatizado',
-      'Conductor y gastos de transporte',
-      'Alojamiento durante el circuito',
-      'Noche en un campamento del desierto',
-      'Paseo en camello en Merzouga',
-      'Desayunos y cenas según el paquete'
-    ]
-  },
-  notIncluded: {
-    en: [
-      'Lunches',
-      'Drinks',
-      'Optional activities',
-      'Personal expenses',
-      'Tips'
-    ],
-    fr: [
-      'Déjeuners',
-      'Boissons',
-      'Activités optionnelles',
-      'Dépenses personnelles',
-      'Pourboires'
-    ],
-    es: [
-      'Almuerzos',
-      'Bebidas',
-      'Actividades opcionales',
-      'Gastos personales',
-      'Propinas'
-    ]
-  },
-  rating: 4.7,
-  reviewsCount: 53,
-  featured: true,
-},
+
 
 
 //Ouarzazat
@@ -2599,7 +2608,7 @@ export const experiences: Experience[] = [
   // RATINGS & VISIBILITY
   rating: 4.69,
   reviewsCount:17,
-  featured: false,
+  featured: true,
 },
 
 
@@ -3117,8 +3126,7 @@ export const experiences: Experience[] = [
 // ...rugExperiences,
 // ...warzazatExperiences,
 // ...motoExperiences,
-...ballonExperiences,
-...camelExperiences,
+
 ...quadExperiences,
 // ...understartdinnerExperiences,
 // ...parashutExperiences

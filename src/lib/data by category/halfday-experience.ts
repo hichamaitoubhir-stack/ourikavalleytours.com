@@ -345,7 +345,7 @@ export const camelExperiences: Experience[] = [
 
     rating: 5.9,
     reviewsCount: 78,
-    featured: true,
+    featured: false,
   },
 ];
 
@@ -492,7 +492,7 @@ export const ballonExperiences: Experience[] = [
 
     rating: 4.9,
     reviewsCount: 43,
-    featured: true,
+    featured: false,
   },
 ];
 
@@ -837,7 +837,7 @@ export const quadExperiences: Experience[] = [
 
     rating: 4.8,
     reviewsCount: 83,
-    featured: true,
+    featured: false,
   },
 ];
 
