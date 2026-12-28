@@ -36,6 +36,7 @@ import Blog from "./blog/Blog";
 import './app.css';
 import { FAQ } from './components/FAQ';
 import { FAQS } from './components/datafaqs';
+import { HOME_FAQS, HOME_FAQ_TITLES } from './components/homefaqs';
 
 
 
@@ -393,10 +394,14 @@ function ExperienceCard({ exp }: { exp: typeof experiences[0] }) {
 
 
 
+
 // Pages
 function HomePage() {
+
   const { t, lang } = useContext(LangContext);
   const l = lang as 'en'|'fr'|'es';
+  const currentLang = (['en', 'fr', 'es'].includes(lang) ? lang : 'en') as 'en' | 'fr' | 'es';
+const faqContent = HOME_FAQ_TITLES[currentLang];
   const featured = experiences.filter(e=>e.featured);
   return (
     
@@ -487,6 +492,18 @@ function HomePage() {
           <Link to="/full-day-tours-from-marrakesh" className="h-12 px-7 rounded-full bg-[#F5EBDC] border border-black/5 font-[600] text-[14px] inline-flex items-center gap-2"><Timer className="w-4 h-4" /> {t.fullHalf.button2}</Link>
           
         </div>
+      </section>
+      <section>
+        {/* HOMEPAGE FAQ */}
+<section className="py-16 bg-[#FFFBF2]">
+  <div className="max-w-[1280px] mx-auto px-6 lg:px-8">
+    <FAQ
+      title={faqContent.title}
+      subtitle={faqContent.subtitle}
+      items={HOME_FAQS[currentLang]}
+    />
+  </div>
+</section>
       </section>
 
       {/* Split storytelling */}

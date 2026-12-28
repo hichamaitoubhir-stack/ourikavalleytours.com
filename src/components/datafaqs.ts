@@ -439,3 +439,4 @@ export const FAQS: Record<string, FAQItem[]> = {
   ]
 
 };
+
