@@ -1823,7 +1823,7 @@ booking: {
   duration: '5 hours',
   price: 100,
   difficulty: 'Easy',
-  groupSize: '2-25 guests',
+  groupSize: '2-7 guests',
   para: {
   en: 'Full-day trip to the Agafay Desert',
   fr: 'Excursion d’une journée dans le désert d’Agafay',
@@ -2000,7 +2000,7 @@ booking: {
 
   rating: 4.6,
   reviewsCount: 34,
-  featured: true,
+  featured: false,
 },
 
 //ait ben hadou
@@ -2032,7 +2032,7 @@ booking: {
   duration: '12 hours',
   price: 170,
   difficulty: 'Easy',
-  groupSize: '2-8 guests',
+  groupSize: '2-15 guests',
   para: {
   en: 'Full-day trip to Ait Ben Haddou',
   fr: 'Excursion d’une journée à Aït Ben Haddou',
@@ -2275,7 +2275,7 @@ booking: {
   // originalPrice: 0, // Only use for a genuine discount
 
   difficulty: 'Moderate',
-  groupSize: '2-8 guests',
+  groupSize: '2-14 guests',
   para: {
   en: 'Full-day trip to Ouzoud Waterfalls',
   fr: 'Excursion d’une journée aux cascades d’Ouzoud',
@@ -2524,7 +2524,7 @@ booking: {
   duration: '11-12 hours',
   price: 170,
   difficulty: 'Moderate',
-  groupSize: '2-17 guests',
+  groupSize: '2-15 guests',
   para: {
   en: 'Full-day trip to Ouarzazate',
   fr: 'Excursion d’une journée à Ouarzazate',
