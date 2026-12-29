@@ -26,6 +26,8 @@ export type Experience = {
   rating: number;
   reviewsCount: number;
   featured?: boolean;
+ para: { en: string; fr: string; es: string };
+booking: { en: string; fr: string; es: string };
 
 };
 
@@ -63,6 +65,16 @@ export const experiences: Experience[] = [
   price: 150,
   difficulty: 'Moderate',
   groupSize: '2-15 guests',
+  para: {
+  en: 'Full-day tour to Ourika Valley',
+  fr: "Excursion d'une journée dans la vallée de l'Ourika",
+  es: 'Excursión de día completo al valle de Ourika',
+},
+booking: {
+  en: 'Book Setti Fatma 7 Waterfalls Day Trip',
+  fr: 'Réserver l’excursion aux 7 cascades de Setti Fatma',
+  es: 'Reservar excursión a las 7 cascadas de Setti Fatma',
+},
 
   // IMAGES
   image: '/images/Setti Fadma -ourika valley - Seven waterfalls/setti-fatma-seven-waterfalls-ourika-valley.jpg',
@@ -236,6 +248,17 @@ export const experiences: Experience[] = [
   price: 200,
   difficulty: 'Moderate',
   groupSize: '2-7 guests',
+  para: {
+  en: 'Full-day trip to the Three Valleys',
+  fr: 'Excursion d’une journée aux Trois Vallées',
+  es: 'Excursión de día completo a los Tres Valles',
+},
+
+booking: {
+  en: 'Book the Three Valleys Excursion',
+  fr: 'Réserver l’excursion aux Trois Vallées',
+  es: 'Reservar la excursión a los Tres Valles',
+},
 
   // IMAGES
   image: '/images/three valleys -Ourika- Imlil - Agafay desert/imlil-berber-village-mountain-view.jpg',
@@ -486,6 +509,17 @@ export const experiences: Experience[] = [
   originalPrice: 475,
   difficulty: 'Easy',
   groupSize: '2-16 guests',
+  para: {
+  en: '3-day trip to the Merzouga Sahara Desert',
+  fr: 'Circuit de 3 jours dans le désert de Merzouga',
+  es: 'Viaje de 3 días al desierto de Merzouga',
+},
+
+booking: {
+  en: 'Book the Merzouga Sahara Desert Tour',
+  fr: 'Réserver le circuit dans le désert de Merzouga',
+  es: 'Reservar la excursión al desierto de Merzouga',
+},
   image: '/images/Merzouga Sahara Desert Tour/merzouga-sahara-desert-golden-sand-dunes.avif',
   gallery: [
     '/images/Merzouga Sahara Desert Tour/merzouga-sahara-desert-golden-sand-dunes.avif',
@@ -659,6 +693,17 @@ export const experiences: Experience[] = [
   price: 300, 
   difficulty: 'Moderate',
   groupSize: '2-7 guests',
+  para: {
+  en: 'Atlas Mountains trip with Agafay dinner',
+  fr: 'Excursion dans l’Atlas avec dîner à Agafay',
+  es: 'Excursión al Atlas con cena en Agafay',
+},
+
+booking: {
+  en: 'Book the Three Valleys & Agafay Dinner',
+  fr: 'Réserver l’excursion aux Trois Vallées avec dîner à Agafay',
+  es: 'Reservar la excursión a los Tres Valles con cena en Agafay',
+},
 
   // IMAGES
   image: '/images/three valleys -Ourika- Imlil - Agafay desert/three-valleys-atlas-mountains-morocco.jpg',
@@ -933,9 +978,9 @@ export const experiences: Experience[] = [
   slug: 'moroccan-cooking-class-ourika-valley',
 
   title: {
-    en: 'Traditional Moroccan Cooking Class',
-    fr: 'Cours de cuisine marocaine traditionnelle',
-    es: 'Clase de cocina marroquí tradicional',
+    en: 'Traditional Moroccan Cooking Class in berber house',
+    fr: 'Cours de cuisine marocaine traditionnelle ',
+    es: 'Clase de cocina marroquí tradicional en una casa bereber',
   },
 
   shortDesc: {
@@ -958,6 +1003,17 @@ export const experiences: Experience[] = [
   price: 89,
   difficulty: 'Easy',
   groupSize: '2-8 guests',
+  para: {
+  en: 'Traditional Moroccan cooking experience',
+  fr: 'Cours de cuisine traditionnelle marocaine',
+  es: 'Clase de cocina tradicional marroquí',
+},
+
+booking: {
+  en: 'Book Your Berber House Cooking Class',
+  fr: 'Réserver votre cours de cuisine dans une maison berbère',
+  es: 'Reservar tu clase de cocina en una casa bereber',
+},
 
   // IMAGES
   image: '/images/Traditional berber cooking class/moroccan-tagine-cooking-over-fire.jpg',
@@ -1145,6 +1201,18 @@ export const experiences: Experience[] = [
   price: 250,
   difficulty: 'Moderate',
   groupSize: '2-12 guests',
+  para: {
+  en: 'Full-day guided hike in the Atlas Mountains',
+  fr: 'Randonnée guidée d’une journée dans le Haut Atlas',
+  es: 'Ruta guiada de un día por las montañas del Atlas',
+},
+
+booking: {
+  en: 'Book Your Atlas Mountains Hiking Trip',
+  fr: 'Réserver votre randonnée dans le Haut Atlas',
+  es: 'Reservar tu ruta de senderismo por el Atlas',
+},
+  
 
   // IMAGES
   image:'/images/Guided Hiking in Atlas Mountains/berber-villages-atlas-mountain-trek.jpg' ,
@@ -1323,6 +1391,17 @@ export const experiences: Experience[] = [
   price: 400,
   difficulty: 'Moderate',
   groupSize: '2-10 guests',
+  para: {
+  en: 'Full-day guided hike in the Atlas Mountains',
+  fr: 'Randonnée guidée d’une journée dans le Haut Atlas',
+  es: 'Ruta guiada de un día por las montañas del Atlas',
+},
+
+  booking: {
+  en: 'Book Your Atlas Mountains Hiking Trip',
+  fr: 'Réserver votre randonnée dans le Haut Atlas',
+  es: 'Reservar tu ruta de senderismo por el Atlas',
+},
 
   // IMAGES
   image: '/images/Guided Hiking in Atlas Mountains/local-guide-hiking-atlas-mountains.jpg',
@@ -1494,6 +1573,17 @@ export const experiences: Experience[] = [
 
   difficulty: 'Moderate',
   groupSize: '2-15 guests',
+  para: {
+  en: 'Full-day guided hike in the Atlas Mountains',
+  fr: 'Randonnée guidée d’une journée dans le Haut Atlas',
+  es: 'Ruta guiada de un día por las montañas del Atlas',
+},
+
+booking: {
+  en: 'Book Your Atlas Mountains Hiking Trip',
+  fr: 'Réserver votre randonnée dans le Haut Atlas',
+  es: 'Reservar tu ruta de senderismo por el Atlas',
+},
 
   image: '/images/Berber Village full day visit/atlas-mountains-berber-village-landscape.png',
 
@@ -1734,6 +1824,17 @@ export const experiences: Experience[] = [
   price: 100,
   difficulty: 'Easy',
   groupSize: '2-25 guests',
+  para: {
+  en: 'Full-day trip to the Agafay Desert',
+  fr: 'Excursion d’une journée dans le désert d’Agafay',
+  es: 'Excursión de un día al desierto de Agafay',
+},
+
+booking: {
+  en: 'Book Your Agafay Desert Day Tour',
+  fr: 'Réserver votre excursion dans le désert d’Agafay',
+  es: 'Reservar tu excursión al desierto de Agafay',
+},
 
   image: '/images/Agafay Desert Tour/agafay-desert-from-marrakesh-fire-party.avif',
 
@@ -1932,6 +2033,17 @@ export const experiences: Experience[] = [
   price: 170,
   difficulty: 'Easy',
   groupSize: '2-8 guests',
+  para: {
+  en: 'Full-day trip to Ait Ben Haddou',
+  fr: 'Excursion d’une journée à Aït Ben Haddou',
+  es: 'Excursión de un día a Ait Ben Haddou',
+},
+
+booking: {
+  en: 'Book Your Ait Ben Haddou Day Trip',
+  fr: 'Réserver votre excursion à Aït Ben Haddou',
+  es: 'Reservar tu excursión a Ait Ben Haddou',
+},
 
   image: '/images/Aït Ben Haddou Kasbah/ait-ben-haddou-kasbah-morocco.jpg',
 
@@ -2164,6 +2276,17 @@ export const experiences: Experience[] = [
 
   difficulty: 'Moderate',
   groupSize: '2-8 guests',
+  para: {
+  en: 'Full-day trip to Ouzoud Waterfalls',
+  fr: 'Excursion d’une journée aux cascades d’Ouzoud',
+  es: 'Excursión de un día a las cascadas de Ouzoud',
+},
+
+booking: {
+  en: 'Book Your Ouzoud Waterfalls Day Trip',
+  fr: 'Réserver votre excursion aux cascades d’Ouzoud',
+  es: 'Reservar tu excursión a las cascadas de Ouzoud',
+},
 
   image: '/images/ouzoud-waterfalls-green-nature-landscape/ouzoud-waterfalls-morocco-panoramic-view.jpg',
 
@@ -2402,6 +2525,17 @@ export const experiences: Experience[] = [
   price: 170,
   difficulty: 'Moderate',
   groupSize: '2-17 guests',
+  para: {
+  en: 'Full-day trip to Ouarzazate',
+  fr: 'Excursion d’une journée à Ouarzazate',
+  es: 'Excursión de un día a Ouarzazate',
+},
+
+booking: {
+  en: 'Book Your Ouarzazate Day Trip',
+  fr: 'Réserver votre excursion à Ouarzazate',
+  es: 'Reservar tu excursión a Ouarzazate',
+},
 
   // IMAGES
   image: '/images/Ouarzazate Day Tour from Marrakech/high-atlas-mountain-road-trip-to-ouarzazate.avif',
@@ -2645,6 +2779,17 @@ export const experiences: Experience[] = [
 
   difficulty: 'Easy',
   groupSize: '2-12 guests',
+  para: {
+  en: 'Full-day Marrakech cultural experience',
+  fr: 'Journée de découverte culturelle à Marrakech',
+  es: 'Experiencia cultural de día completo en Marrakech',
+},
+
+booking: {
+  en: 'Book Your Marrakech Cultural Tour',
+  fr: 'Réserver votre visite culturelle de Marrakech',
+  es: 'Reservar tu visita cultural por Marrakech',
+},
 
   image: '/images/Marrakech City Guided Tour/koutoubia-mosque-marrakech-landmark.avif',
 

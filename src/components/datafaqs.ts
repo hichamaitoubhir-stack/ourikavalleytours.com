@@ -26,7 +26,7 @@ export const FAQS: Record<string, FAQItem[]> = {
     },
     {
       question: 'Where does the cooking class take place?',
-      answer: 'The experience takes place in the Ourika Valley, in a traditional local setting where you can discover Moroccan food and hospitality.'
+      answer: 'The experience takes place in a berber house in  Ourika valley, in a traditional local setting where you can discover Moroccan food and hospitality.'
     }
   ],
 

@@ -205,7 +205,7 @@ experiencesPage: {
 formehead:{
   span:'Your adventure starts here',
   title:'Book this experience',
-  para:'Secure checkout via Stripe • Instant confirmation • No hidden fees'
+ 
 }
   },
 

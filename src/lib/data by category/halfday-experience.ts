@@ -28,6 +28,17 @@ export const cyclingExperiences: Experience[] = [
     price: 145,
     difficulty: 'Moderate',
     groupSize: '2-5 guests',
+    para: {
+  en: 'Cycling adventure in Ourika Valley',
+  fr: 'Balade à vélo dans la vallée de l’Ourika',
+  es: 'Aventura en bicicleta por el valle de Ourika',
+},
+
+booking: {
+  en: 'Book Your Ourika Valley Cycling Experience',
+  fr: 'Réserver votre balade à vélo dans la vallée de l’Ourika',
+  es: 'Reservar tu experiencia en bicicleta por el valle de Ourika',
+},
     image: '/activities images/Cycling activity/cycling-experience -ourika-valley-hills.webp',
     gallery: [
       '/activities images/Cycling activity/cycling-experience -ourika-valley-hills.webp',
@@ -190,6 +201,17 @@ export const camelExperiences: Experience[] = [
     price: 99, // Set your actual selling price
     difficulty: 'Easy',
     groupSize: '2-5 guests',
+    para: {
+  en: 'Camel riding in the Agafay Desert',
+  fr: 'Balade à dos de chameau dans le désert d’Agafay',
+  es: 'Paseo en camello por el desierto de Agafay',
+},
+
+booking: {
+  en: 'Book Your Agafay Camel Riding Experience',
+  fr: 'Réserver votre balade à dos de chameau à Agafay',
+  es: 'Reservar tu paseo en camello por Agafay',
+},
 
     image: '/activities images/Camel riding activity/agafay-riding-camel-ourika-valley-imlil-experience.jpg',
 
@@ -377,6 +399,17 @@ export const ballonExperiences: Experience[] = [
     price: 160,
     difficulty: 'Easy',
     groupSize: '2-5 guests',
+    para: {
+  en: 'Sunrise hot air balloon flight over Marrakech',
+  fr: 'Vol en montgolfière au lever du soleil à Marrakech',
+  es: 'Vuelo en globo aerostático al amanecer en Marrakech',
+},
+
+booking: {
+  en: 'Book Your Marrakech Hot Air Balloon Experience',
+  fr: 'Réserver votre vol en montgolfière à Marrakech',
+  es: 'Reservar tu experiencia en globo aerostático en Marrakech',
+},
 
     image: '/activities images/Balloon experience/Marrakesh-ballon-experience.jpg',
 
@@ -697,6 +730,17 @@ export const quadExperiences: Experience[] = [
     price: 99,
     difficulty: 'Moderate',
     groupSize: '2-5 guests',
+    para: {
+  en: 'Quad biking in the Agafay Desert',
+  fr: 'Balade en quad dans le désert d’Agafay',
+  es: 'Ruta en quad por el desierto de Agafay',
+},
+
+booking: {
+  en: 'Book Your Agafay Desert Quad Biking Experience',
+  fr: 'Réserver votre excursion en quad dans le désert d’Agafay',
+  es: 'Reservar tu experiencia en quad por el desierto de Agafay',
+},
 
     image: '/activities images/Quad activity/quad-experience-agafay-desert.jpg',
 

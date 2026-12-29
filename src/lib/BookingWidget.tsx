@@ -114,11 +114,11 @@ export default function BookingWidget({ exp }: BookingWidgetProps) {
         <div className="flex items-center justify-between gap-3">
           <div>
             <p className="text-[11px] uppercase tracking-[0.18em] text-white/60 font-bold">
-              {t.formehead.span}
+              {exp.para[lang]}
             </p>
 
             <h3 className="text-[22px] font-bold mt-1">
-              {t.formehead.title}
+              {exp.booking[lang]}
             </h3>
           </div>
 
