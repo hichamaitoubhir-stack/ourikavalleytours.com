@@ -510,7 +510,7 @@ const faqContent = HOME_FAQ_TITLES[currentLang];
       <section className="bg-white border-y border-black/5">
         <div className="max-w-[1280px] mx-auto px-6 lg:px-8 py-20 grid lg:grid-cols-2 gap-12 items-center">
           <div className="relative">
-            <img src="/images/ourika valley tours and excursions/atlas-mountains-berber-village-landscape.png" alt="Berber village" className="rounded-[28px] aspect-[4/3] object-cover w-full" loading="lazy"/>
+            <img src="/images/ourika valley tours and excursions/atlas-mountains-berber-villagelandscape.jpg" alt="Berber village" className="rounded-[28px] aspect-[4/3] object-cover w-full" loading="lazy"/>
             <div className="absolute -bottom-6 -right-6 bg-[#FFFBF2] rounded-[20px] p-4 border border-black/5 shadow-[0_20px_50px_rgba(0,0,0,0.12)] max-w-[240px]">
               <div className="flex items-center gap-2 text-[11px] font-[800] uppercase tracking-wide text-[#D9773A]"><Heart className="w-4 h-4"/> Book With Confidence</div>
               <div className="grid grid-cols-3 gap-2 mt-3 text-center">

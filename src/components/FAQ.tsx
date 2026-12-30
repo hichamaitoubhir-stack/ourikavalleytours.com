@@ -27,6 +27,7 @@ export function FAQ({
       <div className="max-w-4xl mx-auto px-5">
 
         {/* Heading */}
+ 
         <div className="text-center mb-10">
           <div className="inline-flex items-center gap-2 text-[#D9773A] text-sm font-semibold uppercase tracking-[0.15em] mb-4">
             <MessageCircle size={17} />

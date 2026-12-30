@@ -77,16 +77,16 @@ booking: {
 },
 
   // IMAGES
-  image: '/images/Setti Fadma -ourika valley - Seven waterfalls/setti-fatma-seven-waterfalls-ourika-valley.jpg',
+  image: '/images/Setti Fadma -ourika valley - Seven waterfalls/setti-fatma-seven-waterfalls-ourika-valley.webp',
 
   gallery: [
     '/images/Setti Fadma -ourika valley - Seven waterfalls/ourika-valley-waterfalls-mountains-hiking-snacks.avif',
-      '/images/Setti Fadma -ourika valley - Seven waterfalls/setti-fatma-mountain-hiking-trail-pick-from-marrakesh.png',
-    '/images/Setti Fadma -ourika valley - Seven waterfalls/ourika_valley_mountains.png',
+    
+    '/images/Setti Fadma -ourika valley - Seven waterfalls/ourika_valley_mountains.webp',
     '/images/Setti Fadma -ourika valley - Seven waterfalls/ourika-valley-road-artisanat-first-waterfall-hike.webp',
     '/images/Setti Fadma -ourika valley - Seven waterfalls/ourika-valley-waterfalls-atlas-mountains.jpg.jpg',
     '/images/Setti Fadma -ourika valley - Seven waterfalls/ourika-valley-camel-riding-river.webp',
-    '/images/Setti Fadma -ourika valley - Seven waterfalls/setti-fatma-seven-waterfalls-ourika-valley.jpg',
+    '/images/Setti Fadma -ourika valley - Seven waterfalls/setti-fatma-seven-waterfalls-ourika-valley.webp',
     '/images/Setti Fadma -ourika valley - Seven waterfalls/ourika-valley-waterfalls-mountains-hiking-berber-village.jpeg',
     '/images/Setti Fadma -ourika valley - Seven waterfalls/ourika-valley-waterfalls-mountains-hiking-camel-riding.jpeg',
     '/images/Setti Fadma -ourika valley - Seven waterfalls/ourika-valley-waterfalls-mountains-hiking-camel-ridingtours.avif',
@@ -265,12 +265,26 @@ booking: {
 
   gallery: [
     '/images/three valleys -Ourika- Imlil - Agafay desert/setti-fatma-seven-waterfalls-ourika-valley.jpg',
-    '/images/three valleys -Ourika- Imlil - Agafay desert/setti-fatma-mountain-hiking-trail-pick-from-marrakesh.png',
+   
     '/images/three valleys -Ourika- Imlil - Agafay desert/ourika-valley-waterfalls-mountains-hiking-snacks.avif',
     '/images/three valleys -Ourika- Imlil - Agafay desert/ourika-valley-seven-waterfalls-morocco.webp',
     '/images/three valleys -Ourika- Imlil - Agafay desert/imlil-valley-river-and-mountain-landscape.webp',
     '/images/three valleys -Ourika- Imlil - Agafay desert/imlil-berber-village-mountain-view.jpg',
     '/images/three valleys -Ourika- Imlil - Agafay desert/imlil-atlas-mountains-hiking-trails.jpg',
+       
+    '/images/Setti Fadma -ourika valley - Seven waterfalls/ourika_valley_mountains.webp',
+    '/images/Setti Fadma -ourika valley - Seven waterfalls/ourika-valley-road-artisanat-first-waterfall-hike.webp',
+    '/images/Setti Fadma -ourika valley - Seven waterfalls/ourika-valley-waterfalls-atlas-mountains.jpg.jpg',
+    '/images/Setti Fadma -ourika valley - Seven waterfalls/ourika-valley-camel-riding-river.webp',
+    '/images/Setti Fadma -ourika valley - Seven waterfalls/setti-fatma-seven-waterfalls-ourika-valley.webp',
+    '/images/Setti Fadma -ourika valley - Seven waterfalls/ourika-valley-waterfalls-mountains-hiking-berber-village.jpeg',
+    '/images/Setti Fadma -ourika valley - Seven waterfalls/ourika-valley-waterfalls-mountains-hiking-camel-riding.jpeg',
+    '/images/Setti Fadma -ourika valley - Seven waterfalls/ourika-valley-waterfalls-mountains-hiking-camel-ridingtours.avif',
+      '/images/Setti Fadma -ourika valley - Seven waterfalls/ourika-valley-waterfalls-mountains-hiking-group.avif',       
+      '/images/Setti Fadma -ourika valley - Seven waterfalls/ourika-valley-waterfalls-mountains-hiking-to-waterfalls.avif',
+      '/images/Setti Fadma -ourika valley - Seven waterfalls/ourika-valley-road-artisanat-shops-mountains.webp',
+      
+  
   ],
 
   // HIGHLIGHTS
@@ -709,7 +723,7 @@ booking: {
   image: '/images/three valleys -Ourika- Imlil - Agafay desert/three-valleys-atlas-mountains-morocco.jpg',
 
   gallery: [
-    '/images/three valleys -Ourika- Imlil - Agafay desert/setti-fatma-seven-waterfalls-ourika-valley.jpg',
+    '/images/three valleys -Ourika- Imlil - Agafay desert/setti-fatma-seven-waterfalls-ourika-valley.webp',
     '/images/three valleys -Ourika- Imlil - Agafay desert/setti-fatma-mountain-hiking-trail-pick-from-marrakesh.png',
     '/images/three valleys -Ourika- Imlil - Agafay desert/ourika-valley-waterfalls-mountains-hiking-snacks.avif',
    ' /images/three valleys -Ourika- Imlil - Agafay desert/ourika-valley-seven-waterfalls-morocco.webp',
@@ -1024,7 +1038,7 @@ booking: {
     '/images/Traditional berber cooking class/fresh-ingredients-traditional-berber-cuisine.jpg',
     '/images/Traditional berber cooking class/homemade-moroccan-bread-berber-village.jpg',
     '/images/Traditional berber cooking class/authentic-berber-cooking-experience-ourika.jpg',
-    '/images/Traditional berber cooking class/authentic-berber-cooking-in-berber-house.jpg',
+    '/images/Traditional berber cooking class/authentic-berber-cooking-in-berber-house.webp',
     '/images/Traditional berber cooking class/moroccan-tagine-cooking-over-fire.jpg'
   ],
 
@@ -1219,11 +1233,11 @@ booking: {
 
   gallery: [
           '/images/Guided Hiking in Atlas Mountains/berber-villages-atlas-mountain-trek.jpg',
-           '/images/Setti Fadma -ourika valley - Seven waterfalls/setti-fatma-mountain-hiking-trail-pick-from-marrakesh.png',
+         
           '/images/Guided Hiking in Atlas Mountains/guided-hiking-atlas-mountains-morocco.jpg',
-          '/images/Guided Hiking in Atlas Mountains/high-atlas-mountain-hiking-trail.jpg',
+          '/images/Guided Hiking in Atlas Mountains/high-atlas-mountain-hiking-trail.webp',
           '/images/Guided Hiking in Atlas Mountains/local-guide-hiking-atlas-mountains.jpg',
-          '/images/Traditional berber cooking class/authentic-berber-cooking-in-berber-house.jpg',
+          '/images/Traditional berber cooking class/authentic-berber-cooking-in-berber-house.webp',
           '/images/Setti Fadma -ourika valley - Seven waterfalls/ourika-valley-waterfalls-mountains-hiking-berber-village.jpeg'
   ],
 
@@ -1408,11 +1422,11 @@ booking: {
 
   gallery: [
     '/images/Guided Hiking in Atlas Mountains/berber-villages-atlas-mountain-trek.jpg',
-    '/images/Setti Fadma -ourika valley - Seven waterfalls/setti-fatma-mountain-hiking-trail-pick-from-marrakesh.png',
+    
           '/images/Guided Hiking in Atlas Mountains/guided-hiking-atlas-mountains-morocco.jpg',
-          '/images/Guided Hiking in Atlas Mountains/high-atlas-mountain-hiking-trail.jpg',
+          '/images/Guided Hiking in Atlas Mountains/high-atlas-mountain-hiking-trail.webp',
           '/images/Guided Hiking in Atlas Mountains/local-guide-hiking-atlas-mountains.jpg',
-          '/images/Traditional berber cooking class/authentic-berber-cooking-in-berber-house.jpg',
+          '/images/Traditional berber cooking class/authentic-berber-cooking-in-berber-house.webp',
           '/images/Setti Fadma -ourika valley - Seven waterfalls/ourika-valley-waterfalls-mountains-hiking-berber-village.jpeg'
 
   ],
@@ -2054,7 +2068,7 @@ booking: {
    '/images/Aït Ben Haddou Kasbah/ait-ben-haddou-mud-brick-village.jpg',
    '/images/Aït Ben Haddou Kasbah/Ait_Zineb_ait-ben-haddou-traditional-moroccan-architecture.jpg',
    '/images/Aït Ben Haddou Kasbah/ait-ben-haddou-kasbah-morocco.jpg',
-   '/images/Aït Ben Haddou Kasbah/ait-ben-haddou-ancient-ksar.png',
+   '/images/Aït Ben Haddou Kasbah/ait-ben-haddou-ancient-ksar.webp',
   ],
 
   highlights: {
