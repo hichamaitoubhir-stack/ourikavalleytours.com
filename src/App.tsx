@@ -464,6 +464,7 @@ const faqContent = HOME_FAQ_TITLES[currentLang];
           <span className="flex items-center gap-2"><Star className="w-4 h-4 fill-[#D9773A] text-[#D9773A]"/>{t.headlines.badge2}</span>
         </div>
       </section>
+      
 
       {/* Experiences */}
       <section className="max-w-[1280px] mx-auto px-6 lg:px-8 py-20">

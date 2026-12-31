@@ -33,74 +33,113 @@ export const FAQS: Record<string, FAQItem[]> = {
   // 2. Atlas Mountains Day Hike
   'atlas-mountains-day-hike-from-marrakech': [
     {
-      question: 'Do I need to be experienced to hike in the Atlas Mountains?',
-      answer: 'No advanced hiking experience is required for a regular day hike. A reasonable level of fitness and comfortable walking shoes are recommended.'
-    },
-    {
-      question: 'How difficult is the Atlas Mountains hike?',
-      answer: 'The difficulty depends on the chosen trail, elevation, and walking distance. Tell us about your fitness level so we can help select a suitable route.'
-    },
-    {
-      question: 'What should I bring for the hike?',
-      answer: 'Bring comfortable hiking shoes, water, sunscreen, sunglasses, a hat, and weather-appropriate clothing. A light jacket can be useful in the mountains.'
-    },
-    {
-      question: 'Will we visit a traditional Berber village?',
-      answer: 'The route can include traditional Amazigh (Berber) villages, depending on the selected trail and conditions on the day.'
-    },
-    {
-      question: 'Can beginners and families join the hike?',
-      answer: 'Yes, suitable routes can be arranged for beginners and families. The walking distance and difficulty should be agreed upon before the trip.'
-    }
+    question: 'Is it worth going to Ourika Valley?',
+    answer: 'Yes! Ourika Valley is one of the best day trips from Marrakech. Located about 40 minutes from the city, it offers beautiful Atlas Mountain scenery, traditional Berber villages, riverside restaurants, local markets, and the famous Setti Fatma waterfalls. It is a great destination for hiking, discovering Moroccan culture, and enjoying nature away from the busy city.'
+  },
+  {
+    question: 'How much does it cost to visit Ourika Valley?',
+    answer: 'The cost of visiting Ourika Valley depends on your transport, activities, and whether you choose a private or shared tour. A guided private day trip from Marrakech can include hotel pickup, local guidance, and time to explore Berber villages and the waterfalls. Hiking guides, meals, and other activities may have separate costs depending on your chosen experience.'
+  },
+  {
+    question: 'How many waterfalls can I visit in Setti Fatma?',
+    answer: 'Setti Fatma is known for its seven waterfalls. The number you visit depends on your fitness, available time, trail conditions, and the guidance of your local mountain guide.'
+  },
+  {
+    question: 'How long is the Ourika Valley hike?',
+    answer: 'The hike to the Setti Fatma waterfalls usually takes around 1.5 to 2 hours round trip, depending on your walking pace and how much time you spend enjoying the scenery. The trail includes rocky paths, uneven steps, and some uphill sections.'
+  },
+  {
+    question: 'How hard is the Ourika Valley hike?',
+    answer: 'The Ourika Valley hike to the Setti Fatma waterfalls is generally considered moderate. The trail has rocky and uneven sections, steep steps, and some climbing, so a reasonable level of fitness is recommended. It can be challenging for visitors with mobility difficulties or young children. Taking your time and hiking with a local guide can make the experience safer and more enjoyable.'
+  },
+  {
+    question: 'Can I visit the waterfalls without hiking?',
+    answer: 'You can enjoy the village, riverside scenery, and lower areas without completing the full hike. Reaching the waterfalls themselves requires walking.'
+  },
+  {
+    question: 'What should I wear to Ourika Valley?',
+    answer: 'Wear comfortable walking shoes or hiking trainers with good grip, especially if you plan to visit the Setti Fatma waterfalls. Lightweight, comfortable clothing is recommended during warmer months, while a jacket or extra layer is useful in winter and at higher elevations. Bring sunglasses, sunscreen, a hat, and a bottle of water. Modest clothing is also appreciated when visiting traditional Berber villages.'
+  },
+  {
+    question: 'Can I swim in the waterfalls?',
+    answer: 'Swimming opportunities depend on water levels, weather, and local conditions. The water can be cold, and you should only enter areas considered safe.'
+  }
+
   ],
 
   // 3. Two-Day Atlas Mountains Trek
   '2-day-atlas-mountains-trek-from-marrakech': [
     {
-      question: 'What makes a two-day Atlas Mountains trek different from a day hike?',
-      answer: 'A two-day trek gives you more time to explore mountain trails, discover rural villages, and experience the landscapes and hospitality of the Atlas Mountains.'
-    },
-    {
-      question: 'Where will we sleep during the trek?',
-      answer: 'Accommodation depends on the selected itinerary and availability. The overnight stay should be confirmed when arranging your trek.'
-    },
-    {
-      question: 'How physically demanding is the two-day trek?',
-      answer: 'The trek involves more walking and elevation changes than a day excursion. A reasonable level of fitness and some preparation are recommended.'
-    },
-    {
-      question: 'What should I pack for the overnight trek?',
-      answer: 'Pack comfortable hiking clothing, walking shoes, a change of clothes, personal toiletries, a water bottle, sunscreen, and a warm layer for the evening.'
-    },
-    {
-      question: 'Can the trekking route be adapted to my level?',
-      answer: 'The route and walking pace can be discussed before departure. Let us know your hiking experience and fitness level so the itinerary can be planned appropriately.'
-    }
+    question: 'Is it worth going to Ourika Valley?',
+    answer: 'Yes! Ourika Valley is one of the best day trips from Marrakech. Located about 40 minutes from the city, it offers beautiful Atlas Mountain scenery, traditional Berber villages, riverside restaurants, local markets, and the famous Setti Fatma waterfalls. It is a great destination for hiking, discovering Moroccan culture, and enjoying nature away from the busy city.'
+  },
+  {
+    question: 'How much does it cost to visit Ourika Valley?',
+    answer: 'The cost of visiting Ourika Valley depends on your transport, activities, and whether you choose a private or shared tour. A guided private day trip from Marrakech can include hotel pickup, local guidance, and time to explore Berber villages and the waterfalls. Hiking guides, meals, and other activities may have separate costs depending on your chosen experience.'
+  },
+  {
+    question: 'How many waterfalls can I visit in Setti Fatma?',
+    answer: 'Setti Fatma is known for its seven waterfalls. The number you visit depends on your fitness, available time, trail conditions, and the guidance of your local mountain guide.'
+  },
+  {
+    question: 'How long is the Ourika Valley hike?',
+    answer: 'The hike to the Setti Fatma waterfalls usually takes around 1.5 to 2 hours round trip, depending on your walking pace and how much time you spend enjoying the scenery. The trail includes rocky paths, uneven steps, and some uphill sections.'
+  },
+  {
+    question: 'How hard is the Ourika Valley hike?',
+    answer: 'The Ourika Valley hike to the Setti Fatma waterfalls is generally considered moderate. The trail has rocky and uneven sections, steep steps, and some climbing, so a reasonable level of fitness is recommended. It can be challenging for visitors with mobility difficulties or young children. Taking your time and hiking with a local guide can make the experience safer and more enjoyable.'
+  },
+  {
+    question: 'Can I visit the waterfalls without hiking?',
+    answer: 'You can enjoy the village, riverside scenery, and lower areas without completing the full hike. Reaching the waterfalls themselves requires walking.'
+  },
+  {
+    question: 'What should I wear to Ourika Valley?',
+    answer: 'Wear comfortable walking shoes or hiking trainers with good grip, especially if you plan to visit the Setti Fatma waterfalls. Lightweight, comfortable clothing is recommended during warmer months, while a jacket or extra layer is useful in winter and at higher elevations. Bring sunglasses, sunscreen, a hat, and a bottle of water. Modest clothing is also appreciated when visiting traditional Berber villages.'
+  },
+  {
+    question: 'Can I swim in the waterfalls?',
+    answer: 'Swimming opportunities depend on water levels, weather, and local conditions. The water can be cold, and you should only enter areas considered safe.'
+  }
   ],
 
   // 4. Setti Fatma Waterfalls
-  'setti-fatma-waterfalls-day-trip-from-marrakech': [
-    {
-      question: 'How many waterfalls can I visit in Setti Fatma?',
-      answer: 'Setti Fatma is known for its seven waterfalls. The number you visit depends on your fitness, available time, trail conditions, and the guidance of your local mountain guide.'
-    },
-    {
-      question: 'Is the hike to the waterfalls difficult?',
-      answer: 'The trail includes uneven paths, rocky sections, and some climbing. Reaching the higher waterfalls is more demanding, so comfortable walking shoes are important.'
-    },
-    {
-      question: 'Can I visit the waterfalls without hiking?',
-      answer: 'You can enjoy the village, riverside scenery, and lower areas without completing the full hike. Reaching the waterfalls themselves requires walking.'
-    },
-    {
-      question: 'Can I swim in the waterfalls?',
-      answer: 'Swimming opportunities depend on water levels, weather, and local conditions. The water can be cold, and you should only enter areas considered safe.'
-    },
-    {
-      question: 'What should I wear for the Setti Fatma excursion?',
-      answer: 'Wear comfortable clothes and shoes with good grip. Bring sunscreen, water, and a light jacket depending on the season. Modest, practical clothing is recommended in local villages.'
-    }
-  ],
+  
+'setti-fatma-waterfalls-day-trip-from-marrakech': [
+  {
+    question: 'Is it worth going to Ourika Valley?',
+    answer: 'Yes! Ourika Valley is one of the best day trips from Marrakech. Located about 40 minutes from the city, it offers beautiful Atlas Mountain scenery, traditional Berber villages, riverside restaurants, local markets, and the famous Setti Fatma waterfalls. It is a great destination for hiking, discovering Moroccan culture, and enjoying nature away from the busy city.'
+  },
+  {
+    question: 'How much does it cost to visit Ourika Valley?',
+    answer: 'The cost of visiting Ourika Valley depends on your transport, activities, and whether you choose a private or shared tour. A guided private day trip from Marrakech can include hotel pickup, local guidance, and time to explore Berber villages and the waterfalls. Hiking guides, meals, and other activities may have separate costs depending on your chosen experience.'
+  },
+  {
+    question: 'How many waterfalls can I visit in Setti Fatma?',
+    answer: 'Setti Fatma is known for its seven waterfalls. The number you visit depends on your fitness, available time, trail conditions, and the guidance of your local mountain guide.'
+  },
+  {
+    question: 'How long is the Ourika Valley hike?',
+    answer: 'The hike to the Setti Fatma waterfalls usually takes around 1.5 to 2 hours round trip, depending on your walking pace and how much time you spend enjoying the scenery. The trail includes rocky paths, uneven steps, and some uphill sections.'
+  },
+  {
+    question: 'How hard is the Ourika Valley hike?',
+    answer: 'The Ourika Valley hike to the Setti Fatma waterfalls is generally considered moderate. The trail has rocky and uneven sections, steep steps, and some climbing, so a reasonable level of fitness is recommended. It can be challenging for visitors with mobility difficulties or young children. Taking your time and hiking with a local guide can make the experience safer and more enjoyable.'
+  },
+  {
+    question: 'Can I visit the waterfalls without hiking?',
+    answer: 'You can enjoy the village, riverside scenery, and lower areas without completing the full hike. Reaching the waterfalls themselves requires walking.'
+  },
+  {
+    question: 'What should I wear to Ourika Valley?',
+    answer: 'Wear comfortable walking shoes or hiking trainers with good grip, especially if you plan to visit the Setti Fatma waterfalls. Lightweight, comfortable clothing is recommended during warmer months, while a jacket or extra layer is useful in winter and at higher elevations. Bring sunglasses, sunscreen, a hat, and a bottle of water. Modest clothing is also appreciated when visiting traditional Berber villages.'
+  },
+  {
+    question: 'Can I swim in the waterfalls?',
+    answer: 'Swimming opportunities depend on water levels, weather, and local conditions. The water can be cold, and you should only enter areas considered safe.'
+  }
+],
+
 
   // 5. Three Valleys Day Trip
   'three-valleys-day-trip-from-marrakech': [
