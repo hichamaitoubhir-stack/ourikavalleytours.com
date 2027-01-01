@@ -37,6 +37,7 @@ import './app.css';
 import { FAQ } from './components/FAQ';
 import { FAQS } from './components/datafaqs';
 import { HOME_FAQS, HOME_FAQ_TITLES } from './components/homefaqs';
+import WhyPrivateTour from './components/WhyPrivateTour';
 
 
 
@@ -965,6 +966,8 @@ function SaharaDesertPage() {
 //sahara desert card
 
 
+// Keep your existing import lines here
+
 function ExperienceDetailPage() {
   const { slug } = useParams();
   const { lang } = useContext(LangContext);
@@ -979,9 +982,7 @@ function ExperienceDetailPage() {
     if (!exp) return;
 
     setActiveImage(current =>
-      current === null
-        ? 0
-        : (current + 1) % exp.gallery.length
+      current === null ? 0 : (current + 1) % exp.gallery.length
     );
   };
 
@@ -1000,17 +1001,9 @@ function ExperienceDetailPage() {
     if (activeImage === null) return;
 
     const handleKeyDown = (e: KeyboardEvent) => {
-      if (e.key === 'Escape') {
-        setActiveImage(null);
-      }
-
-      if (e.key === 'ArrowRight') {
-        nextImage();
-      }
-
-      if (e.key === 'ArrowLeft') {
-        prevImage();
-      }
+      if (e.key === 'Escape') setActiveImage(null);
+      if (e.key === 'ArrowRight') nextImage();
+      if (e.key === 'ArrowLeft') prevImage();
     };
 
     document.addEventListener('keydown', handleKeyDown);
@@ -1032,12 +1025,24 @@ function ExperienceDetailPage() {
       </div>
     );
   }
+
   const faqItems = FAQS[exp.slug] ?? [];
+  const shots = Math.min(exp.gallery.length, 5);
+
+  // Fills the desktop mosaic for any number of photos
+  const tileClass = (i: number) => {
+    if (i >= 5) return 'md:hidden';
+    if (i === 0) {
+      return `col-span-2 md:row-span-2 ${shots === 1 ? 'md:col-span-4' : ''}`;
+    }
+    if (shots === 2) return 'md:col-span-2 md:row-span-2';
+    if (shots === 3 || (shots === 4 && i === 3)) return 'md:col-span-2';
+    return '';
+  };
 
   return (
     <main className="max-w-[1280px] mx-auto px-6 lg:px-8 py-8">
-
-      {/* Back button */}
+      {/* BACK BUTTON */}
       <button
         onClick={() => navigate(-1)}
         className="mb-6 inline-flex items-center gap-2 text-[13px] font-[600] text-[#8A7D6B] hover:text-[#1A3A2F]"
@@ -1046,108 +1051,78 @@ function ExperienceDetailPage() {
         Back
       </button>
 
-      <div className="grid lg:grid-cols-[1.45fr_0.9fr] gap-8 items-start">
+      {/* HEADER */}
+      <header>
+        <div className="flex flex-wrap gap-2 mb-4">
+          <Badge>{exp.category}</Badge>
+          <Badge>
+            <Clock className="w-3 h-3" />
+            {exp.duration}
+          </Badge>
+          <Badge>
+            <Users className="w-3 h-3" />
+            {exp.groupSize}
+          </Badge>
+        </div>
 
-        {/* LEFT CONTENT */}
-        <div>
+        <h1 className="font-display text-[36px] lg:text-[52px] font-[680] leading-[0.95] tracking-[-0.04em] max-w-[20ch]">
+          {exp.title[l]}
+        </h1>
 
-          {/* Category badges */}
-          <div className="flex flex-wrap gap-2 mb-4">
-            <Badge>{exp.category}</Badge>
+        <div className="mt-3 flex flex-wrap items-center gap-x-6 gap-y-2 text-[14px]">
+          <span className="flex items-center gap-1 font-[700]">
+            <Star className="w-4 h-4 fill-[#1A3A2F]" />
+            {exp.rating} ({exp.reviewsCount} reviews)
+          </span>
+          <span className="text-[#5A5348]">
+            Difficulty: <strong>{exp.difficulty}</strong>
+          </span>
+          <span className="text-[#5A5348]">
+            <strong>€{exp.price}</strong>/PGR
+          </span>
+        </div>
+      </header>
 
-            <Badge>
-              <Clock className="w-3 h-3" />
-              {exp.duration}
-            </Badge>
+      {/* GALLERY */}
+      <div className="relative mt-6">
+        <div className="grid grid-cols-2 md:grid-cols-4 md:grid-rows-2 gap-2 md:h-[440px] md:rounded-[20px] md:overflow-hidden">
+          {exp.gallery.map((img, i) => (
+            <img
+              key={i}
+              src={img}
+              alt={`${exp.title[l]} ${i + 1}`}
+              loading={i === 0 ? 'eager' : 'lazy'}
+              onClick={() => setActiveImage(i)}
+              className={`w-full min-h-0 object-cover cursor-pointer hover:opacity-90 transition rounded-[14px] md:rounded-none md:h-full md:aspect-auto ${
+                i === 0 ? 'aspect-[16/9]' : 'aspect-[4/3]'
+              } ${tileClass(i)}`}
+            />
+          ))}
+        </div>
 
-            <Badge>
-              <Users className="w-3 h-3" />
-              {exp.groupSize}
-            </Badge>
-          </div>
+        <button
+          onClick={() => setActiveImage(0)}
+          className="absolute bottom-3 right-3 rounded-full bg-white px-4 py-2 text-[13px] font-[700] shadow"
+        >
+          Show all {exp.gallery.length} photos
+        </button>
+      </div>
 
-          {/* Title */}
-          <h1 className="font-display text-[36px] lg:text-[52px] font-[680] leading-[0.92] tracking-[-0.04em]">
-            {exp.title[l]}
-          </h1>
+      {/* TWO COLUMNS */}
+      <div className="mt-10 grid lg:grid-cols-[minmax(0,1fr)_380px] gap-10 lg:gap-14">
+        {/* LEFT */}
+        <div className="min-w-0 divide-y divide-black/10 [&>section]:py-8 [&>section:first-child]:pt-0">
+          <section>
+            <p className="text-[16px] leading-[1.7] text-[#5A5348] max-w-[65ch]">
+              {exp.longDesc[l]}
+            </p>
+          </section>
 
-          {/* Description */}
-          <p className="text-[16px] leading-[1.6] text-[#5A5348] mt-4 max-w-[60ch]">
-            {exp.longDesc[l]}
-          </p>
-
-          {/* Rating / Difficulty / Price */}
-          <div className="mt-6 grid grid-cols-3 gap-3 max-w-[520px]">
-
-            <div className="rounded-[16px] bg-white border border-black/5 p-3">
-              <div className="text-[11px] uppercase tracking-wide font-[700] text-[#8A7D6B]">
-                Rating
-              </div>
-
-              <div className="flex items-center gap-1 mt-1 font-[700]">
-                <Star className="w-4 h-4 fill-[#1A3A2F]" />
-                {exp.rating} ({exp.reviewsCount})
-              </div>
-            </div>
-
-            <div className="rounded-[16px] bg-white border border-black/5 p-3">
-              <div className="text-[11px] uppercase tracking-wide font-[700] text-[#8A7D6B]">
-                Difficulty
-              </div>
-
-              <div className="mt-1 font-[700] text-[14px]">
-                {exp.difficulty}
-              </div>
-            </div>
-
-            <div className="rounded-[16px] bg-[#F5EBDC] border border-black/5 p-3">
-              <div className="text-[11px] uppercase tracking-wide font-[700] text-[#8A7D6B]">
-                Price
-              </div>
-
-              <div className="mt-1 font-display font-[750] text-[15px]">
-                €{exp.price}/PGR
-              </div>
-            </div>
-
-          </div>
-
-          {/* IMAGE GALLERY */}
-          <div className="mt-8 grid grid-cols-3 gap-3">
-
-            {exp.gallery.map((img, i) => (
-              <img
-                key={i}
-                src={img}
-                alt={`${exp.title[l]} ${i + 1}`}
-                loading="lazy"
-                onClick={() => setActiveImage(i)}
-                className={`
-                  rounded-[18px]
-                  object-cover
-                  w-full
-                  cursor-pointer
-                  hover:opacity-90
-                  hover:scale-[1.01]
-                  transition duration-300
-                  ${i === 0
-                    ? 'col-span-3 aspect-[16/9]'
-                    : 'aspect-[4/3]'
-                  }
-                `}
-              />
-            ))}
-
-          </div>
-
-          {/* HIGHLIGHTS */}
-          <div className="mt-10">
-
-            <h3 className="font-display text-[22px] font-[650] flex items-center gap-2">
+          <section>
+            <h2 className="font-display text-[22px] font-[650] flex items-center gap-2">
               <Sparkles className="w-5 h-5 text-[#D9773A]" />
               Highlights
-            </h3>
-
+            </h2>
             <div className="mt-4 flex flex-wrap gap-2">
               {exp.highlights[l].map((h, i) => (
                 <span
@@ -1158,132 +1133,96 @@ function ExperienceDetailPage() {
                 </span>
               ))}
             </div>
+          </section>
 
-          </div>
-
-          {/* ITINERARY */}
-          <div className="mt-10">
-
-            <h3 className="font-display text-[22px] font-[650]">
-              Itinerary
-            </h3>
-
-            <div className="mt-4 grid gap-3">
-
+          <section>
+            <h2 className="font-display text-[22px] font-[650]">Itinerary</h2>
+            <ol className="mt-4">
               {exp.itinerary.map((it, i) => (
-                <div
-                  key={i}
-                  className="flex gap-4 bg-white rounded-[16px] border border-black/5 p-4"
-                >
-                  <div className="shrink-0 w-16 text-[12px] font-[800] tracking-wide uppercase text-[#D9773A]">
+                <li key={i} className="grid grid-cols-[72px_1fr] gap-4 py-3">
+                  <span className="text-[12px] font-[800] uppercase text-[#D9773A]">
                     {it.time}
-                  </div>
-
+                  </span>
                   <div>
-                    <div className="font-[700] text-[14px]">
-                      {it.title[l]}
-                    </div>
-
+                    <div className="font-[700] text-[14px]">{it.title[l]}</div>
                     <div className="text-[13px] text-[#8A7D6B] mt-1">
                       {it.desc[l]}
                     </div>
                   </div>
-                </div>
+                </li>
               ))}
+            </ol>
+          </section>
 
-            </div>
-          </div>
-
-          {/* INCLUDED / NOT INCLUDED */}
-          <div className="mt-10 grid md:grid-cols-2 gap-6">
-
+          <section className="grid md:grid-cols-2 gap-4">
             <div className="rounded-[18px] bg-[#F5EBDC] border border-black/5 p-5">
-
-              <h4 className="font-[750] text-[13px] uppercase tracking-wide flex items-center gap-2">
+              <h3 className="font-[750] text-[15px] flex items-center gap-2">
                 <Check className="w-4 h-4 text-[#1A3A2F]" />
                 Included
-              </h4>
-
+              </h3>
               <ul className="mt-3 grid gap-1.5 text-[13px] text-[#5A5348]">
                 {exp.included[l].map((x, i) => (
-                  <li key={i} className="flex gap-2">
-                    <span className="text-[#1A3A2F]">•</span>
-                    {x}
-                  </li>
+                  <li key={i}>• {x}</li>
                 ))}
               </ul>
-
             </div>
 
             <div className="rounded-[18px] bg-white border border-black/10 p-5">
-
-              <h4 className="font-[750] text-[13px] uppercase tracking-wide text-[#8A7D6B]">
+              <h3 className="font-[750] text-[15px] text-[#8A7D6B]">
                 Not included
-              </h4>
-
+              </h3>
               <ul className="mt-3 grid gap-1.5 text-[13px] text-[#8A7D6B]">
                 {exp.notIncluded[l].map((x, i) => (
                   <li key={i}>• {x}</li>
                 ))}
               </ul>
-
             </div>
-
-          </div>
-
+          </section>
         </div>
 
         {/* RIGHT BOOKING SIDEBAR */}
-        <div className="lg:sticky top-[90px]">
-
+        <aside className="lg:sticky lg:top-[90px] lg:self-start">
           <BookingWidget exp={exp} />
 
           <div className="mt-4 rounded-[18px] bg-[#1A3A2F] text-white p-4 flex gap-3 text-[12px] leading-[1.5]">
             <Quote className="w-5 h-5 shrink-0 text-[#D9773A]" />
-
             “{exp.shortDesc[l]} — small groups, direct support to families, free cancellation 24h before.”
           </div>
-
-        </div>
-                {/* FREQUENTLY ASKED QUESTIONS */}
-{faqItems.length > 0 && (
-  <div className="lg:col-span-2 mt-10">
-    <FAQ
-      title="Frequently Asked Questions"
-      subtitle={`Everything you need to know about ${exp.title[l]} before booking your experience.`}
-      items={faqItems}
-    />
-  </div>
-)}
-        {/* YOU MAY ALSO LIKE */}
-        <div className="lg:col-span-2 mt-4">
-
-          <h3 className="font-display text-[20px] font-[600]">
-            You may also like
-          </h3>
-
-          <div className="mt-4 grid md:grid-cols-2 gap-4">
-            {experiences
-              .filter(e => e.id !== exp.id)
-              .slice(0, 2)
-              .map(e => (
-                <ExperienceCard key={e.id} exp={e} />
-              ))}
-          </div>
-
-        </div>
-
+        </aside>
       </div>
+
+    {/* FAQ */}
+{faqItems.length > 0 && (
+  <section className="mt-10 mb-12 px-3 md:px-6">
+    <div className="max-w-4xl mx-auto">
+      <FAQ
+        title="Frequently Asked Questions"
+        subtitle={`Everything you need to know about ${exp.title[l]} before booking.`}
+        items={faqItems}
+      />
+    </div>
+  </section>
+)}
+<WhyPrivateTour slug={slug ?? ''} />
+      {/* YOU MAY ALSO LIKE */}
+      <section className="mt-12">
+        <h2 className="font-display text-[22px] font-[650]">You may also like</h2>
+        <div className="mt-4 grid md:grid-cols-2 lg:grid-cols-3 gap-4">
+          {experiences
+            .filter(e => e.id !== exp.id)
+            .slice(0, 3)
+            .map(e => (
+              <ExperienceCard key={e.id} exp={e} />
+            ))}
+        </div>
+      </section>
 
       {/* FULLSCREEN IMAGE LIGHTBOX */}
       {activeImage !== null && (
-
         <div
           className="fixed inset-0 z-[9999] bg-black/95 flex items-center justify-center p-4"
           onClick={() => setActiveImage(null)}
         >
-
-          {/* CLOSE BUTTON */}
           <button
             onClick={() => setActiveImage(null)}
             className="absolute top-5 right-5 z-50 text-white bg-white/10 hover:bg-white/20 rounded-full p-3 transition"
@@ -1292,9 +1231,8 @@ function ExperienceDetailPage() {
             <X className="w-6 h-6" />
           </button>
 
-          {/* PREVIOUS BUTTON */}
           <button
-            onClick={(e) => {
+            onClick={e => {
               e.stopPropagation();
               prevImage();
             }}
@@ -1304,17 +1242,15 @@ function ExperienceDetailPage() {
             <ChevronLeft className="w-7 h-7" />
           </button>
 
-          {/* LARGE IMAGE */}
           <img
             src={exp.gallery[activeImage]}
             alt={`${exp.title[l]} - ${activeImage + 1}`}
-            onClick={(e) => e.stopPropagation()}
+            onClick={e => e.stopPropagation()}
             className="max-w-full max-h-[85vh] object-contain rounded-lg select-none"
           />
 
-          {/* NEXT BUTTON */}
           <button
-            onClick={(e) => {
+            onClick={e => {
               e.stopPropagation();
               nextImage();
             }}
@@ -1324,19 +1260,14 @@ function ExperienceDetailPage() {
             <ChevronRight className="w-7 h-7" />
           </button>
 
-          {/* IMAGE COUNTER */}
           <div className="absolute bottom-5 left-1/2 -translate-x-1/2 text-white text-sm bg-white/10 px-4 py-2 rounded-full">
             {activeImage + 1} / {exp.gallery.length}
           </div>
-
         </div>
-
       )}
-
     </main>
   );
 }
-
 
    <ContactPage/>
 
