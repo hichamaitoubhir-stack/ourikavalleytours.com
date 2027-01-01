@@ -128,11 +128,11 @@ export default function Footer() {
             </div>
           </div>
 
-        </div>
+        </div> 
 
 {/* Legal */}
 <div className="flex flex-wrap items-center justify-between gap-4 pt-6 text-[12px] text-white/40">
-  <span>{t.footer.legal}</span>
+  <span>{new Date().getFullYear()} {t.footer.legal}</span>
 
   <span className="flex gap-4">
     <Link to="/privacy" className="hover:text-white/70 transition-colors">

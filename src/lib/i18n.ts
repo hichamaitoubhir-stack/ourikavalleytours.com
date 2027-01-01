@@ -136,7 +136,7 @@ export const dict: Record<Lang, any> = {
 
   paymentInfo: 'Payments processed securely through Stripe and PayPal. Free cancellation up to 24 hours before your experience. Your booking directly supports local families, with no intermediaries.',
 
-  legal: '© 2026 Ourika Valley Tours. All rights reserved.',
+  legal: '©  Ourika Valley Tours. All rights reserved.',
 },
    fullDayPage: {
   badge: 'Full-day tours • 8 hours • Authentic Immersion • All meals',
