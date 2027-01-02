@@ -409,7 +409,7 @@ export const blogArticles: BlogArticle[] = [
   excerpt:
     "Discover Morocco's rich Amazigh heritage, traditional villages, handmade crafts, music, food and the warm hospitality of local mountain families.",
   image:
-    "/images/Traditional berber cooking class/authentic-berber-cooking-in-berber-house.jpg",
+    "/images/Traditional berber cooking class/authentic-berber-cooking-in-berber-house.webp",
   date: "November 2026",
   readTime: "10 min read",
   introduction:

@@ -38,6 +38,7 @@ import { FAQ } from './components/FAQ';
 import { FAQS } from './components/datafaqs';
 import { HOME_FAQS, HOME_FAQ_TITLES } from './components/homefaqs';
 import WhyPrivateTour from './components/WhyPrivateTour';
+import { blogArticles } from './blog/blogData';
 
 
 
@@ -888,7 +889,7 @@ function FullDayPage() {
     <main className="max-w-[1280px] mx-auto px-6 lg:px-8 py-10">
       <div className="rounded-[28px] overflow-hidden bg-[#1A3A2F] relative min-h-[320px] flex items-end p-10">
         <img
-          src="/images/ourika valley tours and excursions/atlas-mountains-berber-village-landscape.png"
+          src="/images/ourika valley tours and excursions/atlas-mountains-berber-villagelandscape.jpg"
           alt="día completo"
           className="absolute inset-0 w-full h-full object-cover opacity-60"
           loading="lazy"
@@ -1204,18 +1205,75 @@ function ExperienceDetailPage() {
   </section>
 )}
 <WhyPrivateTour slug={slug ?? ''} />
-      {/* YOU MAY ALSO LIKE */}
-      <section className="mt-12">
-        <h2 className="font-display text-[22px] font-[650]">You may also like</h2>
-        <div className="mt-4 grid md:grid-cols-2 lg:grid-cols-3 gap-4">
-          {experiences
-            .filter(e => e.id !== exp.id)
-            .slice(0, 3)
-            .map(e => (
-              <ExperienceCard key={e.id} exp={e} />
-            ))}
+      {/* YOU MAY ALSO LIKE - EXPERIENCES */}
+<section className="mt-12">
+  <h2 className="font-display text-[22px] font-[650]">
+    You may also like
+  </h2>
+
+  <div className="mt-4 grid md:grid-cols-2 lg:grid-cols-3 gap-4">
+    {experiences
+      .filter(e => e.id !== exp.id)
+      .slice(0, 3)
+      .map(e => (
+        <ExperienceCard key={e.id} exp={e} />
+      ))}
+  </div>
+</section>
+
+{/* RELATED BLOG ARTICLES */}
+<section className="mt-14">
+  <div className="flex items-center justify-between gap-4">
+    <div>
+      <h2 className="font-display text-[22px] font-[650]">
+        Explore more about Morocco
+      </h2>
+      <p className="text-sm text-gray-500 mt-1">
+        Travel guides, local tips and inspiration for your journey.
+      </p>
+    </div>
+
+    <Link
+      to="/blog"
+      className="text-sm font-semibold text-[#D9773A] hover:underline whitespace-nowrap"
+    >
+      View all articles →
+    </Link>
+  </div>
+
+  <div className="mt-5 grid md:grid-cols-2 lg:grid-cols-3 gap-5">
+    {blogArticles.slice(1, 4).map(post => (
+      <Link
+        key={post.slug}
+        to={`/blog/${post.slug}`}
+        className="group overflow-hidden rounded-xl border border-black/10 bg-white hover:shadow-md transition-all duration-300"
+      >
+        <div className="aspect-[16/10] overflow-hidden bg-[#F5EBDC]">
+          <img
+            src={post.image}
+            alt={post.title}
+            className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+            loading="lazy"
+          />
         </div>
-      </section>
+
+        <div className="p-4">
+          <h3 className="font-display text-lg font-semibold text-[#1A3A2F] group-hover:text-[#D9773A] transition-colors line-clamp-2">
+            {post.title}
+          </h3>
+
+          <p className="mt-2 text-sm text-gray-600 leading-relaxed line-clamp-3">
+            {post.excerpt}
+          </p>
+
+          <span className="inline-block mt-4 text-sm font-semibold text-[#D9773A]">
+            Read article →
+          </span>
+        </div>
+      </Link>
+    ))}
+  </div>
+</section>
 
       {/* FULLSCREEN IMAGE LIGHTBOX */}
       {activeImage !== null && (
